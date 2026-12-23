@@ -19,6 +19,3 @@ SQLALCHEMY_TRACK_MODIFICATIONS = False
 # Application environment configuration
 DEBUG = True
 ENV = 'development'
-# Admin Account
-ADMIN_USERNAME = "kirti"
-ADMIN_PASSWORD = "kirtibajaj2007!"
