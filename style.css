@@ -1,0 +1,654 @@
+/* ==========================================================================
+   LearnPath AI - Design System & Custom Stylesheet
+   Theme: Light Cream/White with Sage-Green Accents
+   Suitable for Academic Capstone / Professional Demonstrations
+   ========================================================================== */
+
+:root {
+  /* Sage Green Color Palette */
+  --lp-sage-primary: #4e6e58;
+  --lp-sage-dark: #37513f;
+  --lp-sage-darker: #25382b;
+  --lp-sage-light: #6a8c74;
+  --lp-sage-lighter: #8da995;
+  --lp-sage-tint: #eaf1ec;
+  --lp-sage-subtle: #f2f6f3;
+  --lp-sage-border: #dbe5dc;
+
+  /* Cream / Off-White Backgrounds */
+  --lp-bg-cream: #faf9f5;
+  --lp-bg-cream-soft: #f4f3ed;
+  --lp-bg-surface: #ffffff;
+  --lp-bg-elevated: #ffffff;
+
+  /* Typography Colors */
+  --lp-text-heading: #202b23;
+  --lp-text-body: #3c4a3f;
+  --lp-text-muted: #6f7d72;
+  --lp-text-light: #94a197;
+
+  /* Semantic Accents (Harmonized with Sage) */
+  --lp-accent-gold: #c28e46;
+  --lp-accent-gold-soft: #fcf6eb;
+  --lp-accent-blue: #4f7482;
+  --lp-accent-blue-soft: #edf4f7;
+  --lp-accent-green: #3d7d59;
+  --lp-accent-green-soft: #ebf5ee;
+  --lp-danger-soft: #fbedec;
+  --lp-danger: #b24c44;
+
+  /* Elevation Shadows */
+  --lp-shadow-sm: 0 1px 3px rgba(32, 43, 35, 0.04), 0 1px 2px rgba(32, 43, 35, 0.02);
+  --lp-shadow-md: 0 4px 14px rgba(32, 43, 35, 0.06), 0 1px 4px rgba(32, 43, 35, 0.03);
+  --lp-shadow-lg: 0 10px 30px rgba(32, 43, 35, 0.08), 0 2px 8px rgba(32, 43, 35, 0.04);
+  --lp-shadow-card: 0 2px 10px rgba(44, 60, 48, 0.04);
+
+  /* Borders & Radii */
+  --lp-border-light: 1px solid var(--lp-sage-border);
+  --lp-radius-sm: 6px;
+  --lp-radius-md: 10px;
+  --lp-radius-lg: 16px;
+  --lp-radius-xl: 22px;
+  --lp-radius-pill: 50rem;
+
+  /* Transitions */
+  --lp-transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Base Document Styling */
+body {
+  background-color: var(--lp-bg-cream);
+  color: var(--lp-text-body);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.6;
+  font-size: 0.95rem;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--lp-text-heading);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+a {
+  color: var(--lp-sage-primary);
+  text-decoration: none;
+  transition: var(--lp-transition);
+}
+
+a:hover {
+  color: var(--lp-sage-dark);
+}
+
+/* ==========================================================================
+   Navigation Bar
+   ========================================================================== */
+.lp-navbar {
+  background-color: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--lp-sage-border);
+  padding: 0.75rem 0;
+  transition: var(--lp-transition);
+}
+
+.lp-brand-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-weight: 800;
+  font-size: 1.25rem;
+  color: var(--lp-sage-darker) !important;
+  letter-spacing: -0.03em;
+}
+
+.lp-brand-icon {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, var(--lp-sage-primary), var(--lp-sage-dark));
+  color: #ffffff;
+  border-radius: 9px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  box-shadow: 0 3px 8px rgba(78, 110, 88, 0.28);
+}
+
+.lp-brand-badge {
+  font-size: 0.65rem;
+  font-weight: 600;
+  padding: 0.2rem 0.5rem;
+  background-color: var(--lp-sage-tint);
+  color: var(--lp-sage-dark);
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-left: 0.35rem;
+}
+
+.lp-nav-link {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--lp-text-body) !important;
+  padding: 0.5rem 0.85rem !important;
+  border-radius: var(--lp-radius-sm);
+  transition: var(--lp-transition);
+}
+
+.lp-nav-link:hover {
+  color: var(--lp-sage-primary) !important;
+  background-color: var(--lp-sage-subtle);
+}
+
+.lp-nav-link.active {
+  color: var(--lp-sage-dark) !important;
+  font-weight: 600;
+  background-color: var(--lp-sage-tint);
+}
+
+/* ==========================================================================
+   Buttons & Interactive Elements
+   ========================================================================== */
+.btn-sage-primary {
+  background-color: var(--lp-sage-primary);
+  border-color: var(--lp-sage-primary);
+  color: #ffffff !important;
+  font-weight: 600;
+  padding: 0.6rem 1.35rem;
+  border-radius: var(--lp-radius-md);
+  box-shadow: 0 2px 6px rgba(78, 110, 88, 0.22);
+  transition: var(--lp-transition);
+}
+
+.btn-sage-primary:hover,
+.btn-sage-primary:focus {
+  background-color: var(--lp-sage-dark);
+  border-color: var(--lp-sage-dark);
+  color: #ffffff !important;
+  box-shadow: 0 4px 12px rgba(78, 110, 88, 0.3);
+  transform: translateY(-1px);
+}
+
+.btn-sage-outline {
+  background-color: transparent;
+  border: 1px solid var(--lp-sage-primary);
+  color: var(--lp-sage-primary) !important;
+  font-weight: 600;
+  padding: 0.6rem 1.35rem;
+  border-radius: var(--lp-radius-md);
+  transition: var(--lp-transition);
+}
+
+.btn-sage-outline:hover {
+  background-color: var(--lp-sage-tint);
+  color: var(--lp-sage-dark) !important;
+  border-color: var(--lp-sage-dark);
+}
+
+.btn-sage-subtle {
+  background-color: var(--lp-sage-tint);
+  border: 1px solid transparent;
+  color: var(--lp-sage-dark) !important;
+  font-weight: 600;
+  border-radius: var(--lp-radius-md);
+  transition: var(--lp-transition);
+}
+
+.btn-sage-subtle:hover {
+  background-color: var(--lp-sage-border);
+  color: var(--lp-sage-darker) !important;
+}
+
+/* ==========================================================================
+   Cards & Surface Components
+   ========================================================================== */
+.lp-card {
+  background-color: var(--lp-bg-surface);
+  border: var(--lp-border-light);
+  border-radius: var(--lp-radius-lg);
+  box-shadow: var(--lp-shadow-card);
+  transition: var(--lp-transition);
+}
+
+.lp-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--lp-shadow-md);
+  border-color: #c9d8cb;
+}
+
+.lp-card-header {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid var(--lp-sage-border);
+  background-color: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lp-card-body {
+  padding: 1.5rem;
+}
+
+.lp-card-footer {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid var(--lp-sage-border);
+  background-color: var(--lp-sage-subtle);
+  border-bottom-left-radius: var(--lp-radius-lg);
+  border-bottom-right-radius: var(--lp-radius-lg);
+}
+
+/* ==========================================================================
+   Badges, Pills & Status Indicators
+   ========================================================================== */
+.lp-badge-sage {
+  background-color: var(--lp-sage-tint);
+  color: var(--lp-sage-dark);
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--lp-radius-pill);
+  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.lp-badge-gold {
+  background-color: var(--lp-accent-gold-soft);
+  color: var(--lp-accent-gold);
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--lp-radius-pill);
+  font-size: 0.8rem;
+}
+
+.lp-badge-blue {
+  background-color: var(--lp-accent-blue-soft);
+  color: var(--lp-accent-blue);
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--lp-radius-pill);
+  font-size: 0.8rem;
+}
+
+.lp-badge-outline {
+  border: 1px solid var(--lp-sage-border);
+  color: var(--lp-text-muted);
+  font-weight: 500;
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--lp-radius-pill);
+  font-size: 0.8rem;
+}
+
+/* ==========================================================================
+   Icon Circles & Feature Visuals
+   ========================================================================== */
+.lp-icon-circle {
+  width: 46px;
+  height: 46px;
+  border-radius: var(--lp-radius-md);
+  background-color: var(--lp-sage-tint);
+  color: var(--lp-sage-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+.lp-icon-circle-lg {
+  width: 58px;
+  height: 58px;
+  border-radius: var(--lp-radius-lg);
+  background-color: var(--lp-sage-tint);
+  color: var(--lp-sage-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+}
+
+.lp-icon-circle-sm {
+  width: 32px;
+  height: 32px;
+  border-radius: var(--lp-radius-sm);
+  background-color: var(--lp-sage-tint);
+  color: var(--lp-sage-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   Progress Bars & Readiness Indicators
+   ========================================================================== */
+.lp-progress {
+  height: 8px;
+  background-color: var(--lp-sage-border);
+  border-radius: var(--lp-radius-pill);
+  overflow: hidden;
+}
+
+.lp-progress-bar-sage {
+  background-color: var(--lp-sage-primary);
+  border-radius: var(--lp-radius-pill);
+}
+
+.lp-progress-bar-gold {
+  background-color: var(--lp-accent-gold);
+  border-radius: var(--lp-radius-pill);
+}
+
+.lp-readiness-circle {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: conic-gradient(var(--lp-sage-primary) 0% 68%, var(--lp-sage-tint) 68% 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(78, 110, 88, 0.12);
+}
+
+.lp-readiness-inner {
+  width: 72px;
+  height: 72px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: var(--lp-sage-dark);
+  font-size: 1.15rem;
+  line-height: 1;
+}
+
+.lp-readiness-label {
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  color: var(--lp-text-muted);
+  margin-top: 2px;
+}
+
+/* ==========================================================================
+   Dashboard Layout & Reusable Sidebar
+   ========================================================================== */
+.lp-dashboard-wrapper {
+  min-height: calc(100vh - 75px);
+  display: flex;
+  flex-direction: column;
+}
+
+.lp-sidebar {
+  background-color: var(--lp-bg-surface);
+  border-right: var(--lp-border-light);
+  min-height: calc(100vh - 75px);
+  padding: 1.5rem 1rem;
+}
+
+.lp-sidebar-student-card {
+  padding: 1rem;
+  background-color: var(--lp-sage-subtle);
+  border: 1px solid var(--lp-sage-border);
+  border-radius: var(--lp-radius-md);
+  margin-bottom: 1.5rem;
+}
+
+.lp-sidebar-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.lp-sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.65rem 0.9rem;
+  color: var(--lp-text-body);
+  font-weight: 500;
+  font-size: 0.92rem;
+  border-radius: var(--lp-radius-md);
+  transition: var(--lp-transition);
+}
+
+.lp-sidebar-link:hover {
+  background-color: var(--lp-sage-subtle);
+  color: var(--lp-sage-primary);
+}
+
+.lp-sidebar-link.active {
+  background-color: var(--lp-sage-tint);
+  color: var(--lp-sage-dark);
+  font-weight: 600;
+  border-left: 3px solid var(--lp-sage-primary);
+}
+
+.lp-sidebar-link i {
+  font-size: 1.15rem;
+}
+
+/* ==========================================================================
+   Form Controls & Modern Inputs
+   ========================================================================== */
+.form-control, .form-select {
+  border: 1px solid var(--lp-sage-border);
+  border-radius: var(--lp-radius-md);
+  padding: 0.65rem 0.95rem;
+  font-size: 0.93rem;
+  background-color: #ffffff;
+  color: var(--lp-text-body);
+  transition: var(--lp-transition);
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--lp-sage-primary);
+  box-shadow: 0 0 0 0.2rem rgba(78, 110, 88, 0.15);
+  background-color: #ffffff;
+}
+
+.form-label {
+  font-weight: 600;
+  font-size: 0.88rem;
+  color: var(--lp-text-heading);
+  margin-bottom: 0.4rem;
+}
+
+/* ==========================================================================
+   Roadmap Vertical Timeline
+   ========================================================================== */
+.lp-timeline {
+  position: relative;
+  padding: 1.5rem 0 1.5rem 2.5rem;
+}
+
+.lp-timeline::before {
+  content: '';
+  position: absolute;
+  top: 15px;
+  bottom: 15px;
+  left: 17px;
+  width: 2px;
+  background-color: var(--lp-sage-border);
+}
+
+.lp-timeline-step {
+  position: relative;
+  margin-bottom: 2rem;
+}
+
+.lp-timeline-step:last-child {
+  margin-bottom: 0;
+}
+
+.lp-timeline-node {
+  position: absolute;
+  left: -2.5rem;
+  top: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  border: 2px solid var(--lp-sage-border);
+  color: var(--lp-text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  z-index: 2;
+  transition: var(--lp-transition);
+}
+
+.lp-timeline-step.completed .lp-timeline-node {
+  background-color: var(--lp-sage-primary);
+  border-color: var(--lp-sage-primary);
+  color: #ffffff;
+}
+
+.lp-timeline-step.active .lp-timeline-node {
+  background-color: #ffffff;
+  border-color: var(--lp-sage-primary);
+  color: var(--lp-sage-primary);
+  box-shadow: 0 0 0 4px var(--lp-sage-tint);
+}
+
+/* ==========================================================================
+   Skill Assessment Quiz Cards
+   ========================================================================== */
+.lp-quiz-option {
+  border: 1px solid var(--lp-sage-border);
+  background-color: var(--lp-bg-surface);
+  border-radius: var(--lp-radius-md);
+  padding: 1rem 1.25rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  transition: var(--lp-transition);
+  margin-bottom: 0.75rem;
+}
+
+.lp-quiz-option:hover {
+  background-color: var(--lp-sage-subtle);
+  border-color: var(--lp-sage-light);
+}
+
+.lp-quiz-option.selected {
+  background-color: var(--lp-sage-tint);
+  border-color: var(--lp-sage-primary);
+  box-shadow: 0 2px 6px rgba(78, 110, 88, 0.12);
+}
+
+.lp-code-snippet {
+  background-color: #232c25;
+  color: #e6eee8;
+  font-family: 'Fira Code', Consolas, Monaco, monospace;
+  font-size: 0.88rem;
+  padding: 1rem;
+  border-radius: var(--lp-radius-md);
+  margin: 1rem 0;
+  overflow-x: auto;
+}
+
+/* ==========================================================================
+   Custom Visual Charts & Momentum Pillars
+   ========================================================================== */
+.lp-bar-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 1.2rem;
+  height: 160px;
+  padding-top: 1rem;
+  border-bottom: 1px solid var(--lp-sage-border);
+}
+
+.lp-bar-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  justify-content: flex-end;
+}
+
+.lp-bar-pillar {
+  width: 100%;
+  max-width: 32px;
+  background-color: var(--lp-sage-tint);
+  border-radius: 6px 6px 0 0;
+  transition: height 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+}
+
+.lp-bar-pillar.active {
+  background-color: var(--lp-sage-primary);
+}
+
+.lp-bar-label {
+  font-size: 0.75rem;
+  color: var(--lp-text-muted);
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.lp-footer {
+  background-color: #ffffff;
+  border-top: 1px solid var(--lp-sage-border);
+  padding: 3rem 0 1.5rem;
+  color: var(--lp-text-muted);
+  font-size: 0.88rem;
+  margin-top: auto;
+}
+
+.lp-footer-title {
+  color: var(--lp-text-heading);
+  font-weight: 700;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.lp-footer-link {
+  color: var(--lp-text-muted);
+  display: block;
+  margin-bottom: 0.5rem;
+  transition: var(--lp-transition);
+}
+
+.lp-footer-link:hover {
+  color: var(--lp-sage-primary);
+  transform: translateX(2px);
+}
+
+/* Academic Project Tag */
+.lp-academic-tag {
+  background-color: var(--lp-sage-subtle);
+  border: 1px solid var(--lp-sage-border);
+  border-radius: var(--lp-radius-md);
+  padding: 0.75rem 1rem;
+  font-size: 0.82rem;
+  color: var(--lp-text-body);
+}
+
+/* ==========================================================================
+   Responsive Utilities
+   ========================================================================== */
+@media (max-width: 991.98px) {
+  .lp-sidebar {
+    min-height: auto;
+    border-right: none;
+    border-bottom: var(--lp-border-light);
+  }
+}

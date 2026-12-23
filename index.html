@@ -1,0 +1,312 @@
+
+{% extends 'base.html' %}
+
+{% block title %}LearnPath AI – Personalized Learning{% endblock %}
+
+{% block content %}
+
+<!-- Hero Section -->
+<section class="py-5" style="background-color: var(--lp-bg-cream-soft); border-bottom: 1px solid var(--lp-sage-border);">
+  <div class="container py-lg-4">
+
+    <!-- Login Options -->
+    <div class="d-flex justify-content-end flex-wrap gap-2 mb-4">
+      <a href="{{ url_for('login') }}" class="btn btn-sage-outline px-3 py-2">
+        <i class="bi bi-person-circle me-1"></i> Student Login
+      </a>
+
+    </div>
+
+    <div class="row align-items-center g-5">
+
+      <div class="col-lg-7">
+        <span class="lp-badge-sage mb-3 d-inline-flex align-items-center gap-2">
+          <i class="bi bi-mortarboard"></i> Your Learning Journey
+        </span>
+
+        <h1 class="display-5 fw-bold mb-3" style="color: var(--lp-sage-darker);">
+          Learn Better. Build Skills.
+          <span style="color: var(--lp-sage-primary);">Reach Your Goals.</span>
+        </h1>
+
+        <p class="lead text-muted mb-4">
+          Choose your dream career, discover your skill gaps, and follow a learning roadmap designed around your needs.
+        </p>
+
+        <div class="d-flex flex-wrap gap-3 mb-4">
+          <a href="{{ url_for('register') }}" class="btn btn-sage-primary px-4 py-2">
+            Get Started <i class="bi bi-arrow-right ms-1"></i>
+          </a>
+
+          <a href="{{ url_for('career_selection') }}" class="btn btn-sage-outline px-4 py-2">
+            Explore Careers
+          </a>
+        </div>
+
+        <div class="d-flex flex-wrap gap-4 text-muted small">
+          <span><i class="bi bi-check-circle-fill text-success me-1"></i> Skill Assessment</span>
+          <span><i class="bi bi-check-circle-fill text-success me-1"></i> Personalized Roadmaps</span>
+          <span><i class="bi bi-check-circle-fill text-success me-1"></i> Progress Tracking</span>
+        </div>
+      </div>
+
+      <!-- Roadmap Preview -->
+      <div class="col-lg-5">
+        <div class="lp-card p-4 shadow-md">
+
+          <div class="d-flex justify-content-between align-items-center mb-4">
+            <div>
+              <span class="badge bg-light text-dark border">Sample Roadmap</span>
+              <h6 class="fw-bold mt-2 mb-0">Machine Learning Engineer</h6>
+            </div>
+            <i class="bi bi-signpost-split fs-3 text-success"></i>
+          </div>
+
+          <div class="mb-3 p-3 rounded-3" style="background-color: var(--lp-sage-subtle);">
+            <div class="d-flex justify-content-between small mb-2">
+              <strong>Python Fundamentals</strong>
+              <span class="text-success">Completed</span>
+            </div>
+            <div class="lp-progress">
+              <div class="lp-progress-bar-sage" style="width: 100%;"></div>
+            </div>
+          </div>
+
+          <div class="mb-3 p-3 rounded-3 border">
+            <div class="d-flex justify-content-between small mb-2">
+              <strong>Data Handling</strong>
+              <span class="text-primary">In Progress</span>
+            </div>
+            <div class="lp-progress">
+              <div class="lp-progress-bar-sage" style="width: 60%;"></div>
+            </div>
+          </div>
+
+          <div class="p-3 rounded-3 border">
+            <div class="d-flex justify-content-between small mb-2">
+              <strong>Machine Learning</strong>
+              <span class="text-muted">Upcoming</span>
+            </div>
+            <div class="lp-progress">
+              <div class="lp-progress-bar-sage" style="width: 0%;"></div>
+            </div>
+          </div>
+
+          <div class="text-end mt-3">
+            <a href="{{ url_for('roadmap') }}" class="text-success text-decoration-none fw-semibold small">
+              View Roadmap <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Features Section -->
+<section class="py-5" style="background-color: var(--lp-bg-surface);">
+  <div class="container py-3">
+
+    <div class="text-center mb-5">
+      <span class="lp-badge-sage mb-2">What We Offer</span>
+      <h2 class="fw-bold">Your Learning, Made Easier</h2>
+      <p class="text-muted">Everything you need to move towards your career goal.</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="lp-card p-4 h-100 lp-card-hover">
+          <div class="lp-icon-circle mb-3">
+            <i class="bi bi-clipboard-check"></i>
+          </div>
+          <h5 class="fw-bold">Skill Assessment</h5>
+          <p class="text-muted small mb-0">
+            Evaluate your current knowledge and identify areas that need improvement.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="lp-card p-4 h-100 lp-card-hover">
+          <div class="lp-icon-circle mb-3">
+            <i class="bi bi-signpost-split"></i>
+          </div>
+          <h5 class="fw-bold">Personalized Roadmap</h5>
+          <p class="text-muted small mb-0">
+            Get an organized learning path based on your chosen career and assessment.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="lp-card p-4 h-100 lp-card-hover">
+          <div class="lp-icon-circle mb-3">
+            <i class="bi bi-graph-up-arrow"></i>
+          </div>
+          <h5 class="fw-bold">Progress Tracking</h5>
+          <p class="text-muted small mb-0">
+            Track completed topics and see how far you have progressed.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- How It Works -->
+<section class="py-5" style="background-color: var(--lp-bg-cream-soft); border-top: 1px solid var(--lp-sage-border); border-bottom: 1px solid var(--lp-sage-border);">
+
+  <div class="container py-3">
+
+    <div class="text-center mb-5">
+      <span class="lp-badge-sage mb-2">Getting Started</span>
+      <h2 class="fw-bold">How It Works</h2>
+      <p class="text-muted">Four simple steps to begin your learning journey.</p>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-3">
+        <div class="lp-card p-4 text-center h-100">
+          <div class="lp-icon-circle-lg mx-auto mb-3">
+            <i class="bi bi-briefcase"></i>
+          </div>
+          <span class="text-success small fw-bold">STEP 1</span>
+          <h6 class="fw-bold mt-2">Choose a Career</h6>
+          <p class="text-muted small mb-0">Select the career you want to pursue.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="lp-card p-4 text-center h-100">
+          <div class="lp-icon-circle-lg mx-auto mb-3">
+            <i class="bi bi-card-checklist"></i>
+          </div>
+          <span class="text-success small fw-bold">STEP 2</span>
+          <h6 class="fw-bold mt-2">Take Assessment</h6>
+          <p class="text-muted small mb-0">Answer questions about your current skills.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="lp-card p-4 text-center h-100">
+          <div class="lp-icon-circle-lg mx-auto mb-3">
+            <i class="bi bi-map"></i>
+          </div>
+          <span class="text-success small fw-bold">STEP 3</span>
+          <h6 class="fw-bold mt-2">Get Your Roadmap</h6>
+          <p class="text-muted small mb-0">Receive your personalized learning plan.</p>
+        </div>
+      </div>
+
+      <div class="col-md-3">
+        <div class="lp-card p-4 text-center h-100">
+          <div class="lp-icon-circle-lg mx-auto mb-3">
+            <i class="bi bi-trophy"></i>
+          </div>
+          <span class="text-success small fw-bold">STEP 4</span>
+          <h6 class="fw-bold mt-2">Track Progress</h6>
+          <p class="text-muted small mb-0">Complete topics and monitor your learning.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Career Paths -->
+<section class="py-5" style="background-color: var(--lp-bg-surface);">
+  <div class="container py-3">
+
+    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4">
+      <div>
+        <span class="lp-badge-sage mb-2">Explore</span>
+        <h2 class="fw-bold mb-1">Choose Your Career Path</h2>
+        <p class="text-muted small mb-0">Find the path that matches your interests.</p>
+      </div>
+
+      <a href="{{ url_for('career_selection') }}" class="btn btn-sage-outline btn-sm mt-3 mt-md-0">
+        View All Careers <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+
+    <div class="row g-4">
+
+      {% for career in careers %}
+
+      <div class="col-lg-4 col-md-6">
+        <div class="lp-card p-4 h-100 lp-card-hover d-flex flex-column justify-content-between">
+
+          <div>
+            <div class="d-flex justify-content-between align-items-start mb-3">
+              <div class="lp-icon-circle">
+                <i class="bi {{ career.icon }}"></i>
+              </div>
+
+              <span class="badge bg-success-subtle text-success">
+                {{ career.badge }}
+              </span>
+            </div>
+
+            <h5 class="fw-bold mb-1">{{ career.title }}</h5>
+
+            <p class="text-muted small mb-3">
+              {{ career.short_description }}
+            </p>
+
+            <div class="d-flex flex-wrap gap-1 mb-3">
+              {% for skill in career.skills[:4] %}
+              <span class="lp-badge-outline">{{ skill.name }}</span>
+              {% endfor %}
+            </div>
+          </div>
+
+          <div class="pt-3 border-top border-light-subtle d-flex justify-content-between align-items-center">
+            <span class="small text-muted">
+              <i class="bi bi-clock me-1"></i> {{ career.duration }}
+            </span>
+
+            <a href="{{ url_for('skill_assessment', career=career.title) if is_authenticated else url_for('career_selection') }}"
+               class="btn btn-sm btn-sage-subtle">
+              Select Path
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+      {% endfor %}
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Final Call to Action -->
+<section class="py-5" style="background-color: var(--lp-sage-subtle); border-top: 1px solid var(--lp-sage-border);">
+  <div class="container text-center py-3">
+
+    <h2 class="fw-bold mb-3" style="color: var(--lp-sage-darker);">
+      Start Building Your Future Today
+    </h2>
+
+    <p class="text-muted mb-4">
+      Take the first step towards your dream career with LearnPath AI.
+    </p>
+
+    <a href="{{ url_for('register') }}" class="btn btn-sage-primary px-4 py-2">
+      Get Started <i class="bi bi-arrow-right ms-1"></i>
+    </a>
+
+  </div>
+</section>
+
+{% endblock %}

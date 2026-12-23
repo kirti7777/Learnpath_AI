@@ -1,0 +1,120 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Student Registration – LearnPath AI{% endblock %}
+
+{% block content %}
+<div class="py-5" style="background-color: var(--lp-bg-cream);">
+  <div class="container py-3">
+    <div class="row justify-content-center">
+      <div class="col-lg-8 col-xl-7">
+
+        <div class="lp-card p-4 p-md-5">
+
+          <!-- Heading -->
+          <div class="text-center mb-4">
+            <div class="lp-icon-circle-lg mx-auto mb-3">
+              <i class="bi bi-mortarboard-fill"></i>
+            </div>
+            <h3 class="fw-bold mb-1">Create Student Account</h3>
+            <p class="text-muted small">Enter your details to get started.</p>
+          </div>
+
+          <form action="{{ url_for('register') }}" method="POST">
+            <div class="row g-3">
+
+              <div class="col-md-6">
+                <label for="regFullName" class="form-label">Full Name *</label>
+                <input type="text" class="form-control" id="regFullName"
+                       name="full_name" placeholder="Enter your name"
+                       required value="{{ request.form.get('full_name', '') }}">
+              </div>
+
+              <div class="col-md-6">
+                <label for="regEmail" class="form-label">Email *</label>
+                <input type="email" class="form-control" id="regEmail"
+                       name="email" placeholder="Enter your email"
+                       required value="{{ request.form.get('email', '') }}">
+              </div>
+
+              <div class="col-md-6">
+                <label for="regUniversity" class="form-label">University / College *</label>
+                <input type="text" class="form-control" id="regUniversity"
+                       name="university" placeholder="Enter college name"
+                       required value="{{ request.form.get('university', '') }}">
+              </div>
+
+              <div class="col-md-6">
+                <label for="regMajor" class="form-label">Department *</label>
+                <select class="form-select" id="regMajor" name="major" required>
+                  <option value="">Select Department</option>
+                  <option value="Computer Science & Engineering" selected>Computer Science & Engineering</option>
+                  <option value="Information Technology">Information Technology</option>
+                  <option value="Artificial Intelligence & Data Science">Artificial Intelligence & Data Science</option>
+                  <option value="Electronics & Communication">Electronics & Communication</option>
+                  <option value="Software Systems">Software Systems</option>
+                </select>
+              </div>
+
+              <div class="col-md-6">
+                <label for="regYear" class="form-label">Academic Year *</label>
+                <select class="form-select" id="regYear" name="academic_year" required>
+                  <option value="">Select Year</option>
+                  <option value="1st Year (Freshman)">1st Year</option>
+                  <option value="2nd Year (Sophomore)">2nd Year</option>
+                  <option value="3rd Year (Junior)">3rd Year</option>
+                  <option value="4th Year (Senior Term)" selected>4th Year</option>
+                  <option value="Postgraduate / Masters">Postgraduate</option>
+                </select>
+              </div>
+
+              <div class="col-md-6">
+                <label for="regTargetCareer" class="form-label">Career Goal *</label>
+                <select class="form-select" id="regTargetCareer" name="target_career" required>
+                  <option value="AI & Machine Learning Engineer" selected>AI & Machine Learning Engineer</option>
+                  <option value="Full-Stack Web Developer">Full-Stack Web Developer</option>
+                  <option value="Cloud & DevOps Architect">Cloud & DevOps Architect</option>
+                  <option value="Data Scientist & Analytics Engineer">Data Scientist & Analytics Engineer</option>
+                  <option value="Cybersecurity & Defense Analyst">Cybersecurity & Defense Analyst</option>
+                  <option value="Mobile Application Engineer">Mobile Application Engineer</option>
+                </select>
+              </div>
+
+              <div class="col-md-6">
+                <label for="regPassword" class="form-label">Password *</label>
+                <input type="password" class="form-control" id="regPassword"
+                       name="password" placeholder="Enter password"
+                       minlength="6" required>
+              </div>
+
+              <div class="col-md-6">
+                <label for="regConfirmPassword" class="form-label">Confirm Password *</label>
+                <input type="password" class="form-control" id="regConfirmPassword"
+                       name="confirm_password" placeholder="Confirm password"
+                       minlength="6" required>
+              </div>
+
+              <div class="col-12 mt-4">
+                <button type="submit" class="btn btn-sage-primary w-100 py-2">
+                  <i class="bi bi-person-check me-1"></i>
+                  Create Account
+                </button>
+              </div>
+
+            </div>
+          </form>
+
+          <!-- Login Link -->
+          <div class="text-center mt-4 pt-3 border-top">
+            <span class="small text-muted">Already have an account?</span>
+            <a href="{{ url_for('login') }}" class="small fw-bold ms-1 text-success">
+              Sign In
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+{% endblock %}

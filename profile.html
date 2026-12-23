@@ -1,0 +1,223 @@
+
+{% extends 'base.html' %}
+
+{% block title %}My Profile – LearnPath AI{% endblock %}
+
+{% block content %}
+<div class="container-fluid px-0">
+  <div class="row g-0">
+
+    {% set active_page = 'profile' %}
+    {% include 'components/sidebar.html' %}
+
+    <div class="col-lg-9 col-xl-10 p-3 p-md-4 p-xl-5" style="background-color: var(--lp-bg-cream);">
+
+      <!-- Profile Header -->
+      <div class="lp-card p-4 mb-4">
+        <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between gap-3">
+
+          <div class="d-flex align-items-center gap-3">
+            <div class="lp-icon-circle-lg" style="width: 65px; height: 65px; font-size: 1.8rem; background-color: var(--lp-sage-tint); color: var(--lp-sage-dark);">
+              <i class="bi bi-person-circle"></i>
+            </div>
+
+            <div>
+              <h3 class="fw-bold mb-1">{{ overview.user.full_name }}</h3>
+              <p class="text-muted small mb-1">{{ overview.user.major }}</p>
+              <p class="text-muted small mb-0">{{ overview.user.email }}</p>
+            </div>
+          </div>
+
+          <a href="{{ url_for('dashboard') }}" class="btn btn-sage-outline btn-sm">
+            <i class="bi bi-speedometer2 me-1"></i> Dashboard
+          </a>
+
+        </div>
+      </div>
+
+      <!-- Profile Form -->
+      <form id="profileForm" action="{{ url_for('profile') }}" method="POST">
+
+        <div class="row g-4">
+
+          <!-- Student Information -->
+          <div class="col-lg-8">
+
+            <div class="lp-card p-4 mb-4">
+
+              <h5 class="fw-bold mb-3">
+                <i class="bi bi-person text-success me-2"></i>
+                Personal & Academic Details
+              </h5>
+
+              <div class="row g-3">
+
+                <div class="col-md-6">
+                  <label class="form-label">Full Name</label>
+                  <input type="text" class="form-control" name="full_name"
+                         value="{{ overview.user.full_name }}" required>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Department / Major</label>
+                  <input type="text" class="form-control" name="major"
+                         value="{{ overview.user.major }}" required>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">University / College</label>
+                  <input type="text" class="form-control" name="university"
+                         value="{{ overview.user.university }}" required>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Academic Year</label>
+                  <select class="form-select" name="academic_year">
+
+                    <option value="1st Year (Freshman)" {% if overview.user.academic_year == '1st Year (Freshman)' %}selected{% endif %}>1st Year</option>
+
+                    <option value="2nd Year (Sophomore)" {% if overview.user.academic_year == '2nd Year (Sophomore)' %}selected{% endif %}>2nd Year</option>
+
+                    <option value="3rd Year (Junior)" {% if overview.user.academic_year == '3rd Year (Junior)' %}selected{% endif %}>3rd Year</option>
+
+                    <option value="4th Year (Senior Term)" {% if overview.user.academic_year == '4th Year (Senior Term)' %}selected{% endif %}>4th Year</option>
+
+                    <option value="Postgraduate / Masters" {% if overview.user.academic_year == 'Postgraduate / Masters' %}selected{% endif %}>Postgraduate</option>
+
+                  </select>
+                </div>
+
+              </div>
+            </div>
+
+            <!-- Skills -->
+            <div class="lp-card p-4 mb-4">
+
+              <h5 class="fw-bold mb-3">
+                <i class="bi bi-code-slash text-success me-2"></i>
+                Technical Skills
+              </h5>
+
+              <label class="form-label">Programming Languages & Tools</label>
+              <input type="text" class="form-control" name="technical_skills"
+                     value="{{ overview.user.technical_skills or '' }}"
+                     placeholder="Example: Python, SQL, HTML, CSS">
+
+              <small class="text-muted">
+                Separate your skills using commas.
+              </small>
+
+            </div>
+
+            <!-- Learning Preferences -->
+            <div class="lp-card p-4">
+
+              <h5 class="fw-bold mb-3">
+                <i class="bi bi-book text-success me-2"></i>
+                Learning Preferences
+              </h5>
+
+              <div class="row g-3">
+
+                <div class="col-md-6">
+                  <label class="form-label">Weekly Study Hours</label>
+                  <select class="form-select" name="learning_pace">
+
+                    <option value="5 - 10 hours / week (Light Pace)" {% if overview.user.learning_pace == '5 - 10 hours / week (Light Pace)' %}selected{% endif %}>
+                      5–10 Hours
+                    </option>
+
+                    <option value="10 - 15 hours / week (Recommended Academic Pace)" {% if not overview.user.learning_pace or overview.user.learning_pace == '10 - 15 hours / week (Recommended Academic Pace)' %}selected{% endif %}>
+                      10–15 Hours
+                    </option>
+
+                    <option value="15 - 20 hours / week (Accelerated Boot Camp)" {% if overview.user.learning_pace == '15 - 20 hours / week (Accelerated Boot Camp)' %}selected{% endif %}>
+                      15–20 Hours
+                    </option>
+
+                  </select>
+                </div>
+
+                <div class="col-md-6">
+                  <label class="form-label">Learning Style</label>
+                  <select class="form-select" name="learning_modality">
+
+                    <option value="Project-First (Hands-on Repositories & Labs)" {% if not overview.user.learning_modality or overview.user.learning_modality == 'Project-First (Hands-on Repositories & Labs)' %}selected{% endif %}>
+                      Practical Learning
+                    </option>
+
+                    <option value="Theory & Mathematics First (Papers & Lectures)" {% if overview.user.learning_modality == 'Theory & Mathematics First (Papers & Lectures)' %}selected{% endif %}>
+                      Theory-Based Learning
+                    </option>
+
+                    <option value="Balanced Hybrid (Theory + Guided Projects)" {% if overview.user.learning_modality == 'Balanced Hybrid (Theory + Guided Projects)' %}selected{% endif %}>
+                      Both Theory & Practical
+                    </option>
+
+                  </select>
+                </div>
+
+                <div class="col-12">
+                  <label class="form-label">Target Industry</label>
+                  <input type="text" class="form-control" name="target_industry"
+                         value="{{ overview.user.target_industry or '' }}"
+                         placeholder="Example: Software Development, Data Science">
+                </div>
+
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Career Details -->
+          <div class="col-lg-4">
+
+            <div class="lp-card p-4 mb-4">
+
+              <h5 class="fw-bold mb-3">Career Goal</h5>
+
+              <div class="p-3 rounded-3 mb-3"
+                   style="background-color: var(--lp-sage-subtle); border: 1px solid var(--lp-sage-border);">
+
+                <i class="bi bi-briefcase text-success fs-4"></i>
+
+                <h6 class="fw-bold mt-2 mb-1">
+                  {{ overview.career.title }}
+                </h6>
+
+                <p class="small text-muted mb-0">
+                  Your selected career path
+                </p>
+
+              </div>
+
+              <a href="{{ url_for('career_selection') }}" class="btn btn-sage-outline btn-sm w-100">
+                <i class="bi bi-arrow-repeat me-1"></i> Change Career Goal
+              </a>
+
+            </div>
+
+            <!-- Save Changes -->
+            <div class="lp-card p-4">
+
+              <h5 class="fw-bold mb-2">Save Profile</h5>
+
+              <p class="small text-muted">
+                Update your details whenever your academic information or learning preferences change.
+              </p>
+
+              <button type="submit" class="btn btn-sage-primary w-100">
+                <i class="bi bi-check2-circle me-1"></i> Save Changes
+              </button>
+
+            </div>
+
+          </div>
+
+        </div>
+      </form>
+
+    </div>
+  </div>
+</div>
+{% endblock %}

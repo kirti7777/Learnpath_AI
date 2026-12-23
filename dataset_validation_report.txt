@@ -1,0 +1,116 @@
+======================================================================
+LearnPath AI - Data Preprocessing Pipeline
+======================================================================
+  Project Root : C:\Users\KIRTI\Desktop\learn
+  Custom Data  : C:\Users\KIRTI\Desktop\learn\data\custom
+  Raw OULAD    : C:\Users\KIRTI\Desktop\learn\data\raw
+  Output       : C:\Users\KIRTI\Desktop\learn\data\processed
+
+======================================================================
+SECTION A-1: Custom Career Skills Dataset (career_skills.csv)
+======================================================================
+  Loaded 91 rows x 11 columns
+  [Duplicates]  career_skills: removed 0 duplicate rows (91 -> 91)
+  [Missing]     career_skills: columns with nulls:
+                  prerequisite_topic: 29 nulls (31.9%)
+  [Fill]        'prerequisite_topic': 29 nulls -> 'None'
+  [Computed]    skill_gap recalculated from required - current (clamped >= 0)
+  [Derived]     gap_severity column added (None / Moderate / High)
+  [Encode]      'career_name' -> 'career_name_encoded' (6 unique values)
+  [Encode]      'skill_name' -> 'skill_name_encoded' (29 unique values)
+  [Encode]      'gap_severity' -> 'gap_severity_encoded' (3 unique values)
+  [Scale]       'current_proficiency' -> 'current_proficiency_scaled' (MinMax 0-1)
+  [Scale]       'required_proficiency' -> 'required_proficiency_scaled' (MinMax 0-1)
+  [Scale]       'skill_gap' -> 'skill_gap_scaled' (MinMax 0-1)
+  [Scale]       'estimated_hours' -> 'estimated_hours_scaled' (MinMax 0-1)
+  [Scale]       'priority' -> 'priority_scaled' (MinMax 0-1)
+  [SAVED]  C:\Users\KIRTI\Desktop\learn\data\processed\career_skills_processed.csv (91 rows)
+
+======================================================================
+SECTION A-2: Simulated Student Skill Profiles (student_skill_profiles.csv)
+======================================================================
+  NOTE: CUSTOM-CREATED training data - NOT real student data.
+  Loaded 82 rows x 10 columns
+  [Duplicates]  student_profiles: removed 0 duplicate rows (82 -> 82)
+  [Missing]     student_profiles: columns with nulls:
+                  prior_coursework: 36 nulls (43.9%)
+  [Fill]        'prior_coursework': 36 nulls -> 'None'
+  [Derived]     readiness_score column mapped from assessment_score
+  [Derived]     experience_band categorical column added
+  [Encode]      'career_name' -> 'career_name_encoded' (6 unique values)
+  [Encode]      'skill_name' -> 'skill_name_encoded' (29 unique values)
+  [Encode]      'experience_band' -> 'experience_band_encoded' (5 unique values)
+  [Scale]       'current_proficiency' -> 'current_proficiency_scaled' (MinMax 0-1)
+  [Scale]       'skill_gap' -> 'skill_gap_scaled' (MinMax 0-1)
+  [Scale]       'experience_months' -> 'experience_months_scaled' (MinMax 0-1)
+  [Scale]       'study_hours_per_week' -> 'study_hours_per_week_scaled' (MinMax 0-1)
+  [Scale]       'readiness_score' -> 'readiness_score_scaled' (MinMax 0-1)
+  [SAVED]  C:\Users\KIRTI\Desktop\learn\data\processed\student_profiles_processed.csv (82 rows)
+
+======================================================================
+SECTION A-3: Career Topics / Roadmap Data (career_topics.csv)
+======================================================================
+  Loaded 91 rows x 9 columns
+  [Duplicates]  career_topics: removed 0 duplicate rows (91 -> 91)
+  [Missing]     career_topics: columns with nulls:
+                  prerequisite_topic: 27 nulls (29.7%)
+  [Fill]        'prerequisite_topic': 27 nulls -> 'None'
+  [Encode]      'career_name' -> 'career_name_encoded' (6 unique values)
+  [Encode]      'phase_title' -> 'phase_title_encoded' (4 unique values)
+  [Encode]      'milestone_type' -> 'milestone_type_encoded' (3 unique values)
+  [Scale]       'phase' -> 'phase_scaled' (MinMax 0-1)
+  [Scale]       'priority' -> 'priority_scaled' (MinMax 0-1)
+  [Scale]       'estimated_hours' -> 'estimated_hours_scaled' (MinMax 0-1)
+  [SAVED]  C:\Users\KIRTI\Desktop\learn\data\processed\career_topics_processed.csv (91 rows)
+
++---------------------------------------------------------------------+
+|          OULAD FILES NOT FOUND -- ACTION REQUIRED                   |
++---------------------------------------------------------------------+
+| Download the OULAD dataset from:                                    |
+|   https://analyse.kmi.open.ac.uk/open_dataset                      |
+|                                                                     |
+| Place these CSV files inside:  data/raw/                            |
+|   - studentInfo.csv                                                 |
+|   - studentAssessment.csv                                           |
+|   - studentRegistration.csv                                         |
+|                                                                     |
+| Then re-run:   python ml/preprocess.py                              |
+|                                                                     |
+| The application and custom dataset work without OULAD files.       |
++---------------------------------------------------------------------+
+
+
++---------------------------------------------------------------------+
+|          OULAD FILES NOT FOUND -- ACTION REQUIRED                   |
++---------------------------------------------------------------------+
+| Download the OULAD dataset from:                                    |
+|   https://analyse.kmi.open.ac.uk/open_dataset                      |
+|                                                                     |
+| Place these CSV files inside:  data/raw/                            |
+|   - studentInfo.csv                                                 |
+|   - studentAssessment.csv                                           |
+|   - studentRegistration.csv                                         |
+|                                                                     |
+| Then re-run:   python ml/preprocess.py                              |
+|                                                                     |
+| The application and custom dataset work without OULAD files.       |
++---------------------------------------------------------------------+
+
+
+======================================================================
+SECTION C: ML Readiness Validation
+======================================================================
+
+  Career Skills dataset -- feature check:
+  [OK]  All required ML features present in career_skills_processed.csv
+  Target variable 'skill_gap' range: 0 - 2
+  Careers covered: ['Data Analyst', 'Data Scientist', 'Machine Learning Engineer', 'Python Developer', 'Software Developer', 'Web Developer']
+  Total training samples (skill records): 91
+  Total student profile records: 82
+
+  Skill gap class distribution (0=no gap, 1=moderate, 2=high):
+    Gap 0: 5 records (5.5%)
+    Gap 1: 42 records (46.2%)
+    Gap 2: 44 records (48.4%)
+
+  [READY]  Dataset prepared for Random Forest model training in Step 5.

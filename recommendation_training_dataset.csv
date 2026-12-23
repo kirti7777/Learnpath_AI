@@ -1,0 +1,1366 @@
+career_name,skill_name,topic_name,current_proficiency,required_proficiency,skill_gap,assessment_score,phase,estimated_hours,has_prerequisite,skill_importance,priority_level
+Data Scientist,Python & Data Wrangling,Python Basics for Data Science,1,3,2,19.4,1,10.0,0,1,High Priority
+Data Scientist,Python & Data Wrangling,Python Basics for Data Science,1,3,2,30.3,1,10.0,0,1,High Priority
+Data Scientist,Python & Data Wrangling,Python Basics for Data Science,1,3,2,34.5,1,10.0,0,1,High Priority
+Data Scientist,Python & Data Wrangling,Python Basics for Data Science,1,3,2,38.5,1,10.0,0,1,High Priority
+Data Scientist,Python & Data Wrangling,Python Basics for Data Science,1,3,2,42.3,1,10.0,0,1,High Priority
+Data Scientist,Python & Data Wrangling,Python Basics for Data Science,2,3,1,50.3,1,10.0,0,1,Low Priority
+Data Scientist,Python & Data Wrangling,Python Basics for Data Science,2,3,1,57.8,1,10.0,0,1,Low Priority
+Data Scientist,Python & Data Wrangling,Python Basics for Data Science,2,3,1,68.5,1,10.0,0,1,Low Priority
+Data Scientist,Python & Data Wrangling,Python Basics for Data Science,2,3,1,72.5,1,10.0,0,1,Low Priority
+Data Scientist,Python & Data Wrangling,Python Basics for Data Science,2,3,1,79.0,1,10.0,0,1,Low Priority
+Data Scientist,Python & Data Wrangling,Python Basics for Data Science,3,3,0,79.6,1,10.0,0,1,Low Priority
+Data Scientist,Python & Data Wrangling,Python Basics for Data Science,3,3,0,90.3,1,10.0,0,1,Low Priority
+Data Scientist,Python & Data Wrangling,Python Basics for Data Science,3,3,0,95.0,1,10.0,0,1,Low Priority
+Data Scientist,Python & Data Wrangling,Python Basics for Data Science,3,3,0,96.6,1,10.0,0,1,Low Priority
+Data Scientist,Python & Data Wrangling,Python Basics for Data Science,3,3,0,98.4,1,10.0,0,1,Low Priority
+Data Scientist,Python & Data Wrangling,Pandas for Data Manipulation,1,3,2,18.4,1,12.0,1,1,High Priority
+Data Scientist,Python & Data Wrangling,Pandas for Data Manipulation,1,3,2,27.0,1,12.0,1,1,High Priority
+Data Scientist,Python & Data Wrangling,Pandas for Data Manipulation,1,3,2,33.4,1,12.0,1,1,High Priority
+Data Scientist,Python & Data Wrangling,Pandas for Data Manipulation,1,3,2,37.7,1,12.0,1,1,High Priority
+Data Scientist,Python & Data Wrangling,Pandas for Data Manipulation,1,3,2,43.0,1,12.0,1,1,High Priority
+Data Scientist,Python & Data Wrangling,Pandas for Data Manipulation,2,3,1,52.6,1,12.0,1,1,High Priority
+Data Scientist,Python & Data Wrangling,Pandas for Data Manipulation,2,3,1,58.2,1,12.0,1,1,High Priority
+Data Scientist,Python & Data Wrangling,Pandas for Data Manipulation,2,3,1,65.7,1,12.0,1,1,High Priority
+Data Scientist,Python & Data Wrangling,Pandas for Data Manipulation,2,3,1,71.3,1,12.0,1,1,High Priority
+Data Scientist,Python & Data Wrangling,Pandas for Data Manipulation,2,3,1,77.8,1,12.0,1,1,High Priority
+Data Scientist,Python & Data Wrangling,Pandas for Data Manipulation,3,3,0,83.4,1,12.0,1,1,Low Priority
+Data Scientist,Python & Data Wrangling,Pandas for Data Manipulation,3,3,0,86.5,1,12.0,1,1,Low Priority
+Data Scientist,Python & Data Wrangling,Pandas for Data Manipulation,3,3,0,93.4,1,12.0,1,1,Low Priority
+Data Scientist,Python & Data Wrangling,Pandas for Data Manipulation,3,3,0,98.5,1,12.0,1,1,Low Priority
+Data Scientist,Python & Data Wrangling,Pandas for Data Manipulation,3,3,0,97.7,1,12.0,1,1,Low Priority
+Data Scientist,Python & Data Wrangling,NumPy for Numerical Computing,1,3,2,20.5,1,8.0,1,2,High Priority
+Data Scientist,Python & Data Wrangling,NumPy for Numerical Computing,1,3,2,26.4,1,8.0,1,2,High Priority
+Data Scientist,Python & Data Wrangling,NumPy for Numerical Computing,1,3,2,31.1,1,8.0,1,2,High Priority
+Data Scientist,Python & Data Wrangling,NumPy for Numerical Computing,1,3,2,40.2,1,8.0,1,2,High Priority
+Data Scientist,Python & Data Wrangling,NumPy for Numerical Computing,1,3,2,46.3,1,8.0,1,2,High Priority
+Data Scientist,Python & Data Wrangling,NumPy for Numerical Computing,2,3,1,53.5,1,8.0,1,2,High Priority
+Data Scientist,Python & Data Wrangling,NumPy for Numerical Computing,2,3,1,59.0,1,8.0,1,2,High Priority
+Data Scientist,Python & Data Wrangling,NumPy for Numerical Computing,2,3,1,64.7,1,8.0,1,2,High Priority
+Data Scientist,Python & Data Wrangling,NumPy for Numerical Computing,2,3,1,72.9,1,8.0,1,2,High Priority
+Data Scientist,Python & Data Wrangling,NumPy for Numerical Computing,2,3,1,77.7,1,8.0,1,2,High Priority
+Data Scientist,Python & Data Wrangling,NumPy for Numerical Computing,3,3,0,80.1,1,8.0,1,2,Low Priority
+Data Scientist,Python & Data Wrangling,NumPy for Numerical Computing,3,3,0,88.0,1,8.0,1,2,Low Priority
+Data Scientist,Python & Data Wrangling,NumPy for Numerical Computing,3,3,0,91.0,1,8.0,1,2,Low Priority
+Data Scientist,Python & Data Wrangling,NumPy for Numerical Computing,3,3,0,100.0,1,8.0,1,2,Low Priority
+Data Scientist,Python & Data Wrangling,NumPy for Numerical Computing,3,3,0,98.8,1,8.0,1,2,Low Priority
+Data Scientist,Python & Data Wrangling,Advanced Data Cleaning Pipelines,1,3,2,20.8,3,10.0,1,2,Medium Priority
+Data Scientist,Python & Data Wrangling,Advanced Data Cleaning Pipelines,1,3,2,27.1,3,10.0,1,2,Medium Priority
+Data Scientist,Python & Data Wrangling,Advanced Data Cleaning Pipelines,1,3,2,33.4,3,10.0,1,2,Medium Priority
+Data Scientist,Python & Data Wrangling,Advanced Data Cleaning Pipelines,1,3,2,38.2,3,10.0,1,2,Medium Priority
+Data Scientist,Python & Data Wrangling,Advanced Data Cleaning Pipelines,1,3,2,42.4,3,10.0,1,2,Medium Priority
+Data Scientist,Python & Data Wrangling,Advanced Data Cleaning Pipelines,2,3,1,54.3,3,10.0,1,2,Medium Priority
+Data Scientist,Python & Data Wrangling,Advanced Data Cleaning Pipelines,2,3,1,61.4,3,10.0,1,2,Medium Priority
+Data Scientist,Python & Data Wrangling,Advanced Data Cleaning Pipelines,2,3,1,68.9,3,10.0,1,2,Medium Priority
+Data Scientist,Python & Data Wrangling,Advanced Data Cleaning Pipelines,2,3,1,74.0,3,10.0,1,2,Medium Priority
+Data Scientist,Python & Data Wrangling,Advanced Data Cleaning Pipelines,2,3,1,78.5,3,10.0,1,2,Medium Priority
+Data Scientist,Python & Data Wrangling,Advanced Data Cleaning Pipelines,3,3,0,84.1,3,10.0,1,2,Low Priority
+Data Scientist,Python & Data Wrangling,Advanced Data Cleaning Pipelines,3,3,0,85.9,3,10.0,1,2,Low Priority
+Data Scientist,Python & Data Wrangling,Advanced Data Cleaning Pipelines,3,3,0,91.8,3,10.0,1,2,Low Priority
+Data Scientist,Python & Data Wrangling,Advanced Data Cleaning Pipelines,3,3,0,95.7,3,10.0,1,2,Low Priority
+Data Scientist,Python & Data Wrangling,Advanced Data Cleaning Pipelines,3,3,0,99.1,3,10.0,1,2,Low Priority
+Data Scientist,Statistical Modeling & Inference,Descriptive Statistics,1,3,2,19.4,1,6.0,0,1,High Priority
+Data Scientist,Statistical Modeling & Inference,Descriptive Statistics,1,3,2,26.9,1,6.0,0,1,High Priority
+Data Scientist,Statistical Modeling & Inference,Descriptive Statistics,1,3,2,34.9,1,6.0,0,1,High Priority
+Data Scientist,Statistical Modeling & Inference,Descriptive Statistics,1,3,2,37.3,1,6.0,0,1,High Priority
+Data Scientist,Statistical Modeling & Inference,Descriptive Statistics,1,3,2,42.9,1,6.0,0,1,High Priority
+Data Scientist,Statistical Modeling & Inference,Descriptive Statistics,2,3,1,52.2,1,6.0,0,1,Low Priority
+Data Scientist,Statistical Modeling & Inference,Descriptive Statistics,2,3,1,58.2,1,6.0,0,1,Low Priority
+Data Scientist,Statistical Modeling & Inference,Descriptive Statistics,2,3,1,68.2,1,6.0,0,1,Low Priority
+Data Scientist,Statistical Modeling & Inference,Descriptive Statistics,2,3,1,69.9,1,6.0,0,1,Low Priority
+Data Scientist,Statistical Modeling & Inference,Descriptive Statistics,2,3,1,80.4,1,6.0,0,1,Low Priority
+Data Scientist,Statistical Modeling & Inference,Descriptive Statistics,3,3,0,83.4,1,6.0,0,1,Low Priority
+Data Scientist,Statistical Modeling & Inference,Descriptive Statistics,3,3,0,86.5,1,6.0,0,1,Low Priority
+Data Scientist,Statistical Modeling & Inference,Descriptive Statistics,3,3,0,90.8,1,6.0,0,1,Low Priority
+Data Scientist,Statistical Modeling & Inference,Descriptive Statistics,3,3,0,99.6,1,6.0,0,1,Low Priority
+Data Scientist,Statistical Modeling & Inference,Descriptive Statistics,3,3,0,100.0,1,6.0,0,1,Low Priority
+Data Scientist,Statistical Modeling & Inference,Probability Distributions,1,3,2,21.1,2,8.0,1,1,High Priority
+Data Scientist,Statistical Modeling & Inference,Probability Distributions,1,3,2,29.4,2,8.0,1,1,High Priority
+Data Scientist,Statistical Modeling & Inference,Probability Distributions,1,3,2,31.2,2,8.0,1,1,High Priority
+Data Scientist,Statistical Modeling & Inference,Probability Distributions,1,3,2,37.3,2,8.0,1,1,High Priority
+Data Scientist,Statistical Modeling & Inference,Probability Distributions,1,3,2,42.1,2,8.0,1,1,High Priority
+Data Scientist,Statistical Modeling & Inference,Probability Distributions,2,3,1,53.8,2,8.0,1,1,High Priority
+Data Scientist,Statistical Modeling & Inference,Probability Distributions,2,3,1,60.6,2,8.0,1,1,High Priority
+Data Scientist,Statistical Modeling & Inference,Probability Distributions,2,3,1,65.9,2,8.0,1,1,High Priority
+Data Scientist,Statistical Modeling & Inference,Probability Distributions,2,3,1,69.8,2,8.0,1,1,High Priority
+Data Scientist,Statistical Modeling & Inference,Probability Distributions,2,3,1,77.1,2,8.0,1,1,High Priority
+Data Scientist,Statistical Modeling & Inference,Probability Distributions,3,3,0,81.1,2,8.0,1,1,Low Priority
+Data Scientist,Statistical Modeling & Inference,Probability Distributions,3,3,0,89.1,2,8.0,1,1,Low Priority
+Data Scientist,Statistical Modeling & Inference,Probability Distributions,3,3,0,94.0,2,8.0,1,1,Low Priority
+Data Scientist,Statistical Modeling & Inference,Probability Distributions,3,3,0,99.9,2,8.0,1,1,Low Priority
+Data Scientist,Statistical Modeling & Inference,Probability Distributions,3,3,0,99.9,2,8.0,1,1,Low Priority
+Data Scientist,Statistical Modeling & Inference,Hypothesis Testing & A/B Testing,1,3,2,18.1,2,10.0,1,2,High Priority
+Data Scientist,Statistical Modeling & Inference,Hypothesis Testing & A/B Testing,1,3,2,29.1,2,10.0,1,2,High Priority
+Data Scientist,Statistical Modeling & Inference,Hypothesis Testing & A/B Testing,1,3,2,34.6,2,10.0,1,2,High Priority
+Data Scientist,Statistical Modeling & Inference,Hypothesis Testing & A/B Testing,1,3,2,38.3,2,10.0,1,2,High Priority
+Data Scientist,Statistical Modeling & Inference,Hypothesis Testing & A/B Testing,1,3,2,45.4,2,10.0,1,2,High Priority
+Data Scientist,Statistical Modeling & Inference,Hypothesis Testing & A/B Testing,2,3,1,52.0,2,10.0,1,2,High Priority
+Data Scientist,Statistical Modeling & Inference,Hypothesis Testing & A/B Testing,2,3,1,60.1,2,10.0,1,2,High Priority
+Data Scientist,Statistical Modeling & Inference,Hypothesis Testing & A/B Testing,2,3,1,66.3,2,10.0,1,2,High Priority
+Data Scientist,Statistical Modeling & Inference,Hypothesis Testing & A/B Testing,2,3,1,69.6,2,10.0,1,2,High Priority
+Data Scientist,Statistical Modeling & Inference,Hypothesis Testing & A/B Testing,2,3,1,76.0,2,10.0,1,2,High Priority
+Data Scientist,Statistical Modeling & Inference,Hypothesis Testing & A/B Testing,3,3,0,79.7,2,10.0,1,2,Low Priority
+Data Scientist,Statistical Modeling & Inference,Hypothesis Testing & A/B Testing,3,3,0,88.7,2,10.0,1,2,Low Priority
+Data Scientist,Statistical Modeling & Inference,Hypothesis Testing & A/B Testing,3,3,0,92.4,2,10.0,1,2,Low Priority
+Data Scientist,Statistical Modeling & Inference,Hypothesis Testing & A/B Testing,3,3,0,98.0,2,10.0,1,2,Low Priority
+Data Scientist,Statistical Modeling & Inference,Hypothesis Testing & A/B Testing,3,3,0,100.0,2,10.0,1,2,Low Priority
+Data Scientist,Statistical Modeling & Inference,Bayesian Inference,1,3,2,18.7,3,10.0,1,3,Medium Priority
+Data Scientist,Statistical Modeling & Inference,Bayesian Inference,1,3,2,27.6,3,10.0,1,3,Medium Priority
+Data Scientist,Statistical Modeling & Inference,Bayesian Inference,1,3,2,34.6,3,10.0,1,3,Medium Priority
+Data Scientist,Statistical Modeling & Inference,Bayesian Inference,1,3,2,36.6,3,10.0,1,3,Medium Priority
+Data Scientist,Statistical Modeling & Inference,Bayesian Inference,1,3,2,41.9,3,10.0,1,3,Medium Priority
+Data Scientist,Statistical Modeling & Inference,Bayesian Inference,2,3,1,50.9,3,10.0,1,3,Medium Priority
+Data Scientist,Statistical Modeling & Inference,Bayesian Inference,2,3,1,58.3,3,10.0,1,3,Medium Priority
+Data Scientist,Statistical Modeling & Inference,Bayesian Inference,2,3,1,68.8,3,10.0,1,3,Medium Priority
+Data Scientist,Statistical Modeling & Inference,Bayesian Inference,2,3,1,73.5,3,10.0,1,3,Medium Priority
+Data Scientist,Statistical Modeling & Inference,Bayesian Inference,2,3,1,78.7,3,10.0,1,3,Medium Priority
+Data Scientist,Statistical Modeling & Inference,Bayesian Inference,3,3,0,83.9,3,10.0,1,3,Low Priority
+Data Scientist,Statistical Modeling & Inference,Bayesian Inference,3,3,0,89.5,3,10.0,1,3,Low Priority
+Data Scientist,Statistical Modeling & Inference,Bayesian Inference,3,3,0,91.7,3,10.0,1,3,Low Priority
+Data Scientist,Statistical Modeling & Inference,Bayesian Inference,3,3,0,100.0,3,10.0,1,3,Low Priority
+Data Scientist,Statistical Modeling & Inference,Bayesian Inference,3,3,0,100.0,3,10.0,1,3,Low Priority
+Data Scientist,Machine Learning Algorithms,Scikit-Learn Fundamentals,1,3,2,21.5,2,10.0,0,1,High Priority
+Data Scientist,Machine Learning Algorithms,Scikit-Learn Fundamentals,1,3,2,30.0,2,10.0,0,1,High Priority
+Data Scientist,Machine Learning Algorithms,Scikit-Learn Fundamentals,1,3,2,32.4,2,10.0,0,1,High Priority
+Data Scientist,Machine Learning Algorithms,Scikit-Learn Fundamentals,1,3,2,36.1,2,10.0,0,1,High Priority
+Data Scientist,Machine Learning Algorithms,Scikit-Learn Fundamentals,1,3,2,42.6,2,10.0,0,1,High Priority
+Data Scientist,Machine Learning Algorithms,Scikit-Learn Fundamentals,2,3,1,51.6,2,10.0,0,1,High Priority
+Data Scientist,Machine Learning Algorithms,Scikit-Learn Fundamentals,2,3,1,61.6,2,10.0,0,1,High Priority
+Data Scientist,Machine Learning Algorithms,Scikit-Learn Fundamentals,2,3,1,68.5,2,10.0,0,1,High Priority
+Data Scientist,Machine Learning Algorithms,Scikit-Learn Fundamentals,2,3,1,69.5,2,10.0,0,1,High Priority
+Data Scientist,Machine Learning Algorithms,Scikit-Learn Fundamentals,2,3,1,78.1,2,10.0,0,1,High Priority
+Data Scientist,Machine Learning Algorithms,Scikit-Learn Fundamentals,3,3,0,81.6,2,10.0,0,1,Low Priority
+Data Scientist,Machine Learning Algorithms,Scikit-Learn Fundamentals,3,3,0,86.6,2,10.0,0,1,Low Priority
+Data Scientist,Machine Learning Algorithms,Scikit-Learn Fundamentals,3,3,0,91.4,2,10.0,0,1,Low Priority
+Data Scientist,Machine Learning Algorithms,Scikit-Learn Fundamentals,3,3,0,97.2,2,10.0,0,1,Low Priority
+Data Scientist,Machine Learning Algorithms,Scikit-Learn Fundamentals,3,3,0,100.0,2,10.0,0,1,Low Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Regression,1,3,2,19.1,2,10.0,1,1,High Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Regression,1,3,2,28.1,2,10.0,1,1,High Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Regression,1,3,2,34.3,2,10.0,1,1,High Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Regression,1,3,2,37.3,2,10.0,1,1,High Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Regression,1,3,2,46.4,2,10.0,1,1,High Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Regression,2,3,1,54.3,2,10.0,1,1,High Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Regression,2,3,1,58.8,2,10.0,1,1,High Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Regression,2,3,1,66.7,2,10.0,1,1,High Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Regression,2,3,1,71.0,2,10.0,1,1,High Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Regression,2,3,1,76.9,2,10.0,1,1,High Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Regression,3,3,0,79.7,2,10.0,1,1,Low Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Regression,3,3,0,88.5,2,10.0,1,1,Low Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Regression,3,3,0,93.3,2,10.0,1,1,Low Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Regression,3,3,0,95.8,2,10.0,1,1,Low Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Regression,3,3,0,98.9,2,10.0,1,1,Low Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Classification,1,3,2,22.0,3,12.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Classification,1,3,2,26.7,3,12.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Classification,1,3,2,31.5,3,12.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Classification,1,3,2,37.9,3,12.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Classification,1,3,2,46.4,3,12.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Classification,2,3,1,50.7,3,12.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Classification,2,3,1,60.9,3,12.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Classification,2,3,1,68.0,3,12.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Classification,2,3,1,70.7,3,12.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Classification,2,3,1,79.1,3,12.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Classification,3,3,0,81.3,3,12.0,1,2,Low Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Classification,3,3,0,88.7,3,12.0,1,2,Low Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Classification,3,3,0,94.0,3,12.0,1,2,Low Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Classification,3,3,0,98.2,3,12.0,1,2,Low Priority
+Data Scientist,Machine Learning Algorithms,Supervised Learning – Classification,3,3,0,98.0,3,12.0,1,2,Low Priority
+Data Scientist,Machine Learning Algorithms,Unsupervised Learning,1,3,2,21.7,3,10.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Unsupervised Learning,1,3,2,27.1,3,10.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Unsupervised Learning,1,3,2,31.7,3,10.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Unsupervised Learning,1,3,2,35.7,3,10.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Unsupervised Learning,1,3,2,44.5,3,10.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Unsupervised Learning,2,3,1,52.9,3,10.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Unsupervised Learning,2,3,1,57.6,3,10.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Unsupervised Learning,2,3,1,66.8,3,10.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Unsupervised Learning,2,3,1,70.6,3,10.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Unsupervised Learning,2,3,1,78.7,3,10.0,1,2,Medium Priority
+Data Scientist,Machine Learning Algorithms,Unsupervised Learning,3,3,0,80.4,3,10.0,1,2,Low Priority
+Data Scientist,Machine Learning Algorithms,Unsupervised Learning,3,3,0,89.0,3,10.0,1,2,Low Priority
+Data Scientist,Machine Learning Algorithms,Unsupervised Learning,3,3,0,92.7,3,10.0,1,2,Low Priority
+Data Scientist,Machine Learning Algorithms,Unsupervised Learning,3,3,0,100.0,3,10.0,1,2,Low Priority
+Data Scientist,Machine Learning Algorithms,Unsupervised Learning,3,3,0,98.2,3,10.0,1,2,Low Priority
+Data Scientist,Machine Learning Algorithms,Model Tuning & Selection,1,3,2,19.2,4,12.0,1,3,Medium Priority
+Data Scientist,Machine Learning Algorithms,Model Tuning & Selection,1,3,2,26.1,4,12.0,1,3,Medium Priority
+Data Scientist,Machine Learning Algorithms,Model Tuning & Selection,1,3,2,35.4,4,12.0,1,3,Medium Priority
+Data Scientist,Machine Learning Algorithms,Model Tuning & Selection,1,3,2,39.9,4,12.0,1,3,Medium Priority
+Data Scientist,Machine Learning Algorithms,Model Tuning & Selection,1,3,2,42.8,4,12.0,1,3,Medium Priority
+Data Scientist,Machine Learning Algorithms,Model Tuning & Selection,2,3,1,52.8,4,12.0,1,3,Low Priority
+Data Scientist,Machine Learning Algorithms,Model Tuning & Selection,2,3,1,61.6,4,12.0,1,3,Low Priority
+Data Scientist,Machine Learning Algorithms,Model Tuning & Selection,2,3,1,67.0,4,12.0,1,3,Low Priority
+Data Scientist,Machine Learning Algorithms,Model Tuning & Selection,2,3,1,72.1,4,12.0,1,3,Low Priority
+Data Scientist,Machine Learning Algorithms,Model Tuning & Selection,2,3,1,76.7,4,12.0,1,3,Low Priority
+Data Scientist,Machine Learning Algorithms,Model Tuning & Selection,3,3,0,80.0,4,12.0,1,3,Medium Priority
+Data Scientist,Machine Learning Algorithms,Model Tuning & Selection,3,3,0,90.0,4,12.0,1,3,Medium Priority
+Data Scientist,Machine Learning Algorithms,Model Tuning & Selection,3,3,0,95.3,4,12.0,1,3,Medium Priority
+Data Scientist,Machine Learning Algorithms,Model Tuning & Selection,3,3,0,98.7,4,12.0,1,3,Medium Priority
+Data Scientist,Machine Learning Algorithms,Model Tuning & Selection,3,3,0,99.2,4,12.0,1,3,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Matplotlib Fundamentals,1,3,2,19.2,2,6.0,0,1,High Priority
+Data Scientist,Data Visualization & Storytelling,Matplotlib Fundamentals,1,3,2,29.1,2,6.0,0,1,High Priority
+Data Scientist,Data Visualization & Storytelling,Matplotlib Fundamentals,1,3,2,35.3,2,6.0,0,1,High Priority
+Data Scientist,Data Visualization & Storytelling,Matplotlib Fundamentals,1,3,2,39.9,2,6.0,0,1,High Priority
+Data Scientist,Data Visualization & Storytelling,Matplotlib Fundamentals,1,3,2,45.4,2,6.0,0,1,High Priority
+Data Scientist,Data Visualization & Storytelling,Matplotlib Fundamentals,2,3,1,52.7,2,6.0,0,1,High Priority
+Data Scientist,Data Visualization & Storytelling,Matplotlib Fundamentals,2,3,1,57.9,2,6.0,0,1,High Priority
+Data Scientist,Data Visualization & Storytelling,Matplotlib Fundamentals,2,3,1,65.0,2,6.0,0,1,High Priority
+Data Scientist,Data Visualization & Storytelling,Matplotlib Fundamentals,2,3,1,74.0,2,6.0,0,1,High Priority
+Data Scientist,Data Visualization & Storytelling,Matplotlib Fundamentals,2,3,1,78.5,2,6.0,0,1,High Priority
+Data Scientist,Data Visualization & Storytelling,Matplotlib Fundamentals,3,3,0,79.5,2,6.0,0,1,Low Priority
+Data Scientist,Data Visualization & Storytelling,Matplotlib Fundamentals,3,3,0,86.0,2,6.0,0,1,Low Priority
+Data Scientist,Data Visualization & Storytelling,Matplotlib Fundamentals,3,3,0,94.1,2,6.0,0,1,Low Priority
+Data Scientist,Data Visualization & Storytelling,Matplotlib Fundamentals,3,3,0,95.5,2,6.0,0,1,Low Priority
+Data Scientist,Data Visualization & Storytelling,Matplotlib Fundamentals,3,3,0,98.3,2,6.0,0,1,Low Priority
+Data Scientist,Data Visualization & Storytelling,Seaborn for Statistical Plots,1,3,2,20.2,3,6.0,1,2,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Seaborn for Statistical Plots,1,3,2,29.0,3,6.0,1,2,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Seaborn for Statistical Plots,1,3,2,34.1,3,6.0,1,2,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Seaborn for Statistical Plots,1,3,2,36.6,3,6.0,1,2,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Seaborn for Statistical Plots,1,3,2,45.1,3,6.0,1,2,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Seaborn for Statistical Plots,2,3,1,50.7,3,6.0,1,2,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Seaborn for Statistical Plots,2,3,1,59.1,3,6.0,1,2,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Seaborn for Statistical Plots,2,3,1,67.9,3,6.0,1,2,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Seaborn for Statistical Plots,2,3,1,72.7,3,6.0,1,2,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Seaborn for Statistical Plots,2,3,1,79.7,3,6.0,1,2,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Seaborn for Statistical Plots,3,3,0,82.8,3,6.0,1,2,Low Priority
+Data Scientist,Data Visualization & Storytelling,Seaborn for Statistical Plots,3,3,0,88.3,3,6.0,1,2,Low Priority
+Data Scientist,Data Visualization & Storytelling,Seaborn for Statistical Plots,3,3,0,91.3,3,6.0,1,2,Low Priority
+Data Scientist,Data Visualization & Storytelling,Seaborn for Statistical Plots,3,3,0,97.3,3,6.0,1,2,Low Priority
+Data Scientist,Data Visualization & Storytelling,Seaborn for Statistical Plots,3,3,0,98.8,3,6.0,1,2,Low Priority
+Data Scientist,Data Visualization & Storytelling,Interactive Dashboards with Plotly,1,3,2,18.7,4,10.0,1,3,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Interactive Dashboards with Plotly,1,3,2,30.4,4,10.0,1,3,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Interactive Dashboards with Plotly,1,3,2,32.8,4,10.0,1,3,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Interactive Dashboards with Plotly,1,3,2,40.0,4,10.0,1,3,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Interactive Dashboards with Plotly,1,3,2,44.7,4,10.0,1,3,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Interactive Dashboards with Plotly,2,3,1,53.5,4,10.0,1,3,Low Priority
+Data Scientist,Data Visualization & Storytelling,Interactive Dashboards with Plotly,2,3,1,60.0,4,10.0,1,3,Low Priority
+Data Scientist,Data Visualization & Storytelling,Interactive Dashboards with Plotly,2,3,1,67.1,4,10.0,1,3,Low Priority
+Data Scientist,Data Visualization & Storytelling,Interactive Dashboards with Plotly,2,3,1,72.0,4,10.0,1,3,Low Priority
+Data Scientist,Data Visualization & Storytelling,Interactive Dashboards with Plotly,2,3,1,76.5,4,10.0,1,3,Low Priority
+Data Scientist,Data Visualization & Storytelling,Interactive Dashboards with Plotly,3,3,0,83.1,4,10.0,1,3,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Interactive Dashboards with Plotly,3,3,0,86.9,4,10.0,1,3,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Interactive Dashboards with Plotly,3,3,0,90.9,4,10.0,1,3,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Interactive Dashboards with Plotly,3,3,0,98.7,4,10.0,1,3,Medium Priority
+Data Scientist,Data Visualization & Storytelling,Interactive Dashboards with Plotly,3,3,0,98.4,4,10.0,1,3,Medium Priority
+Data Scientist,SQL & Analytical Querying,SQL Basics,1,3,2,22.2,1,8.0,0,1,High Priority
+Data Scientist,SQL & Analytical Querying,SQL Basics,1,3,2,30.3,1,8.0,0,1,High Priority
+Data Scientist,SQL & Analytical Querying,SQL Basics,1,3,2,35.4,1,8.0,0,1,High Priority
+Data Scientist,SQL & Analytical Querying,SQL Basics,1,3,2,37.4,1,8.0,0,1,High Priority
+Data Scientist,SQL & Analytical Querying,SQL Basics,1,3,2,41.6,1,8.0,0,1,High Priority
+Data Scientist,SQL & Analytical Querying,SQL Basics,2,3,1,54.1,1,8.0,0,1,Low Priority
+Data Scientist,SQL & Analytical Querying,SQL Basics,2,3,1,59.6,1,8.0,0,1,Low Priority
+Data Scientist,SQL & Analytical Querying,SQL Basics,2,3,1,69.0,1,8.0,0,1,Low Priority
+Data Scientist,SQL & Analytical Querying,SQL Basics,2,3,1,74.3,1,8.0,0,1,Low Priority
+Data Scientist,SQL & Analytical Querying,SQL Basics,2,3,1,79.8,1,8.0,0,1,Low Priority
+Data Scientist,SQL & Analytical Querying,SQL Basics,3,3,0,81.0,1,8.0,0,1,Low Priority
+Data Scientist,SQL & Analytical Querying,SQL Basics,3,3,0,87.4,1,8.0,0,1,Low Priority
+Data Scientist,SQL & Analytical Querying,SQL Basics,3,3,0,95.1,1,8.0,0,1,Low Priority
+Data Scientist,SQL & Analytical Querying,SQL Basics,3,3,0,97.1,1,8.0,0,1,Low Priority
+Data Scientist,SQL & Analytical Querying,SQL Basics,3,3,0,98.3,1,8.0,0,1,Low Priority
+Data Scientist,SQL & Analytical Querying,Multi-table Joins & Subqueries,1,3,2,20.3,2,8.0,1,1,High Priority
+Data Scientist,SQL & Analytical Querying,Multi-table Joins & Subqueries,1,3,2,30.2,2,8.0,1,1,High Priority
+Data Scientist,SQL & Analytical Querying,Multi-table Joins & Subqueries,1,3,2,34.3,2,8.0,1,1,High Priority
+Data Scientist,SQL & Analytical Querying,Multi-table Joins & Subqueries,1,3,2,38.4,2,8.0,1,1,High Priority
+Data Scientist,SQL & Analytical Querying,Multi-table Joins & Subqueries,1,3,2,42.0,2,8.0,1,1,High Priority
+Data Scientist,SQL & Analytical Querying,Multi-table Joins & Subqueries,2,3,1,52.6,2,8.0,1,1,High Priority
+Data Scientist,SQL & Analytical Querying,Multi-table Joins & Subqueries,2,3,1,62.5,2,8.0,1,1,High Priority
+Data Scientist,SQL & Analytical Querying,Multi-table Joins & Subqueries,2,3,1,64.9,2,8.0,1,1,High Priority
+Data Scientist,SQL & Analytical Querying,Multi-table Joins & Subqueries,2,3,1,72.1,2,8.0,1,1,High Priority
+Data Scientist,SQL & Analytical Querying,Multi-table Joins & Subqueries,2,3,1,79.9,2,8.0,1,1,High Priority
+Data Scientist,SQL & Analytical Querying,Multi-table Joins & Subqueries,3,3,0,83.2,2,8.0,1,1,Low Priority
+Data Scientist,SQL & Analytical Querying,Multi-table Joins & Subqueries,3,3,0,89.0,2,8.0,1,1,Low Priority
+Data Scientist,SQL & Analytical Querying,Multi-table Joins & Subqueries,3,3,0,94.3,2,8.0,1,1,Low Priority
+Data Scientist,SQL & Analytical Querying,Multi-table Joins & Subqueries,3,3,0,97.3,2,8.0,1,1,Low Priority
+Data Scientist,SQL & Analytical Querying,Multi-table Joins & Subqueries,3,3,0,99.0,2,8.0,1,1,Low Priority
+Data Scientist,SQL & Analytical Querying,Window Functions & CTEs,1,3,2,21.5,3,8.0,1,2,Medium Priority
+Data Scientist,SQL & Analytical Querying,Window Functions & CTEs,1,3,2,29.6,3,8.0,1,2,Medium Priority
+Data Scientist,SQL & Analytical Querying,Window Functions & CTEs,1,3,2,35.1,3,8.0,1,2,Medium Priority
+Data Scientist,SQL & Analytical Querying,Window Functions & CTEs,1,3,2,40.1,3,8.0,1,2,Medium Priority
+Data Scientist,SQL & Analytical Querying,Window Functions & CTEs,1,3,2,44.1,3,8.0,1,2,Medium Priority
+Data Scientist,SQL & Analytical Querying,Window Functions & CTEs,2,3,1,52.0,3,8.0,1,2,Medium Priority
+Data Scientist,SQL & Analytical Querying,Window Functions & CTEs,2,3,1,61.5,3,8.0,1,2,Medium Priority
+Data Scientist,SQL & Analytical Querying,Window Functions & CTEs,2,3,1,67.4,3,8.0,1,2,Medium Priority
+Data Scientist,SQL & Analytical Querying,Window Functions & CTEs,2,3,1,73.0,3,8.0,1,2,Medium Priority
+Data Scientist,SQL & Analytical Querying,Window Functions & CTEs,2,3,1,79.5,3,8.0,1,2,Medium Priority
+Data Scientist,SQL & Analytical Querying,Window Functions & CTEs,3,3,0,84.0,3,8.0,1,2,Low Priority
+Data Scientist,SQL & Analytical Querying,Window Functions & CTEs,3,3,0,87.2,3,8.0,1,2,Low Priority
+Data Scientist,SQL & Analytical Querying,Window Functions & CTEs,3,3,0,92.7,3,8.0,1,2,Low Priority
+Data Scientist,SQL & Analytical Querying,Window Functions & CTEs,3,3,0,96.0,3,8.0,1,2,Low Priority
+Data Scientist,SQL & Analytical Querying,Window Functions & CTEs,3,3,0,100.0,3,8.0,1,2,Low Priority
+Machine Learning Engineer,Python for ML Engineering,Python OOP & Modules,1,3,2,17.7,1,10.0,0,1,High Priority
+Machine Learning Engineer,Python for ML Engineering,Python OOP & Modules,1,3,2,27.8,1,10.0,0,1,High Priority
+Machine Learning Engineer,Python for ML Engineering,Python OOP & Modules,1,3,2,33.5,1,10.0,0,1,High Priority
+Machine Learning Engineer,Python for ML Engineering,Python OOP & Modules,1,3,2,36.9,1,10.0,0,1,High Priority
+Machine Learning Engineer,Python for ML Engineering,Python OOP & Modules,1,3,2,44.5,1,10.0,0,1,High Priority
+Machine Learning Engineer,Python for ML Engineering,Python OOP & Modules,2,3,1,49.7,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Python for ML Engineering,Python OOP & Modules,2,3,1,57.7,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Python for ML Engineering,Python OOP & Modules,2,3,1,68.3,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Python for ML Engineering,Python OOP & Modules,2,3,1,71.3,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Python for ML Engineering,Python OOP & Modules,2,3,1,76.1,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Python for ML Engineering,Python OOP & Modules,3,3,0,82.1,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Python for ML Engineering,Python OOP & Modules,3,3,0,89.3,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Python for ML Engineering,Python OOP & Modules,3,3,0,91.9,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Python for ML Engineering,Python OOP & Modules,3,3,0,98.6,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Python for ML Engineering,Python OOP & Modules,3,3,0,97.9,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Python for ML Engineering,Python Performance Optimization,1,3,2,17.8,2,8.0,1,2,High Priority
+Machine Learning Engineer,Python for ML Engineering,Python Performance Optimization,1,3,2,28.2,2,8.0,1,2,High Priority
+Machine Learning Engineer,Python for ML Engineering,Python Performance Optimization,1,3,2,33.5,2,8.0,1,2,High Priority
+Machine Learning Engineer,Python for ML Engineering,Python Performance Optimization,1,3,2,38.7,2,8.0,1,2,High Priority
+Machine Learning Engineer,Python for ML Engineering,Python Performance Optimization,1,3,2,45.1,2,8.0,1,2,High Priority
+Machine Learning Engineer,Python for ML Engineering,Python Performance Optimization,2,3,1,54.4,2,8.0,1,2,High Priority
+Machine Learning Engineer,Python for ML Engineering,Python Performance Optimization,2,3,1,60.1,2,8.0,1,2,High Priority
+Machine Learning Engineer,Python for ML Engineering,Python Performance Optimization,2,3,1,65.8,2,8.0,1,2,High Priority
+Machine Learning Engineer,Python for ML Engineering,Python Performance Optimization,2,3,1,73.5,2,8.0,1,2,High Priority
+Machine Learning Engineer,Python for ML Engineering,Python Performance Optimization,2,3,1,76.9,2,8.0,1,2,High Priority
+Machine Learning Engineer,Python for ML Engineering,Python Performance Optimization,3,3,0,81.7,2,8.0,1,2,Low Priority
+Machine Learning Engineer,Python for ML Engineering,Python Performance Optimization,3,3,0,85.9,2,8.0,1,2,Low Priority
+Machine Learning Engineer,Python for ML Engineering,Python Performance Optimization,3,3,0,90.9,2,8.0,1,2,Low Priority
+Machine Learning Engineer,Python for ML Engineering,Python Performance Optimization,3,3,0,100.0,2,8.0,1,2,Low Priority
+Machine Learning Engineer,Python for ML Engineering,Python Performance Optimization,3,3,0,100.0,2,8.0,1,2,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Neural Network Fundamentals,1,3,2,21.0,1,12.0,0,1,High Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Neural Network Fundamentals,1,3,2,27.5,1,12.0,0,1,High Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Neural Network Fundamentals,1,3,2,31.7,1,12.0,0,1,High Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Neural Network Fundamentals,1,3,2,36.3,1,12.0,0,1,High Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Neural Network Fundamentals,1,3,2,42.8,1,12.0,0,1,High Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Neural Network Fundamentals,2,3,1,52.2,1,12.0,0,1,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Neural Network Fundamentals,2,3,1,61.1,1,12.0,0,1,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Neural Network Fundamentals,2,3,1,67.5,1,12.0,0,1,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Neural Network Fundamentals,2,3,1,70.9,1,12.0,0,1,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Neural Network Fundamentals,2,3,1,80.3,1,12.0,0,1,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Neural Network Fundamentals,3,3,0,83.2,1,12.0,0,1,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Neural Network Fundamentals,3,3,0,88.3,1,12.0,0,1,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Neural Network Fundamentals,3,3,0,93.9,1,12.0,0,1,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Neural Network Fundamentals,3,3,0,97.6,1,12.0,0,1,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Neural Network Fundamentals,3,3,0,98.7,1,12.0,0,1,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,PyTorch Basics,1,3,2,19.3,2,14.0,1,1,High Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,PyTorch Basics,1,3,2,29.3,2,14.0,1,1,High Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,PyTorch Basics,1,3,2,30.9,2,14.0,1,1,High Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,PyTorch Basics,1,3,2,36.1,2,14.0,1,1,High Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,PyTorch Basics,1,3,2,41.7,2,14.0,1,1,High Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,PyTorch Basics,2,3,1,49.7,2,14.0,1,1,High Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,PyTorch Basics,2,3,1,61.8,2,14.0,1,1,High Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,PyTorch Basics,2,3,1,67.7,2,14.0,1,1,High Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,PyTorch Basics,2,3,1,71.9,2,14.0,1,1,High Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,PyTorch Basics,2,3,1,76.0,2,14.0,1,1,High Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,PyTorch Basics,3,3,0,82.0,2,14.0,1,1,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,PyTorch Basics,3,3,0,87.9,2,14.0,1,1,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,PyTorch Basics,3,3,0,91.7,2,14.0,1,1,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,PyTorch Basics,3,3,0,97.7,2,14.0,1,1,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,PyTorch Basics,3,3,0,99.5,2,14.0,1,1,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,CNNs & Computer Vision,1,3,2,20.6,3,16.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,CNNs & Computer Vision,1,3,2,28.7,3,16.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,CNNs & Computer Vision,1,3,2,31.0,3,16.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,CNNs & Computer Vision,1,3,2,37.4,3,16.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,CNNs & Computer Vision,1,3,2,44.6,3,16.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,CNNs & Computer Vision,2,3,1,52.0,3,16.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,CNNs & Computer Vision,2,3,1,61.8,3,16.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,CNNs & Computer Vision,2,3,1,67.5,3,16.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,CNNs & Computer Vision,2,3,1,70.3,3,16.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,CNNs & Computer Vision,2,3,1,75.9,3,16.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,CNNs & Computer Vision,3,3,0,82.7,3,16.0,1,2,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,CNNs & Computer Vision,3,3,0,85.6,3,16.0,1,2,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,CNNs & Computer Vision,3,3,0,93.7,3,16.0,1,2,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,CNNs & Computer Vision,3,3,0,100.0,3,16.0,1,2,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,CNNs & Computer Vision,3,3,0,100.0,3,16.0,1,2,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,RNNs & Sequential Modelling,1,3,2,19.4,3,14.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,RNNs & Sequential Modelling,1,3,2,28.7,3,14.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,RNNs & Sequential Modelling,1,3,2,33.1,3,14.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,RNNs & Sequential Modelling,1,3,2,38.2,3,14.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,RNNs & Sequential Modelling,1,3,2,46.2,3,14.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,RNNs & Sequential Modelling,2,3,1,51.4,3,14.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,RNNs & Sequential Modelling,2,3,1,62.3,3,14.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,RNNs & Sequential Modelling,2,3,1,68.7,3,14.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,RNNs & Sequential Modelling,2,3,1,70.5,3,14.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,RNNs & Sequential Modelling,2,3,1,75.8,3,14.0,1,2,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,RNNs & Sequential Modelling,3,3,0,80.0,3,14.0,1,2,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,RNNs & Sequential Modelling,3,3,0,85.6,3,14.0,1,2,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,RNNs & Sequential Modelling,3,3,0,91.3,3,14.0,1,2,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,RNNs & Sequential Modelling,3,3,0,98.9,3,14.0,1,2,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,RNNs & Sequential Modelling,3,3,0,97.9,3,14.0,1,2,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Transformers & Attention,1,3,2,19.1,4,16.0,1,3,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Transformers & Attention,1,3,2,29.7,4,16.0,1,3,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Transformers & Attention,1,3,2,30.9,4,16.0,1,3,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Transformers & Attention,1,3,2,39.6,4,16.0,1,3,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Transformers & Attention,1,3,2,42.9,4,16.0,1,3,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Transformers & Attention,2,3,1,50.1,4,16.0,1,3,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Transformers & Attention,2,3,1,61.0,4,16.0,1,3,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Transformers & Attention,2,3,1,67.3,4,16.0,1,3,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Transformers & Attention,2,3,1,73.9,4,16.0,1,3,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Transformers & Attention,2,3,1,79.2,4,16.0,1,3,Low Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Transformers & Attention,3,3,0,83.5,4,16.0,1,3,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Transformers & Attention,3,3,0,86.9,4,16.0,1,3,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Transformers & Attention,3,3,0,91.7,4,16.0,1,3,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Transformers & Attention,3,3,0,99.3,4,16.0,1,3,Medium Priority
+Machine Learning Engineer,Deep Learning & Neural Networks,Transformers & Attention,3,3,0,100.0,4,16.0,1,3,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,Git & Version Control for ML,1,3,2,22.5,1,8.0,0,1,High Priority
+Machine Learning Engineer,MLOps & Model Deployment,Git & Version Control for ML,1,3,2,27.6,1,8.0,0,1,High Priority
+Machine Learning Engineer,MLOps & Model Deployment,Git & Version Control for ML,1,3,2,32.7,1,8.0,0,1,High Priority
+Machine Learning Engineer,MLOps & Model Deployment,Git & Version Control for ML,1,3,2,39.4,1,8.0,0,1,High Priority
+Machine Learning Engineer,MLOps & Model Deployment,Git & Version Control for ML,1,3,2,43.2,1,8.0,0,1,High Priority
+Machine Learning Engineer,MLOps & Model Deployment,Git & Version Control for ML,2,3,1,54.2,1,8.0,0,1,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Git & Version Control for ML,2,3,1,61.8,1,8.0,0,1,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Git & Version Control for ML,2,3,1,66.3,1,8.0,0,1,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Git & Version Control for ML,2,3,1,73.3,1,8.0,0,1,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Git & Version Control for ML,2,3,1,79.3,1,8.0,0,1,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Git & Version Control for ML,3,3,0,80.0,1,8.0,0,1,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Git & Version Control for ML,3,3,0,90.0,1,8.0,0,1,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Git & Version Control for ML,3,3,0,93.3,1,8.0,0,1,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Git & Version Control for ML,3,3,0,99.6,1,8.0,0,1,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Git & Version Control for ML,3,3,0,99.1,1,8.0,0,1,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Model Serialization & APIs,1,3,2,22.0,2,10.0,1,2,High Priority
+Machine Learning Engineer,MLOps & Model Deployment,Model Serialization & APIs,1,3,2,27.4,2,10.0,1,2,High Priority
+Machine Learning Engineer,MLOps & Model Deployment,Model Serialization & APIs,1,3,2,30.9,2,10.0,1,2,High Priority
+Machine Learning Engineer,MLOps & Model Deployment,Model Serialization & APIs,1,3,2,40.0,2,10.0,1,2,High Priority
+Machine Learning Engineer,MLOps & Model Deployment,Model Serialization & APIs,1,3,2,42.0,2,10.0,1,2,High Priority
+Machine Learning Engineer,MLOps & Model Deployment,Model Serialization & APIs,2,3,1,51.1,2,10.0,1,2,High Priority
+Machine Learning Engineer,MLOps & Model Deployment,Model Serialization & APIs,2,3,1,62.3,2,10.0,1,2,High Priority
+Machine Learning Engineer,MLOps & Model Deployment,Model Serialization & APIs,2,3,1,69.0,2,10.0,1,2,High Priority
+Machine Learning Engineer,MLOps & Model Deployment,Model Serialization & APIs,2,3,1,72.4,2,10.0,1,2,High Priority
+Machine Learning Engineer,MLOps & Model Deployment,Model Serialization & APIs,2,3,1,78.7,2,10.0,1,2,High Priority
+Machine Learning Engineer,MLOps & Model Deployment,Model Serialization & APIs,3,3,0,81.7,2,10.0,1,2,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Model Serialization & APIs,3,3,0,87.0,2,10.0,1,2,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Model Serialization & APIs,3,3,0,92.4,2,10.0,1,2,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Model Serialization & APIs,3,3,0,98.9,2,10.0,1,2,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Model Serialization & APIs,3,3,0,100.0,2,10.0,1,2,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Docker for ML Services,1,3,2,21.5,3,10.0,1,2,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,Docker for ML Services,1,3,2,29.4,3,10.0,1,2,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,Docker for ML Services,1,3,2,31.3,3,10.0,1,2,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,Docker for ML Services,1,3,2,38.0,3,10.0,1,2,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,Docker for ML Services,1,3,2,41.8,3,10.0,1,2,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,Docker for ML Services,2,3,1,52.2,3,10.0,1,2,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,Docker for ML Services,2,3,1,59.7,3,10.0,1,2,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,Docker for ML Services,2,3,1,68.6,3,10.0,1,2,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,Docker for ML Services,2,3,1,71.3,3,10.0,1,2,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,Docker for ML Services,2,3,1,76.1,3,10.0,1,2,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,Docker for ML Services,3,3,0,80.2,3,10.0,1,2,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Docker for ML Services,3,3,0,89.3,3,10.0,1,2,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Docker for ML Services,3,3,0,93.9,3,10.0,1,2,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Docker for ML Services,3,3,0,96.0,3,10.0,1,2,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,Docker for ML Services,3,3,0,97.9,3,10.0,1,2,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,CI/CD for ML Pipelines,1,3,2,21.0,4,10.0,1,3,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,CI/CD for ML Pipelines,1,3,2,25.9,4,10.0,1,3,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,CI/CD for ML Pipelines,1,3,2,34.9,4,10.0,1,3,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,CI/CD for ML Pipelines,1,3,2,39.0,4,10.0,1,3,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,CI/CD for ML Pipelines,1,3,2,41.9,4,10.0,1,3,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,CI/CD for ML Pipelines,2,3,1,49.9,4,10.0,1,3,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,CI/CD for ML Pipelines,2,3,1,62.4,4,10.0,1,3,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,CI/CD for ML Pipelines,2,3,1,66.1,4,10.0,1,3,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,CI/CD for ML Pipelines,2,3,1,71.4,4,10.0,1,3,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,CI/CD for ML Pipelines,2,3,1,79.6,4,10.0,1,3,Low Priority
+Machine Learning Engineer,MLOps & Model Deployment,CI/CD for ML Pipelines,3,3,0,84.2,4,10.0,1,3,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,CI/CD for ML Pipelines,3,3,0,90.4,4,10.0,1,3,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,CI/CD for ML Pipelines,3,3,0,94.6,4,10.0,1,3,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,CI/CD for ML Pipelines,3,3,0,97.4,4,10.0,1,3,Medium Priority
+Machine Learning Engineer,MLOps & Model Deployment,CI/CD for ML Pipelines,3,3,0,97.9,4,10.0,1,3,Medium Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Feature Engineering Techniques,1,3,2,21.4,1,10.0,0,1,High Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Feature Engineering Techniques,1,3,2,28.3,1,10.0,0,1,High Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Feature Engineering Techniques,1,3,2,32.9,1,10.0,0,1,High Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Feature Engineering Techniques,1,3,2,40.0,1,10.0,0,1,High Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Feature Engineering Techniques,1,3,2,42.1,1,10.0,0,1,High Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Feature Engineering Techniques,2,3,1,52.0,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Feature Engineering Techniques,2,3,1,57.6,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Feature Engineering Techniques,2,3,1,66.5,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Feature Engineering Techniques,2,3,1,69.8,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Feature Engineering Techniques,2,3,1,76.1,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Feature Engineering Techniques,3,3,0,80.1,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Feature Engineering Techniques,3,3,0,88.7,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Feature Engineering Techniques,3,3,0,94.5,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Feature Engineering Techniques,3,3,0,98.4,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Feature Engineering Techniques,3,3,0,100.0,1,10.0,0,1,Low Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Automated ML Pipelines,1,3,2,19.4,2,10.0,1,2,High Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Automated ML Pipelines,1,3,2,26.9,2,10.0,1,2,High Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Automated ML Pipelines,1,3,2,35.1,2,10.0,1,2,High Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Automated ML Pipelines,1,3,2,36.6,2,10.0,1,2,High Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Automated ML Pipelines,1,3,2,46.3,2,10.0,1,2,High Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Automated ML Pipelines,2,3,1,49.6,2,10.0,1,2,High Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Automated ML Pipelines,2,3,1,62.3,2,10.0,1,2,High Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Automated ML Pipelines,2,3,1,64.4,2,10.0,1,2,High Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Automated ML Pipelines,2,3,1,74.0,2,10.0,1,2,High Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Automated ML Pipelines,2,3,1,78.1,2,10.0,1,2,High Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Automated ML Pipelines,3,3,0,84.5,2,10.0,1,2,Low Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Automated ML Pipelines,3,3,0,85.9,2,10.0,1,2,Low Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Automated ML Pipelines,3,3,0,93.6,2,10.0,1,2,Low Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Automated ML Pipelines,3,3,0,100.0,2,10.0,1,2,Low Priority
+Machine Learning Engineer,Data Pipelines & Feature Engineering,Automated ML Pipelines,3,3,0,100.0,2,10.0,1,2,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Evaluation Metrics Deep Dive,1,3,2,20.6,1,8.0,0,1,High Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Evaluation Metrics Deep Dive,1,3,2,29.0,1,8.0,0,1,High Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Evaluation Metrics Deep Dive,1,3,2,33.1,1,8.0,0,1,High Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Evaluation Metrics Deep Dive,1,3,2,38.6,1,8.0,0,1,High Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Evaluation Metrics Deep Dive,1,3,2,44.4,1,8.0,0,1,High Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Evaluation Metrics Deep Dive,2,3,1,54.0,1,8.0,0,1,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Evaluation Metrics Deep Dive,2,3,1,57.7,1,8.0,0,1,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Evaluation Metrics Deep Dive,2,3,1,65.6,1,8.0,0,1,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Evaluation Metrics Deep Dive,2,3,1,74.3,1,8.0,0,1,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Evaluation Metrics Deep Dive,2,3,1,80.0,1,8.0,0,1,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Evaluation Metrics Deep Dive,3,3,0,81.8,1,8.0,0,1,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Evaluation Metrics Deep Dive,3,3,0,88.6,1,8.0,0,1,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Evaluation Metrics Deep Dive,3,3,0,92.2,1,8.0,0,1,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Evaluation Metrics Deep Dive,3,3,0,96.4,1,8.0,0,1,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Evaluation Metrics Deep Dive,3,3,0,99.8,1,8.0,0,1,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Hyperparameter Tuning at Scale,1,3,2,19.3,2,12.0,1,2,High Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Hyperparameter Tuning at Scale,1,3,2,28.4,2,12.0,1,2,High Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Hyperparameter Tuning at Scale,1,3,2,31.2,2,12.0,1,2,High Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Hyperparameter Tuning at Scale,1,3,2,40.4,2,12.0,1,2,High Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Hyperparameter Tuning at Scale,1,3,2,46.4,2,12.0,1,2,High Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Hyperparameter Tuning at Scale,2,3,1,53.0,2,12.0,1,2,High Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Hyperparameter Tuning at Scale,2,3,1,60.2,2,12.0,1,2,High Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Hyperparameter Tuning at Scale,2,3,1,65.7,2,12.0,1,2,High Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Hyperparameter Tuning at Scale,2,3,1,73.6,2,12.0,1,2,High Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Hyperparameter Tuning at Scale,2,3,1,78.9,2,12.0,1,2,High Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Hyperparameter Tuning at Scale,3,3,0,80.3,2,12.0,1,2,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Hyperparameter Tuning at Scale,3,3,0,90.1,2,12.0,1,2,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Hyperparameter Tuning at Scale,3,3,0,94.9,2,12.0,1,2,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Hyperparameter Tuning at Scale,3,3,0,100.0,2,12.0,1,2,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Hyperparameter Tuning at Scale,3,3,0,100.0,2,12.0,1,2,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Interpretable ML with SHAP,1,3,2,20.6,3,10.0,1,3,Medium Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Interpretable ML with SHAP,1,3,2,27.6,3,10.0,1,3,Medium Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Interpretable ML with SHAP,1,3,2,35.5,3,10.0,1,3,Medium Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Interpretable ML with SHAP,1,3,2,39.8,3,10.0,1,3,Medium Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Interpretable ML with SHAP,1,3,2,41.7,3,10.0,1,3,Medium Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Interpretable ML with SHAP,2,3,1,49.6,3,10.0,1,3,Medium Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Interpretable ML with SHAP,2,3,1,59.4,3,10.0,1,3,Medium Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Interpretable ML with SHAP,2,3,1,68.3,3,10.0,1,3,Medium Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Interpretable ML with SHAP,2,3,1,74.4,3,10.0,1,3,Medium Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Interpretable ML with SHAP,2,3,1,76.3,3,10.0,1,3,Medium Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Interpretable ML with SHAP,3,3,0,82.5,3,10.0,1,3,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Interpretable ML with SHAP,3,3,0,87.4,3,10.0,1,3,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Interpretable ML with SHAP,3,3,0,95.6,3,10.0,1,3,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Interpretable ML with SHAP,3,3,0,99.7,3,10.0,1,3,Low Priority
+Machine Learning Engineer,Model Evaluation & Optimization,Interpretable ML with SHAP,3,3,0,100.0,3,10.0,1,3,Low Priority
+Python Developer,Python Core Proficiency,Python Syntax & Control Flow,1,3,2,19.8,1,8.0,0,1,High Priority
+Python Developer,Python Core Proficiency,Python Syntax & Control Flow,1,3,2,27.6,1,8.0,0,1,High Priority
+Python Developer,Python Core Proficiency,Python Syntax & Control Flow,1,3,2,32.2,1,8.0,0,1,High Priority
+Python Developer,Python Core Proficiency,Python Syntax & Control Flow,1,3,2,35.8,1,8.0,0,1,High Priority
+Python Developer,Python Core Proficiency,Python Syntax & Control Flow,1,3,2,45.8,1,8.0,0,1,High Priority
+Python Developer,Python Core Proficiency,Python Syntax & Control Flow,2,3,1,53.6,1,8.0,0,1,Low Priority
+Python Developer,Python Core Proficiency,Python Syntax & Control Flow,2,3,1,62.5,1,8.0,0,1,Low Priority
+Python Developer,Python Core Proficiency,Python Syntax & Control Flow,2,3,1,69.2,1,8.0,0,1,Low Priority
+Python Developer,Python Core Proficiency,Python Syntax & Control Flow,2,3,1,72.3,1,8.0,0,1,Low Priority
+Python Developer,Python Core Proficiency,Python Syntax & Control Flow,2,3,1,79.3,1,8.0,0,1,Low Priority
+Python Developer,Python Core Proficiency,Python Syntax & Control Flow,3,3,0,84.2,1,8.0,0,1,Low Priority
+Python Developer,Python Core Proficiency,Python Syntax & Control Flow,3,3,0,89.7,1,8.0,0,1,Low Priority
+Python Developer,Python Core Proficiency,Python Syntax & Control Flow,3,3,0,92.0,1,8.0,0,1,Low Priority
+Python Developer,Python Core Proficiency,Python Syntax & Control Flow,3,3,0,97.8,1,8.0,0,1,Low Priority
+Python Developer,Python Core Proficiency,Python Syntax & Control Flow,3,3,0,98.1,1,8.0,0,1,Low Priority
+Python Developer,Python Core Proficiency,Object-Oriented Python,1,3,2,22.3,2,10.0,1,1,High Priority
+Python Developer,Python Core Proficiency,Object-Oriented Python,1,3,2,28.5,2,10.0,1,1,High Priority
+Python Developer,Python Core Proficiency,Object-Oriented Python,1,3,2,31.9,2,10.0,1,1,High Priority
+Python Developer,Python Core Proficiency,Object-Oriented Python,1,3,2,38.9,2,10.0,1,1,High Priority
+Python Developer,Python Core Proficiency,Object-Oriented Python,1,3,2,44.6,2,10.0,1,1,High Priority
+Python Developer,Python Core Proficiency,Object-Oriented Python,2,3,1,51.3,2,10.0,1,1,High Priority
+Python Developer,Python Core Proficiency,Object-Oriented Python,2,3,1,58.1,2,10.0,1,1,High Priority
+Python Developer,Python Core Proficiency,Object-Oriented Python,2,3,1,67.6,2,10.0,1,1,High Priority
+Python Developer,Python Core Proficiency,Object-Oriented Python,2,3,1,72.1,2,10.0,1,1,High Priority
+Python Developer,Python Core Proficiency,Object-Oriented Python,2,3,1,79.4,2,10.0,1,1,High Priority
+Python Developer,Python Core Proficiency,Object-Oriented Python,3,3,0,82.1,2,10.0,1,1,Low Priority
+Python Developer,Python Core Proficiency,Object-Oriented Python,3,3,0,89.8,2,10.0,1,1,Low Priority
+Python Developer,Python Core Proficiency,Object-Oriented Python,3,3,0,93.6,2,10.0,1,1,Low Priority
+Python Developer,Python Core Proficiency,Object-Oriented Python,3,3,0,98.3,2,10.0,1,1,Low Priority
+Python Developer,Python Core Proficiency,Object-Oriented Python,3,3,0,100.0,2,10.0,1,1,Low Priority
+Python Developer,Python Core Proficiency,Python Standard Library,1,3,2,19.5,2,8.0,1,2,High Priority
+Python Developer,Python Core Proficiency,Python Standard Library,1,3,2,26.2,2,8.0,1,2,High Priority
+Python Developer,Python Core Proficiency,Python Standard Library,1,3,2,30.9,2,8.0,1,2,High Priority
+Python Developer,Python Core Proficiency,Python Standard Library,1,3,2,39.3,2,8.0,1,2,High Priority
+Python Developer,Python Core Proficiency,Python Standard Library,1,3,2,44.6,2,8.0,1,2,High Priority
+Python Developer,Python Core Proficiency,Python Standard Library,2,3,1,53.0,2,8.0,1,2,High Priority
+Python Developer,Python Core Proficiency,Python Standard Library,2,3,1,58.6,2,8.0,1,2,High Priority
+Python Developer,Python Core Proficiency,Python Standard Library,2,3,1,64.9,2,8.0,1,2,High Priority
+Python Developer,Python Core Proficiency,Python Standard Library,2,3,1,69.6,2,8.0,1,2,High Priority
+Python Developer,Python Core Proficiency,Python Standard Library,2,3,1,77.3,2,8.0,1,2,High Priority
+Python Developer,Python Core Proficiency,Python Standard Library,3,3,0,82.4,2,8.0,1,2,Low Priority
+Python Developer,Python Core Proficiency,Python Standard Library,3,3,0,87.5,2,8.0,1,2,Low Priority
+Python Developer,Python Core Proficiency,Python Standard Library,3,3,0,93.0,2,8.0,1,2,Low Priority
+Python Developer,Python Core Proficiency,Python Standard Library,3,3,0,100.0,2,8.0,1,2,Low Priority
+Python Developer,Python Core Proficiency,Python Standard Library,3,3,0,99.2,2,8.0,1,2,Low Priority
+Python Developer,Python Core Proficiency,Python Testing with pytest,1,3,2,20.1,3,8.0,1,2,Medium Priority
+Python Developer,Python Core Proficiency,Python Testing with pytest,1,3,2,29.4,3,8.0,1,2,Medium Priority
+Python Developer,Python Core Proficiency,Python Testing with pytest,1,3,2,32.8,3,8.0,1,2,Medium Priority
+Python Developer,Python Core Proficiency,Python Testing with pytest,1,3,2,38.6,3,8.0,1,2,Medium Priority
+Python Developer,Python Core Proficiency,Python Testing with pytest,1,3,2,45.8,3,8.0,1,2,Medium Priority
+Python Developer,Python Core Proficiency,Python Testing with pytest,2,3,1,54.2,3,8.0,1,2,Medium Priority
+Python Developer,Python Core Proficiency,Python Testing with pytest,2,3,1,58.2,3,8.0,1,2,Medium Priority
+Python Developer,Python Core Proficiency,Python Testing with pytest,2,3,1,68.8,3,8.0,1,2,Medium Priority
+Python Developer,Python Core Proficiency,Python Testing with pytest,2,3,1,72.0,3,8.0,1,2,Medium Priority
+Python Developer,Python Core Proficiency,Python Testing with pytest,2,3,1,76.8,3,8.0,1,2,Medium Priority
+Python Developer,Python Core Proficiency,Python Testing with pytest,3,3,0,81.8,3,8.0,1,2,Low Priority
+Python Developer,Python Core Proficiency,Python Testing with pytest,3,3,0,90.4,3,8.0,1,2,Low Priority
+Python Developer,Python Core Proficiency,Python Testing with pytest,3,3,0,93.3,3,8.0,1,2,Low Priority
+Python Developer,Python Core Proficiency,Python Testing with pytest,3,3,0,97.1,3,8.0,1,2,Low Priority
+Python Developer,Python Core Proficiency,Python Testing with pytest,3,3,0,100.0,3,8.0,1,2,Low Priority
+Python Developer,Python Core Proficiency,Python Packaging & Distribution,1,3,2,18.7,4,8.0,1,3,Medium Priority
+Python Developer,Python Core Proficiency,Python Packaging & Distribution,1,3,2,25.9,4,8.0,1,3,Medium Priority
+Python Developer,Python Core Proficiency,Python Packaging & Distribution,1,3,2,31.4,4,8.0,1,3,Medium Priority
+Python Developer,Python Core Proficiency,Python Packaging & Distribution,1,3,2,36.1,4,8.0,1,3,Medium Priority
+Python Developer,Python Core Proficiency,Python Packaging & Distribution,1,3,2,42.3,4,8.0,1,3,Medium Priority
+Python Developer,Python Core Proficiency,Python Packaging & Distribution,2,3,1,50.2,4,8.0,1,3,Low Priority
+Python Developer,Python Core Proficiency,Python Packaging & Distribution,2,3,1,60.7,4,8.0,1,3,Low Priority
+Python Developer,Python Core Proficiency,Python Packaging & Distribution,2,3,1,65.1,4,8.0,1,3,Low Priority
+Python Developer,Python Core Proficiency,Python Packaging & Distribution,2,3,1,71.2,4,8.0,1,3,Low Priority
+Python Developer,Python Core Proficiency,Python Packaging & Distribution,2,3,1,80.0,4,8.0,1,3,Low Priority
+Python Developer,Python Core Proficiency,Python Packaging & Distribution,3,3,0,81.9,4,8.0,1,3,Medium Priority
+Python Developer,Python Core Proficiency,Python Packaging & Distribution,3,3,0,88.8,4,8.0,1,3,Medium Priority
+Python Developer,Python Core Proficiency,Python Packaging & Distribution,3,3,0,91.7,4,8.0,1,3,Medium Priority
+Python Developer,Python Core Proficiency,Python Packaging & Distribution,3,3,0,96.5,4,8.0,1,3,Medium Priority
+Python Developer,Python Core Proficiency,Python Packaging & Distribution,3,3,0,97.7,4,8.0,1,3,Medium Priority
+Python Developer,Web Frameworks,Flask Fundamentals,1,3,2,18.3,1,10.0,0,1,High Priority
+Python Developer,Web Frameworks,Flask Fundamentals,1,3,2,26.9,1,10.0,0,1,High Priority
+Python Developer,Web Frameworks,Flask Fundamentals,1,3,2,31.7,1,10.0,0,1,High Priority
+Python Developer,Web Frameworks,Flask Fundamentals,1,3,2,35.9,1,10.0,0,1,High Priority
+Python Developer,Web Frameworks,Flask Fundamentals,1,3,2,42.1,1,10.0,0,1,High Priority
+Python Developer,Web Frameworks,Flask Fundamentals,2,3,1,51.8,1,10.0,0,1,Low Priority
+Python Developer,Web Frameworks,Flask Fundamentals,2,3,1,58.5,1,10.0,0,1,Low Priority
+Python Developer,Web Frameworks,Flask Fundamentals,2,3,1,66.0,1,10.0,0,1,Low Priority
+Python Developer,Web Frameworks,Flask Fundamentals,2,3,1,72.0,1,10.0,0,1,Low Priority
+Python Developer,Web Frameworks,Flask Fundamentals,2,3,1,79.0,1,10.0,0,1,Low Priority
+Python Developer,Web Frameworks,Flask Fundamentals,3,3,0,79.7,1,10.0,0,1,Low Priority
+Python Developer,Web Frameworks,Flask Fundamentals,3,3,0,89.5,1,10.0,0,1,Low Priority
+Python Developer,Web Frameworks,Flask Fundamentals,3,3,0,93.9,1,10.0,0,1,Low Priority
+Python Developer,Web Frameworks,Flask Fundamentals,3,3,0,95.9,1,10.0,0,1,Low Priority
+Python Developer,Web Frameworks,Flask Fundamentals,3,3,0,100.0,1,10.0,0,1,Low Priority
+Python Developer,Web Frameworks,REST API Design with Flask,1,3,2,22.1,2,10.0,1,2,High Priority
+Python Developer,Web Frameworks,REST API Design with Flask,1,3,2,25.8,2,10.0,1,2,High Priority
+Python Developer,Web Frameworks,REST API Design with Flask,1,3,2,32.2,2,10.0,1,2,High Priority
+Python Developer,Web Frameworks,REST API Design with Flask,1,3,2,39.5,2,10.0,1,2,High Priority
+Python Developer,Web Frameworks,REST API Design with Flask,1,3,2,45.2,2,10.0,1,2,High Priority
+Python Developer,Web Frameworks,REST API Design with Flask,2,3,1,50.4,2,10.0,1,2,High Priority
+Python Developer,Web Frameworks,REST API Design with Flask,2,3,1,58.5,2,10.0,1,2,High Priority
+Python Developer,Web Frameworks,REST API Design with Flask,2,3,1,66.1,2,10.0,1,2,High Priority
+Python Developer,Web Frameworks,REST API Design with Flask,2,3,1,71.9,2,10.0,1,2,High Priority
+Python Developer,Web Frameworks,REST API Design with Flask,2,3,1,78.6,2,10.0,1,2,High Priority
+Python Developer,Web Frameworks,REST API Design with Flask,3,3,0,81.3,2,10.0,1,2,Low Priority
+Python Developer,Web Frameworks,REST API Design with Flask,3,3,0,87.8,2,10.0,1,2,Low Priority
+Python Developer,Web Frameworks,REST API Design with Flask,3,3,0,94.5,2,10.0,1,2,Low Priority
+Python Developer,Web Frameworks,REST API Design with Flask,3,3,0,95.7,2,10.0,1,2,Low Priority
+Python Developer,Web Frameworks,REST API Design with Flask,3,3,0,98.8,2,10.0,1,2,Low Priority
+Python Developer,Web Frameworks,FastAPI for Modern APIs,1,3,2,21.1,3,10.0,1,3,Medium Priority
+Python Developer,Web Frameworks,FastAPI for Modern APIs,1,3,2,30.0,3,10.0,1,3,Medium Priority
+Python Developer,Web Frameworks,FastAPI for Modern APIs,1,3,2,33.4,3,10.0,1,3,Medium Priority
+Python Developer,Web Frameworks,FastAPI for Modern APIs,1,3,2,38.2,3,10.0,1,3,Medium Priority
+Python Developer,Web Frameworks,FastAPI for Modern APIs,1,3,2,42.0,3,10.0,1,3,Medium Priority
+Python Developer,Web Frameworks,FastAPI for Modern APIs,2,3,1,51.7,3,10.0,1,3,Medium Priority
+Python Developer,Web Frameworks,FastAPI for Modern APIs,2,3,1,60.2,3,10.0,1,3,Medium Priority
+Python Developer,Web Frameworks,FastAPI for Modern APIs,2,3,1,65.4,3,10.0,1,3,Medium Priority
+Python Developer,Web Frameworks,FastAPI for Modern APIs,2,3,1,70.8,3,10.0,1,3,Medium Priority
+Python Developer,Web Frameworks,FastAPI for Modern APIs,2,3,1,77.4,3,10.0,1,3,Medium Priority
+Python Developer,Web Frameworks,FastAPI for Modern APIs,3,3,0,79.6,3,10.0,1,3,Low Priority
+Python Developer,Web Frameworks,FastAPI for Modern APIs,3,3,0,87.1,3,10.0,1,3,Low Priority
+Python Developer,Web Frameworks,FastAPI for Modern APIs,3,3,0,91.9,3,10.0,1,3,Low Priority
+Python Developer,Web Frameworks,FastAPI for Modern APIs,3,3,0,97.1,3,10.0,1,3,Low Priority
+Python Developer,Web Frameworks,FastAPI for Modern APIs,3,3,0,98.1,3,10.0,1,3,Low Priority
+Python Developer,Database Integration,SQLite & SQLAlchemy Basics,1,3,2,22.0,1,8.0,0,1,High Priority
+Python Developer,Database Integration,SQLite & SQLAlchemy Basics,1,3,2,28.5,1,8.0,0,1,High Priority
+Python Developer,Database Integration,SQLite & SQLAlchemy Basics,1,3,2,34.2,1,8.0,0,1,High Priority
+Python Developer,Database Integration,SQLite & SQLAlchemy Basics,1,3,2,39.4,1,8.0,0,1,High Priority
+Python Developer,Database Integration,SQLite & SQLAlchemy Basics,1,3,2,44.0,1,8.0,0,1,High Priority
+Python Developer,Database Integration,SQLite & SQLAlchemy Basics,2,3,1,49.9,1,8.0,0,1,Low Priority
+Python Developer,Database Integration,SQLite & SQLAlchemy Basics,2,3,1,60.2,1,8.0,0,1,Low Priority
+Python Developer,Database Integration,SQLite & SQLAlchemy Basics,2,3,1,67.1,1,8.0,0,1,Low Priority
+Python Developer,Database Integration,SQLite & SQLAlchemy Basics,2,3,1,73.2,1,8.0,0,1,Low Priority
+Python Developer,Database Integration,SQLite & SQLAlchemy Basics,2,3,1,77.7,1,8.0,0,1,Low Priority
+Python Developer,Database Integration,SQLite & SQLAlchemy Basics,3,3,0,80.1,1,8.0,0,1,Low Priority
+Python Developer,Database Integration,SQLite & SQLAlchemy Basics,3,3,0,86.9,1,8.0,0,1,Low Priority
+Python Developer,Database Integration,SQLite & SQLAlchemy Basics,3,3,0,92.6,1,8.0,0,1,Low Priority
+Python Developer,Database Integration,SQLite & SQLAlchemy Basics,3,3,0,98.7,1,8.0,0,1,Low Priority
+Python Developer,Database Integration,SQLite & SQLAlchemy Basics,3,3,0,100.0,1,8.0,0,1,Low Priority
+Python Developer,Database Integration,Database Migrations with Alembic,1,3,2,19.3,2,8.0,1,2,High Priority
+Python Developer,Database Integration,Database Migrations with Alembic,1,3,2,30.4,2,8.0,1,2,High Priority
+Python Developer,Database Integration,Database Migrations with Alembic,1,3,2,33.8,2,8.0,1,2,High Priority
+Python Developer,Database Integration,Database Migrations with Alembic,1,3,2,36.7,2,8.0,1,2,High Priority
+Python Developer,Database Integration,Database Migrations with Alembic,1,3,2,42.0,2,8.0,1,2,High Priority
+Python Developer,Database Integration,Database Migrations with Alembic,2,3,1,50.3,2,8.0,1,2,High Priority
+Python Developer,Database Integration,Database Migrations with Alembic,2,3,1,58.7,2,8.0,1,2,High Priority
+Python Developer,Database Integration,Database Migrations with Alembic,2,3,1,65.0,2,8.0,1,2,High Priority
+Python Developer,Database Integration,Database Migrations with Alembic,2,3,1,70.4,2,8.0,1,2,High Priority
+Python Developer,Database Integration,Database Migrations with Alembic,2,3,1,76.9,2,8.0,1,2,High Priority
+Python Developer,Database Integration,Database Migrations with Alembic,3,3,0,80.4,2,8.0,1,2,Low Priority
+Python Developer,Database Integration,Database Migrations with Alembic,3,3,0,90.0,2,8.0,1,2,Low Priority
+Python Developer,Database Integration,Database Migrations with Alembic,3,3,0,91.2,2,8.0,1,2,Low Priority
+Python Developer,Database Integration,Database Migrations with Alembic,3,3,0,98.1,2,8.0,1,2,Low Priority
+Python Developer,Database Integration,Database Migrations with Alembic,3,3,0,99.6,2,8.0,1,2,Low Priority
+Python Developer,Automation & Scripting,Python Automation Basics,1,3,2,22.4,1,8.0,0,1,High Priority
+Python Developer,Automation & Scripting,Python Automation Basics,1,3,2,26.1,1,8.0,0,1,High Priority
+Python Developer,Automation & Scripting,Python Automation Basics,1,3,2,32.8,1,8.0,0,1,High Priority
+Python Developer,Automation & Scripting,Python Automation Basics,1,3,2,40.3,1,8.0,0,1,High Priority
+Python Developer,Automation & Scripting,Python Automation Basics,1,3,2,45.8,1,8.0,0,1,High Priority
+Python Developer,Automation & Scripting,Python Automation Basics,2,3,1,53.6,1,8.0,0,1,Low Priority
+Python Developer,Automation & Scripting,Python Automation Basics,2,3,1,58.8,1,8.0,0,1,Low Priority
+Python Developer,Automation & Scripting,Python Automation Basics,2,3,1,65.1,1,8.0,0,1,Low Priority
+Python Developer,Automation & Scripting,Python Automation Basics,2,3,1,72.8,1,8.0,0,1,Low Priority
+Python Developer,Automation & Scripting,Python Automation Basics,2,3,1,80.1,1,8.0,0,1,Low Priority
+Python Developer,Automation & Scripting,Python Automation Basics,3,3,0,82.3,1,8.0,0,1,Low Priority
+Python Developer,Automation & Scripting,Python Automation Basics,3,3,0,88.4,1,8.0,0,1,Low Priority
+Python Developer,Automation & Scripting,Python Automation Basics,3,3,0,92.2,1,8.0,0,1,Low Priority
+Python Developer,Automation & Scripting,Python Automation Basics,3,3,0,99.3,1,8.0,0,1,Low Priority
+Python Developer,Automation & Scripting,Python Automation Basics,3,3,0,98.4,1,8.0,0,1,Low Priority
+Python Developer,Automation & Scripting,Web Scraping with Scrapy,1,3,2,19.1,2,10.0,1,2,High Priority
+Python Developer,Automation & Scripting,Web Scraping with Scrapy,1,3,2,27.6,2,10.0,1,2,High Priority
+Python Developer,Automation & Scripting,Web Scraping with Scrapy,1,3,2,33.3,2,10.0,1,2,High Priority
+Python Developer,Automation & Scripting,Web Scraping with Scrapy,1,3,2,36.7,2,10.0,1,2,High Priority
+Python Developer,Automation & Scripting,Web Scraping with Scrapy,1,3,2,42.1,2,10.0,1,2,High Priority
+Python Developer,Automation & Scripting,Web Scraping with Scrapy,2,3,1,52.6,2,10.0,1,2,High Priority
+Python Developer,Automation & Scripting,Web Scraping with Scrapy,2,3,1,58.9,2,10.0,1,2,High Priority
+Python Developer,Automation & Scripting,Web Scraping with Scrapy,2,3,1,67.1,2,10.0,1,2,High Priority
+Python Developer,Automation & Scripting,Web Scraping with Scrapy,2,3,1,70.3,2,10.0,1,2,High Priority
+Python Developer,Automation & Scripting,Web Scraping with Scrapy,2,3,1,77.9,2,10.0,1,2,High Priority
+Python Developer,Automation & Scripting,Web Scraping with Scrapy,3,3,0,82.2,2,10.0,1,2,Low Priority
+Python Developer,Automation & Scripting,Web Scraping with Scrapy,3,3,0,85.8,2,10.0,1,2,Low Priority
+Python Developer,Automation & Scripting,Web Scraping with Scrapy,3,3,0,92.5,2,10.0,1,2,Low Priority
+Python Developer,Automation & Scripting,Web Scraping with Scrapy,3,3,0,96.2,2,10.0,1,2,Low Priority
+Python Developer,Automation & Scripting,Web Scraping with Scrapy,3,3,0,97.8,2,10.0,1,2,Low Priority
+Web Developer,HTML5 & Semantic Markup,HTML5 Document Structure,1,3,2,22.4,1,6.0,0,1,High Priority
+Web Developer,HTML5 & Semantic Markup,HTML5 Document Structure,1,3,2,27.1,1,6.0,0,1,High Priority
+Web Developer,HTML5 & Semantic Markup,HTML5 Document Structure,1,3,2,34.8,1,6.0,0,1,High Priority
+Web Developer,HTML5 & Semantic Markup,HTML5 Document Structure,1,3,2,36.8,1,6.0,0,1,High Priority
+Web Developer,HTML5 & Semantic Markup,HTML5 Document Structure,1,3,2,44.9,1,6.0,0,1,High Priority
+Web Developer,HTML5 & Semantic Markup,HTML5 Document Structure,2,3,1,53.3,1,6.0,0,1,Low Priority
+Web Developer,HTML5 & Semantic Markup,HTML5 Document Structure,2,3,1,60.5,1,6.0,0,1,Low Priority
+Web Developer,HTML5 & Semantic Markup,HTML5 Document Structure,2,3,1,66.6,1,6.0,0,1,Low Priority
+Web Developer,HTML5 & Semantic Markup,HTML5 Document Structure,2,3,1,71.6,1,6.0,0,1,Low Priority
+Web Developer,HTML5 & Semantic Markup,HTML5 Document Structure,2,3,1,77.2,1,6.0,0,1,Low Priority
+Web Developer,HTML5 & Semantic Markup,HTML5 Document Structure,3,3,0,84.1,1,6.0,0,1,Low Priority
+Web Developer,HTML5 & Semantic Markup,HTML5 Document Structure,3,3,0,89.7,1,6.0,0,1,Low Priority
+Web Developer,HTML5 & Semantic Markup,HTML5 Document Structure,3,3,0,95.6,1,6.0,0,1,Low Priority
+Web Developer,HTML5 & Semantic Markup,HTML5 Document Structure,3,3,0,96.1,1,6.0,0,1,Low Priority
+Web Developer,HTML5 & Semantic Markup,HTML5 Document Structure,3,3,0,100.0,1,6.0,0,1,Low Priority
+Web Developer,HTML5 & Semantic Markup,HTML Forms & Input Validation,1,3,2,22.2,1,6.0,1,1,High Priority
+Web Developer,HTML5 & Semantic Markup,HTML Forms & Input Validation,1,3,2,26.4,1,6.0,1,1,High Priority
+Web Developer,HTML5 & Semantic Markup,HTML Forms & Input Validation,1,3,2,31.1,1,6.0,1,1,High Priority
+Web Developer,HTML5 & Semantic Markup,HTML Forms & Input Validation,1,3,2,39.2,1,6.0,1,1,High Priority
+Web Developer,HTML5 & Semantic Markup,HTML Forms & Input Validation,1,3,2,44.4,1,6.0,1,1,High Priority
+Web Developer,HTML5 & Semantic Markup,HTML Forms & Input Validation,2,3,1,53.7,1,6.0,1,1,High Priority
+Web Developer,HTML5 & Semantic Markup,HTML Forms & Input Validation,2,3,1,58.2,1,6.0,1,1,High Priority
+Web Developer,HTML5 & Semantic Markup,HTML Forms & Input Validation,2,3,1,68.2,1,6.0,1,1,High Priority
+Web Developer,HTML5 & Semantic Markup,HTML Forms & Input Validation,2,3,1,70.5,1,6.0,1,1,High Priority
+Web Developer,HTML5 & Semantic Markup,HTML Forms & Input Validation,2,3,1,76.3,1,6.0,1,1,High Priority
+Web Developer,HTML5 & Semantic Markup,HTML Forms & Input Validation,3,3,0,80.3,1,6.0,1,1,Low Priority
+Web Developer,HTML5 & Semantic Markup,HTML Forms & Input Validation,3,3,0,89.6,1,6.0,1,1,Low Priority
+Web Developer,HTML5 & Semantic Markup,HTML Forms & Input Validation,3,3,0,94.1,1,6.0,1,1,Low Priority
+Web Developer,HTML5 & Semantic Markup,HTML Forms & Input Validation,3,3,0,98.1,1,6.0,1,1,Low Priority
+Web Developer,HTML5 & Semantic Markup,HTML Forms & Input Validation,3,3,0,99.3,1,6.0,1,1,Low Priority
+Web Developer,CSS3 & Responsive Design,CSS Fundamentals,1,3,2,21.9,1,8.0,0,1,High Priority
+Web Developer,CSS3 & Responsive Design,CSS Fundamentals,1,3,2,27.5,1,8.0,0,1,High Priority
+Web Developer,CSS3 & Responsive Design,CSS Fundamentals,1,3,2,34.9,1,8.0,0,1,High Priority
+Web Developer,CSS3 & Responsive Design,CSS Fundamentals,1,3,2,37.7,1,8.0,0,1,High Priority
+Web Developer,CSS3 & Responsive Design,CSS Fundamentals,1,3,2,43.4,1,8.0,0,1,High Priority
+Web Developer,CSS3 & Responsive Design,CSS Fundamentals,2,3,1,51.8,1,8.0,0,1,Low Priority
+Web Developer,CSS3 & Responsive Design,CSS Fundamentals,2,3,1,59.0,1,8.0,0,1,Low Priority
+Web Developer,CSS3 & Responsive Design,CSS Fundamentals,2,3,1,67.9,1,8.0,0,1,Low Priority
+Web Developer,CSS3 & Responsive Design,CSS Fundamentals,2,3,1,72.0,1,8.0,0,1,Low Priority
+Web Developer,CSS3 & Responsive Design,CSS Fundamentals,2,3,1,76.7,1,8.0,0,1,Low Priority
+Web Developer,CSS3 & Responsive Design,CSS Fundamentals,3,3,0,84.0,1,8.0,0,1,Low Priority
+Web Developer,CSS3 & Responsive Design,CSS Fundamentals,3,3,0,87.4,1,8.0,0,1,Low Priority
+Web Developer,CSS3 & Responsive Design,CSS Fundamentals,3,3,0,93.5,1,8.0,0,1,Low Priority
+Web Developer,CSS3 & Responsive Design,CSS Fundamentals,3,3,0,100.0,1,8.0,0,1,Low Priority
+Web Developer,CSS3 & Responsive Design,CSS Fundamentals,3,3,0,100.0,1,8.0,0,1,Low Priority
+Web Developer,CSS3 & Responsive Design,Responsive Design with Bootstrap,1,3,2,18.1,2,8.0,1,1,High Priority
+Web Developer,CSS3 & Responsive Design,Responsive Design with Bootstrap,1,3,2,30.2,2,8.0,1,1,High Priority
+Web Developer,CSS3 & Responsive Design,Responsive Design with Bootstrap,1,3,2,33.9,2,8.0,1,1,High Priority
+Web Developer,CSS3 & Responsive Design,Responsive Design with Bootstrap,1,3,2,37.2,2,8.0,1,1,High Priority
+Web Developer,CSS3 & Responsive Design,Responsive Design with Bootstrap,1,3,2,42.2,2,8.0,1,1,High Priority
+Web Developer,CSS3 & Responsive Design,Responsive Design with Bootstrap,2,3,1,53.5,2,8.0,1,1,High Priority
+Web Developer,CSS3 & Responsive Design,Responsive Design with Bootstrap,2,3,1,60.6,2,8.0,1,1,High Priority
+Web Developer,CSS3 & Responsive Design,Responsive Design with Bootstrap,2,3,1,66.9,2,8.0,1,1,High Priority
+Web Developer,CSS3 & Responsive Design,Responsive Design with Bootstrap,2,3,1,74.0,2,8.0,1,1,High Priority
+Web Developer,CSS3 & Responsive Design,Responsive Design with Bootstrap,2,3,1,79.4,2,8.0,1,1,High Priority
+Web Developer,CSS3 & Responsive Design,Responsive Design with Bootstrap,3,3,0,80.3,2,8.0,1,1,Low Priority
+Web Developer,CSS3 & Responsive Design,Responsive Design with Bootstrap,3,3,0,87.1,2,8.0,1,1,Low Priority
+Web Developer,CSS3 & Responsive Design,Responsive Design with Bootstrap,3,3,0,92.0,2,8.0,1,1,Low Priority
+Web Developer,CSS3 & Responsive Design,Responsive Design with Bootstrap,3,3,0,99.2,2,8.0,1,1,Low Priority
+Web Developer,CSS3 & Responsive Design,Responsive Design with Bootstrap,3,3,0,97.7,2,8.0,1,1,Low Priority
+Web Developer,CSS3 & Responsive Design,CSS Animations & Transitions,1,3,2,20.3,2,8.0,1,2,High Priority
+Web Developer,CSS3 & Responsive Design,CSS Animations & Transitions,1,3,2,29.3,2,8.0,1,2,High Priority
+Web Developer,CSS3 & Responsive Design,CSS Animations & Transitions,1,3,2,35.2,2,8.0,1,2,High Priority
+Web Developer,CSS3 & Responsive Design,CSS Animations & Transitions,1,3,2,37.2,2,8.0,1,2,High Priority
+Web Developer,CSS3 & Responsive Design,CSS Animations & Transitions,1,3,2,45.6,2,8.0,1,2,High Priority
+Web Developer,CSS3 & Responsive Design,CSS Animations & Transitions,2,3,1,50.1,2,8.0,1,2,High Priority
+Web Developer,CSS3 & Responsive Design,CSS Animations & Transitions,2,3,1,61.7,2,8.0,1,2,High Priority
+Web Developer,CSS3 & Responsive Design,CSS Animations & Transitions,2,3,1,64.8,2,8.0,1,2,High Priority
+Web Developer,CSS3 & Responsive Design,CSS Animations & Transitions,2,3,1,71.5,2,8.0,1,2,High Priority
+Web Developer,CSS3 & Responsive Design,CSS Animations & Transitions,2,3,1,79.5,2,8.0,1,2,High Priority
+Web Developer,CSS3 & Responsive Design,CSS Animations & Transitions,3,3,0,80.2,2,8.0,1,2,Low Priority
+Web Developer,CSS3 & Responsive Design,CSS Animations & Transitions,3,3,0,86.6,2,8.0,1,2,Low Priority
+Web Developer,CSS3 & Responsive Design,CSS Animations & Transitions,3,3,0,94.4,2,8.0,1,2,Low Priority
+Web Developer,CSS3 & Responsive Design,CSS Animations & Transitions,3,3,0,99.1,2,8.0,1,2,Low Priority
+Web Developer,CSS3 & Responsive Design,CSS Animations & Transitions,3,3,0,100.0,2,8.0,1,2,Low Priority
+Web Developer,JavaScript,JavaScript Fundamentals,1,3,2,21.0,1,12.0,0,1,High Priority
+Web Developer,JavaScript,JavaScript Fundamentals,1,3,2,28.2,1,12.0,0,1,High Priority
+Web Developer,JavaScript,JavaScript Fundamentals,1,3,2,32.1,1,12.0,0,1,High Priority
+Web Developer,JavaScript,JavaScript Fundamentals,1,3,2,37.2,1,12.0,0,1,High Priority
+Web Developer,JavaScript,JavaScript Fundamentals,1,3,2,42.4,1,12.0,0,1,High Priority
+Web Developer,JavaScript,JavaScript Fundamentals,2,3,1,54.0,1,12.0,0,1,Low Priority
+Web Developer,JavaScript,JavaScript Fundamentals,2,3,1,60.4,1,12.0,0,1,Low Priority
+Web Developer,JavaScript,JavaScript Fundamentals,2,3,1,66.2,1,12.0,0,1,Low Priority
+Web Developer,JavaScript,JavaScript Fundamentals,2,3,1,71.8,1,12.0,0,1,Low Priority
+Web Developer,JavaScript,JavaScript Fundamentals,2,3,1,80.2,1,12.0,0,1,Low Priority
+Web Developer,JavaScript,JavaScript Fundamentals,3,3,0,80.3,1,12.0,0,1,Low Priority
+Web Developer,JavaScript,JavaScript Fundamentals,3,3,0,88.4,1,12.0,0,1,Low Priority
+Web Developer,JavaScript,JavaScript Fundamentals,3,3,0,93.3,1,12.0,0,1,Low Priority
+Web Developer,JavaScript,JavaScript Fundamentals,3,3,0,98.6,1,12.0,0,1,Low Priority
+Web Developer,JavaScript,JavaScript Fundamentals,3,3,0,97.6,1,12.0,0,1,Low Priority
+Web Developer,JavaScript,DOM Manipulation & Events,1,3,2,21.9,2,8.0,1,2,High Priority
+Web Developer,JavaScript,DOM Manipulation & Events,1,3,2,30.2,2,8.0,1,2,High Priority
+Web Developer,JavaScript,DOM Manipulation & Events,1,3,2,33.6,2,8.0,1,2,High Priority
+Web Developer,JavaScript,DOM Manipulation & Events,1,3,2,39.0,2,8.0,1,2,High Priority
+Web Developer,JavaScript,DOM Manipulation & Events,1,3,2,46.1,2,8.0,1,2,High Priority
+Web Developer,JavaScript,DOM Manipulation & Events,2,3,1,53.0,2,8.0,1,2,High Priority
+Web Developer,JavaScript,DOM Manipulation & Events,2,3,1,58.3,2,8.0,1,2,High Priority
+Web Developer,JavaScript,DOM Manipulation & Events,2,3,1,67.1,2,8.0,1,2,High Priority
+Web Developer,JavaScript,DOM Manipulation & Events,2,3,1,72.5,2,8.0,1,2,High Priority
+Web Developer,JavaScript,DOM Manipulation & Events,2,3,1,77.6,2,8.0,1,2,High Priority
+Web Developer,JavaScript,DOM Manipulation & Events,3,3,0,83.2,2,8.0,1,2,Low Priority
+Web Developer,JavaScript,DOM Manipulation & Events,3,3,0,90.2,2,8.0,1,2,Low Priority
+Web Developer,JavaScript,DOM Manipulation & Events,3,3,0,95.4,2,8.0,1,2,Low Priority
+Web Developer,JavaScript,DOM Manipulation & Events,3,3,0,97.8,2,8.0,1,2,Low Priority
+Web Developer,JavaScript,DOM Manipulation & Events,3,3,0,98.1,2,8.0,1,2,Low Priority
+Web Developer,JavaScript,Fetch API & REST Consumption,1,3,2,22.4,3,8.0,1,2,Medium Priority
+Web Developer,JavaScript,Fetch API & REST Consumption,1,3,2,29.7,3,8.0,1,2,Medium Priority
+Web Developer,JavaScript,Fetch API & REST Consumption,1,3,2,31.4,3,8.0,1,2,Medium Priority
+Web Developer,JavaScript,Fetch API & REST Consumption,1,3,2,40.1,3,8.0,1,2,Medium Priority
+Web Developer,JavaScript,Fetch API & REST Consumption,1,3,2,45.8,3,8.0,1,2,Medium Priority
+Web Developer,JavaScript,Fetch API & REST Consumption,2,3,1,52.1,3,8.0,1,2,Medium Priority
+Web Developer,JavaScript,Fetch API & REST Consumption,2,3,1,60.5,3,8.0,1,2,Medium Priority
+Web Developer,JavaScript,Fetch API & REST Consumption,2,3,1,66.2,3,8.0,1,2,Medium Priority
+Web Developer,JavaScript,Fetch API & REST Consumption,2,3,1,69.8,3,8.0,1,2,Medium Priority
+Web Developer,JavaScript,Fetch API & REST Consumption,2,3,1,77.2,3,8.0,1,2,Medium Priority
+Web Developer,JavaScript,Fetch API & REST Consumption,3,3,0,83.5,3,8.0,1,2,Low Priority
+Web Developer,JavaScript,Fetch API & REST Consumption,3,3,0,85.5,3,8.0,1,2,Low Priority
+Web Developer,JavaScript,Fetch API & REST Consumption,3,3,0,92.5,3,8.0,1,2,Low Priority
+Web Developer,JavaScript,Fetch API & REST Consumption,3,3,0,97.5,3,8.0,1,2,Low Priority
+Web Developer,JavaScript,Fetch API & REST Consumption,3,3,0,100.0,3,8.0,1,2,Low Priority
+Web Developer,JavaScript,JavaScript Testing with Jest,1,3,2,22.1,4,8.0,1,3,Medium Priority
+Web Developer,JavaScript,JavaScript Testing with Jest,1,3,2,27.2,4,8.0,1,3,Medium Priority
+Web Developer,JavaScript,JavaScript Testing with Jest,1,3,2,32.5,4,8.0,1,3,Medium Priority
+Web Developer,JavaScript,JavaScript Testing with Jest,1,3,2,39.2,4,8.0,1,3,Medium Priority
+Web Developer,JavaScript,JavaScript Testing with Jest,1,3,2,43.8,4,8.0,1,3,Medium Priority
+Web Developer,JavaScript,JavaScript Testing with Jest,2,3,1,50.6,4,8.0,1,3,Low Priority
+Web Developer,JavaScript,JavaScript Testing with Jest,2,3,1,59.8,4,8.0,1,3,Low Priority
+Web Developer,JavaScript,JavaScript Testing with Jest,2,3,1,64.9,4,8.0,1,3,Low Priority
+Web Developer,JavaScript,JavaScript Testing with Jest,2,3,1,70.4,4,8.0,1,3,Low Priority
+Web Developer,JavaScript,JavaScript Testing with Jest,2,3,1,78.0,4,8.0,1,3,Low Priority
+Web Developer,JavaScript,JavaScript Testing with Jest,3,3,0,81.6,4,8.0,1,3,Medium Priority
+Web Developer,JavaScript,JavaScript Testing with Jest,3,3,0,90.1,4,8.0,1,3,Medium Priority
+Web Developer,JavaScript,JavaScript Testing with Jest,3,3,0,92.6,4,8.0,1,3,Medium Priority
+Web Developer,JavaScript,JavaScript Testing with Jest,3,3,0,98.4,4,8.0,1,3,Medium Priority
+Web Developer,JavaScript,JavaScript Testing with Jest,3,3,0,100.0,4,8.0,1,3,Medium Priority
+Web Developer,Backend with Flask/Python,Flask Routing & Templates,1,3,2,17.6,2,10.0,0,1,High Priority
+Web Developer,Backend with Flask/Python,Flask Routing & Templates,1,3,2,28.8,2,10.0,0,1,High Priority
+Web Developer,Backend with Flask/Python,Flask Routing & Templates,1,3,2,31.7,2,10.0,0,1,High Priority
+Web Developer,Backend with Flask/Python,Flask Routing & Templates,1,3,2,40.3,2,10.0,0,1,High Priority
+Web Developer,Backend with Flask/Python,Flask Routing & Templates,1,3,2,42.2,2,10.0,0,1,High Priority
+Web Developer,Backend with Flask/Python,Flask Routing & Templates,2,3,1,51.6,2,10.0,0,1,High Priority
+Web Developer,Backend with Flask/Python,Flask Routing & Templates,2,3,1,57.9,2,10.0,0,1,High Priority
+Web Developer,Backend with Flask/Python,Flask Routing & Templates,2,3,1,69.2,2,10.0,0,1,High Priority
+Web Developer,Backend with Flask/Python,Flask Routing & Templates,2,3,1,72.0,2,10.0,0,1,High Priority
+Web Developer,Backend with Flask/Python,Flask Routing & Templates,2,3,1,78.5,2,10.0,0,1,High Priority
+Web Developer,Backend with Flask/Python,Flask Routing & Templates,3,3,0,79.8,2,10.0,0,1,Low Priority
+Web Developer,Backend with Flask/Python,Flask Routing & Templates,3,3,0,89.2,2,10.0,0,1,Low Priority
+Web Developer,Backend with Flask/Python,Flask Routing & Templates,3,3,0,91.8,2,10.0,0,1,Low Priority
+Web Developer,Backend with Flask/Python,Flask Routing & Templates,3,3,0,100.0,2,10.0,0,1,Low Priority
+Web Developer,Backend with Flask/Python,Flask Routing & Templates,3,3,0,98.5,2,10.0,0,1,Low Priority
+Web Developer,Backend with Flask/Python,User Authentication in Flask,1,3,2,18.5,3,10.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,User Authentication in Flask,1,3,2,25.7,3,10.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,User Authentication in Flask,1,3,2,33.2,3,10.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,User Authentication in Flask,1,3,2,38.3,3,10.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,User Authentication in Flask,1,3,2,41.8,3,10.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,User Authentication in Flask,2,3,1,53.4,3,10.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,User Authentication in Flask,2,3,1,59.8,3,10.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,User Authentication in Flask,2,3,1,66.8,3,10.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,User Authentication in Flask,2,3,1,71.7,3,10.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,User Authentication in Flask,2,3,1,77.5,3,10.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,User Authentication in Flask,3,3,0,82.3,3,10.0,1,2,Low Priority
+Web Developer,Backend with Flask/Python,User Authentication in Flask,3,3,0,86.3,3,10.0,1,2,Low Priority
+Web Developer,Backend with Flask/Python,User Authentication in Flask,3,3,0,91.7,3,10.0,1,2,Low Priority
+Web Developer,Backend with Flask/Python,User Authentication in Flask,3,3,0,99.8,3,10.0,1,2,Low Priority
+Web Developer,Backend with Flask/Python,User Authentication in Flask,3,3,0,100.0,3,10.0,1,2,Low Priority
+Web Developer,Backend with Flask/Python,SQLite Database Integration,1,3,2,19.4,3,8.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,SQLite Database Integration,1,3,2,26.9,3,8.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,SQLite Database Integration,1,3,2,34.0,3,8.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,SQLite Database Integration,1,3,2,37.5,3,8.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,SQLite Database Integration,1,3,2,41.6,3,8.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,SQLite Database Integration,2,3,1,50.3,3,8.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,SQLite Database Integration,2,3,1,61.1,3,8.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,SQLite Database Integration,2,3,1,67.5,3,8.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,SQLite Database Integration,2,3,1,69.6,3,8.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,SQLite Database Integration,2,3,1,76.6,3,8.0,1,2,Medium Priority
+Web Developer,Backend with Flask/Python,SQLite Database Integration,3,3,0,80.7,3,8.0,1,2,Low Priority
+Web Developer,Backend with Flask/Python,SQLite Database Integration,3,3,0,88.9,3,8.0,1,2,Low Priority
+Web Developer,Backend with Flask/Python,SQLite Database Integration,3,3,0,90.9,3,8.0,1,2,Low Priority
+Web Developer,Backend with Flask/Python,SQLite Database Integration,3,3,0,96.0,3,8.0,1,2,Low Priority
+Web Developer,Backend with Flask/Python,SQLite Database Integration,3,3,0,100.0,3,8.0,1,2,Low Priority
+Web Developer,Deployment & DevOps,Git & GitHub Workflow,1,3,2,18.4,1,6.0,0,1,High Priority
+Web Developer,Deployment & DevOps,Git & GitHub Workflow,1,3,2,28.8,1,6.0,0,1,High Priority
+Web Developer,Deployment & DevOps,Git & GitHub Workflow,1,3,2,32.0,1,6.0,0,1,High Priority
+Web Developer,Deployment & DevOps,Git & GitHub Workflow,1,3,2,36.0,1,6.0,0,1,High Priority
+Web Developer,Deployment & DevOps,Git & GitHub Workflow,1,3,2,42.7,1,6.0,0,1,High Priority
+Web Developer,Deployment & DevOps,Git & GitHub Workflow,2,3,1,53.1,1,6.0,0,1,Low Priority
+Web Developer,Deployment & DevOps,Git & GitHub Workflow,2,3,1,61.8,1,6.0,0,1,Low Priority
+Web Developer,Deployment & DevOps,Git & GitHub Workflow,2,3,1,68.4,1,6.0,0,1,Low Priority
+Web Developer,Deployment & DevOps,Git & GitHub Workflow,2,3,1,71.5,1,6.0,0,1,Low Priority
+Web Developer,Deployment & DevOps,Git & GitHub Workflow,2,3,1,78.8,1,6.0,0,1,Low Priority
+Web Developer,Deployment & DevOps,Git & GitHub Workflow,3,3,0,80.5,1,6.0,0,1,Low Priority
+Web Developer,Deployment & DevOps,Git & GitHub Workflow,3,3,0,87.0,1,6.0,0,1,Low Priority
+Web Developer,Deployment & DevOps,Git & GitHub Workflow,3,3,0,95.3,1,6.0,0,1,Low Priority
+Web Developer,Deployment & DevOps,Git & GitHub Workflow,3,3,0,95.6,1,6.0,0,1,Low Priority
+Web Developer,Deployment & DevOps,Git & GitHub Workflow,3,3,0,97.9,1,6.0,0,1,Low Priority
+Web Developer,Deployment & DevOps,Deploying Flask to Cloud,1,3,2,18.5,4,8.0,1,2,Medium Priority
+Web Developer,Deployment & DevOps,Deploying Flask to Cloud,1,3,2,25.6,4,8.0,1,2,Medium Priority
+Web Developer,Deployment & DevOps,Deploying Flask to Cloud,1,3,2,31.7,4,8.0,1,2,Medium Priority
+Web Developer,Deployment & DevOps,Deploying Flask to Cloud,1,3,2,38.4,4,8.0,1,2,Medium Priority
+Web Developer,Deployment & DevOps,Deploying Flask to Cloud,1,3,2,43.6,4,8.0,1,2,Medium Priority
+Web Developer,Deployment & DevOps,Deploying Flask to Cloud,2,3,1,54.0,4,8.0,1,2,Low Priority
+Web Developer,Deployment & DevOps,Deploying Flask to Cloud,2,3,1,61.6,4,8.0,1,2,Low Priority
+Web Developer,Deployment & DevOps,Deploying Flask to Cloud,2,3,1,65.9,4,8.0,1,2,Low Priority
+Web Developer,Deployment & DevOps,Deploying Flask to Cloud,2,3,1,70.8,4,8.0,1,2,Low Priority
+Web Developer,Deployment & DevOps,Deploying Flask to Cloud,2,3,1,77.4,4,8.0,1,2,Low Priority
+Web Developer,Deployment & DevOps,Deploying Flask to Cloud,3,3,0,82.5,4,8.0,1,2,Medium Priority
+Web Developer,Deployment & DevOps,Deploying Flask to Cloud,3,3,0,86.8,4,8.0,1,2,Medium Priority
+Web Developer,Deployment & DevOps,Deploying Flask to Cloud,3,3,0,93.9,4,8.0,1,2,Medium Priority
+Web Developer,Deployment & DevOps,Deploying Flask to Cloud,3,3,0,97.5,4,8.0,1,2,Medium Priority
+Web Developer,Deployment & DevOps,Deploying Flask to Cloud,3,3,0,100.0,4,8.0,1,2,Medium Priority
+Data Analyst,SQL for Data Analysis,SQL Basics & Aggregations,1,3,2,19.7,1,8.0,0,1,High Priority
+Data Analyst,SQL for Data Analysis,SQL Basics & Aggregations,1,3,2,27.0,1,8.0,0,1,High Priority
+Data Analyst,SQL for Data Analysis,SQL Basics & Aggregations,1,3,2,35.5,1,8.0,0,1,High Priority
+Data Analyst,SQL for Data Analysis,SQL Basics & Aggregations,1,3,2,39.3,1,8.0,0,1,High Priority
+Data Analyst,SQL for Data Analysis,SQL Basics & Aggregations,1,3,2,42.2,1,8.0,0,1,High Priority
+Data Analyst,SQL for Data Analysis,SQL Basics & Aggregations,2,3,1,53.8,1,8.0,0,1,Low Priority
+Data Analyst,SQL for Data Analysis,SQL Basics & Aggregations,2,3,1,59.9,1,8.0,0,1,Low Priority
+Data Analyst,SQL for Data Analysis,SQL Basics & Aggregations,2,3,1,68.7,1,8.0,0,1,Low Priority
+Data Analyst,SQL for Data Analysis,SQL Basics & Aggregations,2,3,1,73.5,1,8.0,0,1,Low Priority
+Data Analyst,SQL for Data Analysis,SQL Basics & Aggregations,2,3,1,77.6,1,8.0,0,1,Low Priority
+Data Analyst,SQL for Data Analysis,SQL Basics & Aggregations,3,3,0,79.6,1,8.0,0,1,Low Priority
+Data Analyst,SQL for Data Analysis,SQL Basics & Aggregations,3,3,0,86.8,1,8.0,0,1,Low Priority
+Data Analyst,SQL for Data Analysis,SQL Basics & Aggregations,3,3,0,93.5,1,8.0,0,1,Low Priority
+Data Analyst,SQL for Data Analysis,SQL Basics & Aggregations,3,3,0,98.7,1,8.0,0,1,Low Priority
+Data Analyst,SQL for Data Analysis,SQL Basics & Aggregations,3,3,0,98.8,1,8.0,0,1,Low Priority
+Data Analyst,SQL for Data Analysis,Advanced SQL Queries,1,3,2,18.2,2,10.0,1,1,High Priority
+Data Analyst,SQL for Data Analysis,Advanced SQL Queries,1,3,2,29.7,2,10.0,1,1,High Priority
+Data Analyst,SQL for Data Analysis,Advanced SQL Queries,1,3,2,35.7,2,10.0,1,1,High Priority
+Data Analyst,SQL for Data Analysis,Advanced SQL Queries,1,3,2,38.1,2,10.0,1,1,High Priority
+Data Analyst,SQL for Data Analysis,Advanced SQL Queries,1,3,2,42.4,2,10.0,1,1,High Priority
+Data Analyst,SQL for Data Analysis,Advanced SQL Queries,2,3,1,50.9,2,10.0,1,1,High Priority
+Data Analyst,SQL for Data Analysis,Advanced SQL Queries,2,3,1,57.6,2,10.0,1,1,High Priority
+Data Analyst,SQL for Data Analysis,Advanced SQL Queries,2,3,1,68.8,2,10.0,1,1,High Priority
+Data Analyst,SQL for Data Analysis,Advanced SQL Queries,2,3,1,70.1,2,10.0,1,1,High Priority
+Data Analyst,SQL for Data Analysis,Advanced SQL Queries,2,3,1,78.4,2,10.0,1,1,High Priority
+Data Analyst,SQL for Data Analysis,Advanced SQL Queries,3,3,0,80.9,2,10.0,1,1,Low Priority
+Data Analyst,SQL for Data Analysis,Advanced SQL Queries,3,3,0,88.3,2,10.0,1,1,Low Priority
+Data Analyst,SQL for Data Analysis,Advanced SQL Queries,3,3,0,94.1,2,10.0,1,1,Low Priority
+Data Analyst,SQL for Data Analysis,Advanced SQL Queries,3,3,0,99.6,2,10.0,1,1,Low Priority
+Data Analyst,SQL for Data Analysis,Advanced SQL Queries,3,3,0,98.5,2,10.0,1,1,Low Priority
+Data Analyst,SQL for Data Analysis,Window Functions & Analytics,1,3,2,17.6,3,10.0,1,2,Medium Priority
+Data Analyst,SQL for Data Analysis,Window Functions & Analytics,1,3,2,26.2,3,10.0,1,2,Medium Priority
+Data Analyst,SQL for Data Analysis,Window Functions & Analytics,1,3,2,35.3,3,10.0,1,2,Medium Priority
+Data Analyst,SQL for Data Analysis,Window Functions & Analytics,1,3,2,39.9,3,10.0,1,2,Medium Priority
+Data Analyst,SQL for Data Analysis,Window Functions & Analytics,1,3,2,44.5,3,10.0,1,2,Medium Priority
+Data Analyst,SQL for Data Analysis,Window Functions & Analytics,2,3,1,52.5,3,10.0,1,2,Medium Priority
+Data Analyst,SQL for Data Analysis,Window Functions & Analytics,2,3,1,60.8,3,10.0,1,2,Medium Priority
+Data Analyst,SQL for Data Analysis,Window Functions & Analytics,2,3,1,65.1,3,10.0,1,2,Medium Priority
+Data Analyst,SQL for Data Analysis,Window Functions & Analytics,2,3,1,74.1,3,10.0,1,2,Medium Priority
+Data Analyst,SQL for Data Analysis,Window Functions & Analytics,2,3,1,77.6,3,10.0,1,2,Medium Priority
+Data Analyst,SQL for Data Analysis,Window Functions & Analytics,3,3,0,81.4,3,10.0,1,2,Low Priority
+Data Analyst,SQL for Data Analysis,Window Functions & Analytics,3,3,0,88.1,3,10.0,1,2,Low Priority
+Data Analyst,SQL for Data Analysis,Window Functions & Analytics,3,3,0,91.0,3,10.0,1,2,Low Priority
+Data Analyst,SQL for Data Analysis,Window Functions & Analytics,3,3,0,96.3,3,10.0,1,2,Low Priority
+Data Analyst,SQL for Data Analysis,Window Functions & Analytics,3,3,0,100.0,3,10.0,1,2,Low Priority
+Data Analyst,SQL for Data Analysis,Database Query Optimization,1,3,2,17.9,4,8.0,1,3,Medium Priority
+Data Analyst,SQL for Data Analysis,Database Query Optimization,1,3,2,28.5,4,8.0,1,3,Medium Priority
+Data Analyst,SQL for Data Analysis,Database Query Optimization,1,3,2,32.0,4,8.0,1,3,Medium Priority
+Data Analyst,SQL for Data Analysis,Database Query Optimization,1,3,2,37.4,4,8.0,1,3,Medium Priority
+Data Analyst,SQL for Data Analysis,Database Query Optimization,1,3,2,42.9,4,8.0,1,3,Medium Priority
+Data Analyst,SQL for Data Analysis,Database Query Optimization,2,3,1,51.3,4,8.0,1,3,Low Priority
+Data Analyst,SQL for Data Analysis,Database Query Optimization,2,3,1,61.1,4,8.0,1,3,Low Priority
+Data Analyst,SQL for Data Analysis,Database Query Optimization,2,3,1,65.7,4,8.0,1,3,Low Priority
+Data Analyst,SQL for Data Analysis,Database Query Optimization,2,3,1,72.3,4,8.0,1,3,Low Priority
+Data Analyst,SQL for Data Analysis,Database Query Optimization,2,3,1,77.9,4,8.0,1,3,Low Priority
+Data Analyst,SQL for Data Analysis,Database Query Optimization,3,3,0,82.8,4,8.0,1,3,Medium Priority
+Data Analyst,SQL for Data Analysis,Database Query Optimization,3,3,0,90.2,4,8.0,1,3,Medium Priority
+Data Analyst,SQL for Data Analysis,Database Query Optimization,3,3,0,94.5,4,8.0,1,3,Medium Priority
+Data Analyst,SQL for Data Analysis,Database Query Optimization,3,3,0,96.6,4,8.0,1,3,Medium Priority
+Data Analyst,SQL for Data Analysis,Database Query Optimization,3,3,0,97.7,4,8.0,1,3,Medium Priority
+Data Analyst,Excel & Spreadsheet Analysis,Excel Functions & Formulas,1,3,2,18.8,1,6.0,0,1,High Priority
+Data Analyst,Excel & Spreadsheet Analysis,Excel Functions & Formulas,1,3,2,28.5,1,6.0,0,1,High Priority
+Data Analyst,Excel & Spreadsheet Analysis,Excel Functions & Formulas,1,3,2,31.1,1,6.0,0,1,High Priority
+Data Analyst,Excel & Spreadsheet Analysis,Excel Functions & Formulas,1,3,2,38.0,1,6.0,0,1,High Priority
+Data Analyst,Excel & Spreadsheet Analysis,Excel Functions & Formulas,1,3,2,44.5,1,6.0,0,1,High Priority
+Data Analyst,Excel & Spreadsheet Analysis,Excel Functions & Formulas,2,3,1,51.2,1,6.0,0,1,Low Priority
+Data Analyst,Excel & Spreadsheet Analysis,Excel Functions & Formulas,2,3,1,61.4,1,6.0,0,1,Low Priority
+Data Analyst,Excel & Spreadsheet Analysis,Excel Functions & Formulas,2,3,1,64.7,1,6.0,0,1,Low Priority
+Data Analyst,Excel & Spreadsheet Analysis,Excel Functions & Formulas,2,3,1,69.9,1,6.0,0,1,Low Priority
+Data Analyst,Excel & Spreadsheet Analysis,Excel Functions & Formulas,2,3,1,79.1,1,6.0,0,1,Low Priority
+Data Analyst,Excel & Spreadsheet Analysis,Excel Functions & Formulas,3,3,0,82.0,1,6.0,0,1,Low Priority
+Data Analyst,Excel & Spreadsheet Analysis,Excel Functions & Formulas,3,3,0,88.9,1,6.0,0,1,Low Priority
+Data Analyst,Excel & Spreadsheet Analysis,Excel Functions & Formulas,3,3,0,93.0,1,6.0,0,1,Low Priority
+Data Analyst,Excel & Spreadsheet Analysis,Excel Functions & Formulas,3,3,0,96.7,1,6.0,0,1,Low Priority
+Data Analyst,Excel & Spreadsheet Analysis,Excel Functions & Formulas,3,3,0,100.0,1,6.0,0,1,Low Priority
+Data Analyst,Excel & Spreadsheet Analysis,Advanced Excel Dashboards,1,3,2,21.5,2,6.0,1,2,High Priority
+Data Analyst,Excel & Spreadsheet Analysis,Advanced Excel Dashboards,1,3,2,29.0,2,6.0,1,2,High Priority
+Data Analyst,Excel & Spreadsheet Analysis,Advanced Excel Dashboards,1,3,2,32.2,2,6.0,1,2,High Priority
+Data Analyst,Excel & Spreadsheet Analysis,Advanced Excel Dashboards,1,3,2,38.5,2,6.0,1,2,High Priority
+Data Analyst,Excel & Spreadsheet Analysis,Advanced Excel Dashboards,1,3,2,43.3,2,6.0,1,2,High Priority
+Data Analyst,Excel & Spreadsheet Analysis,Advanced Excel Dashboards,2,3,1,50.0,2,6.0,1,2,High Priority
+Data Analyst,Excel & Spreadsheet Analysis,Advanced Excel Dashboards,2,3,1,62.1,2,6.0,1,2,High Priority
+Data Analyst,Excel & Spreadsheet Analysis,Advanced Excel Dashboards,2,3,1,64.9,2,6.0,1,2,High Priority
+Data Analyst,Excel & Spreadsheet Analysis,Advanced Excel Dashboards,2,3,1,74.3,2,6.0,1,2,High Priority
+Data Analyst,Excel & Spreadsheet Analysis,Advanced Excel Dashboards,2,3,1,77.7,2,6.0,1,2,High Priority
+Data Analyst,Excel & Spreadsheet Analysis,Advanced Excel Dashboards,3,3,0,80.4,2,6.0,1,2,Low Priority
+Data Analyst,Excel & Spreadsheet Analysis,Advanced Excel Dashboards,3,3,0,88.2,2,6.0,1,2,Low Priority
+Data Analyst,Excel & Spreadsheet Analysis,Advanced Excel Dashboards,3,3,0,95.2,2,6.0,1,2,Low Priority
+Data Analyst,Excel & Spreadsheet Analysis,Advanced Excel Dashboards,3,3,0,99.2,2,6.0,1,2,Low Priority
+Data Analyst,Excel & Spreadsheet Analysis,Advanced Excel Dashboards,3,3,0,100.0,2,6.0,1,2,Low Priority
+Data Analyst,Python for Analytics,Python Basics & Pandas,1,3,2,20.8,1,10.0,0,1,High Priority
+Data Analyst,Python for Analytics,Python Basics & Pandas,1,3,2,29.0,1,10.0,0,1,High Priority
+Data Analyst,Python for Analytics,Python Basics & Pandas,1,3,2,35.0,1,10.0,0,1,High Priority
+Data Analyst,Python for Analytics,Python Basics & Pandas,1,3,2,36.7,1,10.0,0,1,High Priority
+Data Analyst,Python for Analytics,Python Basics & Pandas,1,3,2,43.9,1,10.0,0,1,High Priority
+Data Analyst,Python for Analytics,Python Basics & Pandas,2,3,1,50.6,1,10.0,0,1,Low Priority
+Data Analyst,Python for Analytics,Python Basics & Pandas,2,3,1,62.4,1,10.0,0,1,Low Priority
+Data Analyst,Python for Analytics,Python Basics & Pandas,2,3,1,68.9,1,10.0,0,1,Low Priority
+Data Analyst,Python for Analytics,Python Basics & Pandas,2,3,1,69.7,1,10.0,0,1,Low Priority
+Data Analyst,Python for Analytics,Python Basics & Pandas,2,3,1,79.0,1,10.0,0,1,Low Priority
+Data Analyst,Python for Analytics,Python Basics & Pandas,3,3,0,84.1,1,10.0,0,1,Low Priority
+Data Analyst,Python for Analytics,Python Basics & Pandas,3,3,0,86.4,1,10.0,0,1,Low Priority
+Data Analyst,Python for Analytics,Python Basics & Pandas,3,3,0,93.6,1,10.0,0,1,Low Priority
+Data Analyst,Python for Analytics,Python Basics & Pandas,3,3,0,100.0,1,10.0,0,1,Low Priority
+Data Analyst,Python for Analytics,Python Basics & Pandas,3,3,0,97.7,1,10.0,0,1,Low Priority
+Data Analyst,Python for Analytics,Exploratory Data Analysis (EDA),1,3,2,21.0,2,10.0,1,2,High Priority
+Data Analyst,Python for Analytics,Exploratory Data Analysis (EDA),1,3,2,27.0,2,10.0,1,2,High Priority
+Data Analyst,Python for Analytics,Exploratory Data Analysis (EDA),1,3,2,35.4,2,10.0,1,2,High Priority
+Data Analyst,Python for Analytics,Exploratory Data Analysis (EDA),1,3,2,40.4,2,10.0,1,2,High Priority
+Data Analyst,Python for Analytics,Exploratory Data Analysis (EDA),1,3,2,46.2,2,10.0,1,2,High Priority
+Data Analyst,Python for Analytics,Exploratory Data Analysis (EDA),2,3,1,51.9,2,10.0,1,2,High Priority
+Data Analyst,Python for Analytics,Exploratory Data Analysis (EDA),2,3,1,61.8,2,10.0,1,2,High Priority
+Data Analyst,Python for Analytics,Exploratory Data Analysis (EDA),2,3,1,68.4,2,10.0,1,2,High Priority
+Data Analyst,Python for Analytics,Exploratory Data Analysis (EDA),2,3,1,71.1,2,10.0,1,2,High Priority
+Data Analyst,Python for Analytics,Exploratory Data Analysis (EDA),2,3,1,79.6,2,10.0,1,2,High Priority
+Data Analyst,Python for Analytics,Exploratory Data Analysis (EDA),3,3,0,79.7,2,10.0,1,2,Low Priority
+Data Analyst,Python for Analytics,Exploratory Data Analysis (EDA),3,3,0,88.5,2,10.0,1,2,Low Priority
+Data Analyst,Python for Analytics,Exploratory Data Analysis (EDA),3,3,0,92.0,2,10.0,1,2,Low Priority
+Data Analyst,Python for Analytics,Exploratory Data Analysis (EDA),3,3,0,96.1,2,10.0,1,2,Low Priority
+Data Analyst,Python for Analytics,Exploratory Data Analysis (EDA),3,3,0,97.9,2,10.0,1,2,Low Priority
+Data Analyst,Python for Analytics,Automation of Reports with Python,1,3,2,21.0,3,8.0,1,3,Medium Priority
+Data Analyst,Python for Analytics,Automation of Reports with Python,1,3,2,27.2,3,8.0,1,3,Medium Priority
+Data Analyst,Python for Analytics,Automation of Reports with Python,1,3,2,34.4,3,8.0,1,3,Medium Priority
+Data Analyst,Python for Analytics,Automation of Reports with Python,1,3,2,35.8,3,8.0,1,3,Medium Priority
+Data Analyst,Python for Analytics,Automation of Reports with Python,1,3,2,43.1,3,8.0,1,3,Medium Priority
+Data Analyst,Python for Analytics,Automation of Reports with Python,2,3,1,52.2,3,8.0,1,3,Medium Priority
+Data Analyst,Python for Analytics,Automation of Reports with Python,2,3,1,61.5,3,8.0,1,3,Medium Priority
+Data Analyst,Python for Analytics,Automation of Reports with Python,2,3,1,65.8,3,8.0,1,3,Medium Priority
+Data Analyst,Python for Analytics,Automation of Reports with Python,2,3,1,72.6,3,8.0,1,3,Medium Priority
+Data Analyst,Python for Analytics,Automation of Reports with Python,2,3,1,79.9,3,8.0,1,3,Medium Priority
+Data Analyst,Python for Analytics,Automation of Reports with Python,3,3,0,82.6,3,8.0,1,3,Low Priority
+Data Analyst,Python for Analytics,Automation of Reports with Python,3,3,0,86.7,3,8.0,1,3,Low Priority
+Data Analyst,Python for Analytics,Automation of Reports with Python,3,3,0,90.9,3,8.0,1,3,Low Priority
+Data Analyst,Python for Analytics,Automation of Reports with Python,3,3,0,99.9,3,8.0,1,3,Low Priority
+Data Analyst,Python for Analytics,Automation of Reports with Python,3,3,0,97.6,3,8.0,1,3,Low Priority
+Data Analyst,Data Visualization,Chart Types & Best Practices,1,3,2,21.9,1,6.0,0,1,High Priority
+Data Analyst,Data Visualization,Chart Types & Best Practices,1,3,2,28.1,1,6.0,0,1,High Priority
+Data Analyst,Data Visualization,Chart Types & Best Practices,1,3,2,35.5,1,6.0,0,1,High Priority
+Data Analyst,Data Visualization,Chart Types & Best Practices,1,3,2,39.5,1,6.0,0,1,High Priority
+Data Analyst,Data Visualization,Chart Types & Best Practices,1,3,2,46.5,1,6.0,0,1,High Priority
+Data Analyst,Data Visualization,Chart Types & Best Practices,2,3,1,51.3,1,6.0,0,1,Low Priority
+Data Analyst,Data Visualization,Chart Types & Best Practices,2,3,1,61.3,1,6.0,0,1,Low Priority
+Data Analyst,Data Visualization,Chart Types & Best Practices,2,3,1,66.2,1,6.0,0,1,Low Priority
+Data Analyst,Data Visualization,Chart Types & Best Practices,2,3,1,71.9,1,6.0,0,1,Low Priority
+Data Analyst,Data Visualization,Chart Types & Best Practices,2,3,1,78.6,1,6.0,0,1,Low Priority
+Data Analyst,Data Visualization,Chart Types & Best Practices,3,3,0,83.9,1,6.0,0,1,Low Priority
+Data Analyst,Data Visualization,Chart Types & Best Practices,3,3,0,90.4,1,6.0,0,1,Low Priority
+Data Analyst,Data Visualization,Chart Types & Best Practices,3,3,0,94.6,1,6.0,0,1,Low Priority
+Data Analyst,Data Visualization,Chart Types & Best Practices,3,3,0,97.6,1,6.0,0,1,Low Priority
+Data Analyst,Data Visualization,Chart Types & Best Practices,3,3,0,99.6,1,6.0,0,1,Low Priority
+Data Analyst,Data Visualization,Matplotlib & Seaborn,1,3,2,21.2,2,8.0,1,1,High Priority
+Data Analyst,Data Visualization,Matplotlib & Seaborn,1,3,2,26.7,2,8.0,1,1,High Priority
+Data Analyst,Data Visualization,Matplotlib & Seaborn,1,3,2,31.4,2,8.0,1,1,High Priority
+Data Analyst,Data Visualization,Matplotlib & Seaborn,1,3,2,37.3,2,8.0,1,1,High Priority
+Data Analyst,Data Visualization,Matplotlib & Seaborn,1,3,2,42.9,2,8.0,1,1,High Priority
+Data Analyst,Data Visualization,Matplotlib & Seaborn,2,3,1,51.0,2,8.0,1,1,High Priority
+Data Analyst,Data Visualization,Matplotlib & Seaborn,2,3,1,58.7,2,8.0,1,1,High Priority
+Data Analyst,Data Visualization,Matplotlib & Seaborn,2,3,1,64.4,2,8.0,1,1,High Priority
+Data Analyst,Data Visualization,Matplotlib & Seaborn,2,3,1,69.6,2,8.0,1,1,High Priority
+Data Analyst,Data Visualization,Matplotlib & Seaborn,2,3,1,80.4,2,8.0,1,1,High Priority
+Data Analyst,Data Visualization,Matplotlib & Seaborn,3,3,0,81.6,2,8.0,1,1,Low Priority
+Data Analyst,Data Visualization,Matplotlib & Seaborn,3,3,0,87.4,2,8.0,1,1,Low Priority
+Data Analyst,Data Visualization,Matplotlib & Seaborn,3,3,0,94.2,2,8.0,1,1,Low Priority
+Data Analyst,Data Visualization,Matplotlib & Seaborn,3,3,0,96.6,2,8.0,1,1,Low Priority
+Data Analyst,Data Visualization,Matplotlib & Seaborn,3,3,0,100.0,2,8.0,1,1,Low Priority
+Data Analyst,Data Visualization,Power BI or Tableau Basics,1,3,2,21.4,3,10.0,1,2,Medium Priority
+Data Analyst,Data Visualization,Power BI or Tableau Basics,1,3,2,25.9,3,10.0,1,2,Medium Priority
+Data Analyst,Data Visualization,Power BI or Tableau Basics,1,3,2,32.9,3,10.0,1,2,Medium Priority
+Data Analyst,Data Visualization,Power BI or Tableau Basics,1,3,2,39.9,3,10.0,1,2,Medium Priority
+Data Analyst,Data Visualization,Power BI or Tableau Basics,1,3,2,46.2,3,10.0,1,2,Medium Priority
+Data Analyst,Data Visualization,Power BI or Tableau Basics,2,3,1,51.8,3,10.0,1,2,Medium Priority
+Data Analyst,Data Visualization,Power BI or Tableau Basics,2,3,1,60.6,3,10.0,1,2,Medium Priority
+Data Analyst,Data Visualization,Power BI or Tableau Basics,2,3,1,65.0,3,10.0,1,2,Medium Priority
+Data Analyst,Data Visualization,Power BI or Tableau Basics,2,3,1,74.5,3,10.0,1,2,Medium Priority
+Data Analyst,Data Visualization,Power BI or Tableau Basics,2,3,1,76.7,3,10.0,1,2,Medium Priority
+Data Analyst,Data Visualization,Power BI or Tableau Basics,3,3,0,84.2,3,10.0,1,2,Low Priority
+Data Analyst,Data Visualization,Power BI or Tableau Basics,3,3,0,88.7,3,10.0,1,2,Low Priority
+Data Analyst,Data Visualization,Power BI or Tableau Basics,3,3,0,93.8,3,10.0,1,2,Low Priority
+Data Analyst,Data Visualization,Power BI or Tableau Basics,3,3,0,98.1,3,10.0,1,2,Low Priority
+Data Analyst,Data Visualization,Power BI or Tableau Basics,3,3,0,98.7,3,10.0,1,2,Low Priority
+Data Analyst,Business & Domain Knowledge,KPIs & Business Metrics,1,3,2,18.4,1,6.0,0,1,High Priority
+Data Analyst,Business & Domain Knowledge,KPIs & Business Metrics,1,3,2,26.6,1,6.0,0,1,High Priority
+Data Analyst,Business & Domain Knowledge,KPIs & Business Metrics,1,3,2,31.7,1,6.0,0,1,High Priority
+Data Analyst,Business & Domain Knowledge,KPIs & Business Metrics,1,3,2,39.4,1,6.0,0,1,High Priority
+Data Analyst,Business & Domain Knowledge,KPIs & Business Metrics,1,3,2,43.3,1,6.0,0,1,High Priority
+Data Analyst,Business & Domain Knowledge,KPIs & Business Metrics,2,3,1,49.8,1,6.0,0,1,Low Priority
+Data Analyst,Business & Domain Knowledge,KPIs & Business Metrics,2,3,1,62.3,1,6.0,0,1,Low Priority
+Data Analyst,Business & Domain Knowledge,KPIs & Business Metrics,2,3,1,68.6,1,6.0,0,1,Low Priority
+Data Analyst,Business & Domain Knowledge,KPIs & Business Metrics,2,3,1,74.1,1,6.0,0,1,Low Priority
+Data Analyst,Business & Domain Knowledge,KPIs & Business Metrics,2,3,1,80.5,1,6.0,0,1,Low Priority
+Data Analyst,Business & Domain Knowledge,KPIs & Business Metrics,3,3,0,80.4,1,6.0,0,1,Low Priority
+Data Analyst,Business & Domain Knowledge,KPIs & Business Metrics,3,3,0,87.5,1,6.0,0,1,Low Priority
+Data Analyst,Business & Domain Knowledge,KPIs & Business Metrics,3,3,0,94.6,1,6.0,0,1,Low Priority
+Data Analyst,Business & Domain Knowledge,KPIs & Business Metrics,3,3,0,99.0,1,6.0,0,1,Low Priority
+Data Analyst,Business & Domain Knowledge,KPIs & Business Metrics,3,3,0,98.3,1,6.0,0,1,Low Priority
+Data Analyst,Business & Domain Knowledge,Data-Driven Decision Making,1,3,2,21.6,2,8.0,1,2,High Priority
+Data Analyst,Business & Domain Knowledge,Data-Driven Decision Making,1,3,2,26.6,2,8.0,1,2,High Priority
+Data Analyst,Business & Domain Knowledge,Data-Driven Decision Making,1,3,2,31.9,2,8.0,1,2,High Priority
+Data Analyst,Business & Domain Knowledge,Data-Driven Decision Making,1,3,2,38.2,2,8.0,1,2,High Priority
+Data Analyst,Business & Domain Knowledge,Data-Driven Decision Making,1,3,2,44.5,2,8.0,1,2,High Priority
+Data Analyst,Business & Domain Knowledge,Data-Driven Decision Making,2,3,1,52.4,2,8.0,1,2,High Priority
+Data Analyst,Business & Domain Knowledge,Data-Driven Decision Making,2,3,1,58.0,2,8.0,1,2,High Priority
+Data Analyst,Business & Domain Knowledge,Data-Driven Decision Making,2,3,1,68.6,2,8.0,1,2,High Priority
+Data Analyst,Business & Domain Knowledge,Data-Driven Decision Making,2,3,1,70.8,2,8.0,1,2,High Priority
+Data Analyst,Business & Domain Knowledge,Data-Driven Decision Making,2,3,1,76.1,2,8.0,1,2,High Priority
+Data Analyst,Business & Domain Knowledge,Data-Driven Decision Making,3,3,0,83.9,2,8.0,1,2,Low Priority
+Data Analyst,Business & Domain Knowledge,Data-Driven Decision Making,3,3,0,90.3,2,8.0,1,2,Low Priority
+Data Analyst,Business & Domain Knowledge,Data-Driven Decision Making,3,3,0,95.1,2,8.0,1,2,Low Priority
+Data Analyst,Business & Domain Knowledge,Data-Driven Decision Making,3,3,0,99.5,2,8.0,1,2,Low Priority
+Data Analyst,Business & Domain Knowledge,Data-Driven Decision Making,3,3,0,100.0,2,8.0,1,2,Low Priority
+Software Developer,Data Structures & Algorithms,Big-O Complexity Analysis,1,3,2,20.3,1,8.0,0,1,High Priority
+Software Developer,Data Structures & Algorithms,Big-O Complexity Analysis,1,3,2,25.9,1,8.0,0,1,High Priority
+Software Developer,Data Structures & Algorithms,Big-O Complexity Analysis,1,3,2,32.8,1,8.0,0,1,High Priority
+Software Developer,Data Structures & Algorithms,Big-O Complexity Analysis,1,3,2,37.4,1,8.0,0,1,High Priority
+Software Developer,Data Structures & Algorithms,Big-O Complexity Analysis,1,3,2,42.8,1,8.0,0,1,High Priority
+Software Developer,Data Structures & Algorithms,Big-O Complexity Analysis,2,3,1,53.1,1,8.0,0,1,Low Priority
+Software Developer,Data Structures & Algorithms,Big-O Complexity Analysis,2,3,1,60.0,1,8.0,0,1,Low Priority
+Software Developer,Data Structures & Algorithms,Big-O Complexity Analysis,2,3,1,64.6,1,8.0,0,1,Low Priority
+Software Developer,Data Structures & Algorithms,Big-O Complexity Analysis,2,3,1,70.6,1,8.0,0,1,Low Priority
+Software Developer,Data Structures & Algorithms,Big-O Complexity Analysis,2,3,1,78.9,1,8.0,0,1,Low Priority
+Software Developer,Data Structures & Algorithms,Big-O Complexity Analysis,3,3,0,79.9,1,8.0,0,1,Low Priority
+Software Developer,Data Structures & Algorithms,Big-O Complexity Analysis,3,3,0,89.8,1,8.0,0,1,Low Priority
+Software Developer,Data Structures & Algorithms,Big-O Complexity Analysis,3,3,0,93.3,1,8.0,0,1,Low Priority
+Software Developer,Data Structures & Algorithms,Big-O Complexity Analysis,3,3,0,97.9,1,8.0,0,1,Low Priority
+Software Developer,Data Structures & Algorithms,Big-O Complexity Analysis,3,3,0,100.0,1,8.0,0,1,Low Priority
+Software Developer,Data Structures & Algorithms,"Arrays, Linked Lists & Stacks",1,3,2,21.6,2,10.0,1,1,High Priority
+Software Developer,Data Structures & Algorithms,"Arrays, Linked Lists & Stacks",1,3,2,27.2,2,10.0,1,1,High Priority
+Software Developer,Data Structures & Algorithms,"Arrays, Linked Lists & Stacks",1,3,2,34.2,2,10.0,1,1,High Priority
+Software Developer,Data Structures & Algorithms,"Arrays, Linked Lists & Stacks",1,3,2,38.3,2,10.0,1,1,High Priority
+Software Developer,Data Structures & Algorithms,"Arrays, Linked Lists & Stacks",1,3,2,42.8,2,10.0,1,1,High Priority
+Software Developer,Data Structures & Algorithms,"Arrays, Linked Lists & Stacks",2,3,1,53.9,2,10.0,1,1,High Priority
+Software Developer,Data Structures & Algorithms,"Arrays, Linked Lists & Stacks",2,3,1,61.5,2,10.0,1,1,High Priority
+Software Developer,Data Structures & Algorithms,"Arrays, Linked Lists & Stacks",2,3,1,67.5,2,10.0,1,1,High Priority
+Software Developer,Data Structures & Algorithms,"Arrays, Linked Lists & Stacks",2,3,1,73.8,2,10.0,1,1,High Priority
+Software Developer,Data Structures & Algorithms,"Arrays, Linked Lists & Stacks",2,3,1,79.8,2,10.0,1,1,High Priority
+Software Developer,Data Structures & Algorithms,"Arrays, Linked Lists & Stacks",3,3,0,83.0,2,10.0,1,1,Low Priority
+Software Developer,Data Structures & Algorithms,"Arrays, Linked Lists & Stacks",3,3,0,89.7,2,10.0,1,1,Low Priority
+Software Developer,Data Structures & Algorithms,"Arrays, Linked Lists & Stacks",3,3,0,94.3,2,10.0,1,1,Low Priority
+Software Developer,Data Structures & Algorithms,"Arrays, Linked Lists & Stacks",3,3,0,98.9,2,10.0,1,1,Low Priority
+Software Developer,Data Structures & Algorithms,"Arrays, Linked Lists & Stacks",3,3,0,100.0,2,10.0,1,1,Low Priority
+Software Developer,Data Structures & Algorithms,Trees & Graphs,1,3,2,21.3,3,12.0,1,2,Medium Priority
+Software Developer,Data Structures & Algorithms,Trees & Graphs,1,3,2,26.3,3,12.0,1,2,Medium Priority
+Software Developer,Data Structures & Algorithms,Trees & Graphs,1,3,2,35.2,3,12.0,1,2,Medium Priority
+Software Developer,Data Structures & Algorithms,Trees & Graphs,1,3,2,39.9,3,12.0,1,2,Medium Priority
+Software Developer,Data Structures & Algorithms,Trees & Graphs,1,3,2,41.6,3,12.0,1,2,Medium Priority
+Software Developer,Data Structures & Algorithms,Trees & Graphs,2,3,1,53.6,3,12.0,1,2,Medium Priority
+Software Developer,Data Structures & Algorithms,Trees & Graphs,2,3,1,58.1,3,12.0,1,2,Medium Priority
+Software Developer,Data Structures & Algorithms,Trees & Graphs,2,3,1,65.9,3,12.0,1,2,Medium Priority
+Software Developer,Data Structures & Algorithms,Trees & Graphs,2,3,1,73.2,3,12.0,1,2,Medium Priority
+Software Developer,Data Structures & Algorithms,Trees & Graphs,2,3,1,76.3,3,12.0,1,2,Medium Priority
+Software Developer,Data Structures & Algorithms,Trees & Graphs,3,3,0,83.6,3,12.0,1,2,Low Priority
+Software Developer,Data Structures & Algorithms,Trees & Graphs,3,3,0,89.7,3,12.0,1,2,Low Priority
+Software Developer,Data Structures & Algorithms,Trees & Graphs,3,3,0,93.3,3,12.0,1,2,Low Priority
+Software Developer,Data Structures & Algorithms,Trees & Graphs,3,3,0,95.5,3,12.0,1,2,Low Priority
+Software Developer,Data Structures & Algorithms,Trees & Graphs,3,3,0,98.9,3,12.0,1,2,Low Priority
+Software Developer,Data Structures & Algorithms,Dynamic Programming,1,3,2,20.6,4,12.0,1,3,Medium Priority
+Software Developer,Data Structures & Algorithms,Dynamic Programming,1,3,2,30.4,4,12.0,1,3,Medium Priority
+Software Developer,Data Structures & Algorithms,Dynamic Programming,1,3,2,34.0,4,12.0,1,3,Medium Priority
+Software Developer,Data Structures & Algorithms,Dynamic Programming,1,3,2,36.8,4,12.0,1,3,Medium Priority
+Software Developer,Data Structures & Algorithms,Dynamic Programming,1,3,2,44.7,4,12.0,1,3,Medium Priority
+Software Developer,Data Structures & Algorithms,Dynamic Programming,2,3,1,52.2,4,12.0,1,3,Low Priority
+Software Developer,Data Structures & Algorithms,Dynamic Programming,2,3,1,61.4,4,12.0,1,3,Low Priority
+Software Developer,Data Structures & Algorithms,Dynamic Programming,2,3,1,64.7,4,12.0,1,3,Low Priority
+Software Developer,Data Structures & Algorithms,Dynamic Programming,2,3,1,73.3,4,12.0,1,3,Low Priority
+Software Developer,Data Structures & Algorithms,Dynamic Programming,2,3,1,78.2,4,12.0,1,3,Low Priority
+Software Developer,Data Structures & Algorithms,Dynamic Programming,3,3,0,84.3,4,12.0,1,3,Medium Priority
+Software Developer,Data Structures & Algorithms,Dynamic Programming,3,3,0,87.2,4,12.0,1,3,Medium Priority
+Software Developer,Data Structures & Algorithms,Dynamic Programming,3,3,0,94.0,4,12.0,1,3,Medium Priority
+Software Developer,Data Structures & Algorithms,Dynamic Programming,3,3,0,100.0,4,12.0,1,3,Medium Priority
+Software Developer,Data Structures & Algorithms,Dynamic Programming,3,3,0,98.0,4,12.0,1,3,Medium Priority
+Software Developer,Object-Oriented Design,OOP Principles,1,3,2,22.2,1,8.0,0,1,High Priority
+Software Developer,Object-Oriented Design,OOP Principles,1,3,2,28.9,1,8.0,0,1,High Priority
+Software Developer,Object-Oriented Design,OOP Principles,1,3,2,31.1,1,8.0,0,1,High Priority
+Software Developer,Object-Oriented Design,OOP Principles,1,3,2,37.0,1,8.0,0,1,High Priority
+Software Developer,Object-Oriented Design,OOP Principles,1,3,2,45.0,1,8.0,0,1,High Priority
+Software Developer,Object-Oriented Design,OOP Principles,2,3,1,49.8,1,8.0,0,1,Low Priority
+Software Developer,Object-Oriented Design,OOP Principles,2,3,1,60.4,1,8.0,0,1,Low Priority
+Software Developer,Object-Oriented Design,OOP Principles,2,3,1,65.9,1,8.0,0,1,Low Priority
+Software Developer,Object-Oriented Design,OOP Principles,2,3,1,72.6,1,8.0,0,1,Low Priority
+Software Developer,Object-Oriented Design,OOP Principles,2,3,1,75.7,1,8.0,0,1,Low Priority
+Software Developer,Object-Oriented Design,OOP Principles,3,3,0,83.9,1,8.0,0,1,Low Priority
+Software Developer,Object-Oriented Design,OOP Principles,3,3,0,90.4,1,8.0,0,1,Low Priority
+Software Developer,Object-Oriented Design,OOP Principles,3,3,0,95.6,1,8.0,0,1,Low Priority
+Software Developer,Object-Oriented Design,OOP Principles,3,3,0,99.2,1,8.0,0,1,Low Priority
+Software Developer,Object-Oriented Design,OOP Principles,3,3,0,98.2,1,8.0,0,1,Low Priority
+Software Developer,Object-Oriented Design,SOLID Design Principles,1,3,2,21.3,2,10.0,1,2,High Priority
+Software Developer,Object-Oriented Design,SOLID Design Principles,1,3,2,25.6,2,10.0,1,2,High Priority
+Software Developer,Object-Oriented Design,SOLID Design Principles,1,3,2,30.9,2,10.0,1,2,High Priority
+Software Developer,Object-Oriented Design,SOLID Design Principles,1,3,2,37.1,2,10.0,1,2,High Priority
+Software Developer,Object-Oriented Design,SOLID Design Principles,1,3,2,43.9,2,10.0,1,2,High Priority
+Software Developer,Object-Oriented Design,SOLID Design Principles,2,3,1,53.4,2,10.0,1,2,High Priority
+Software Developer,Object-Oriented Design,SOLID Design Principles,2,3,1,60.9,2,10.0,1,2,High Priority
+Software Developer,Object-Oriented Design,SOLID Design Principles,2,3,1,66.4,2,10.0,1,2,High Priority
+Software Developer,Object-Oriented Design,SOLID Design Principles,2,3,1,70.9,2,10.0,1,2,High Priority
+Software Developer,Object-Oriented Design,SOLID Design Principles,2,3,1,80.5,2,10.0,1,2,High Priority
+Software Developer,Object-Oriented Design,SOLID Design Principles,3,3,0,81.6,2,10.0,1,2,Low Priority
+Software Developer,Object-Oriented Design,SOLID Design Principles,3,3,0,87.8,2,10.0,1,2,Low Priority
+Software Developer,Object-Oriented Design,SOLID Design Principles,3,3,0,91.6,2,10.0,1,2,Low Priority
+Software Developer,Object-Oriented Design,SOLID Design Principles,3,3,0,99.5,2,10.0,1,2,Low Priority
+Software Developer,Object-Oriented Design,SOLID Design Principles,3,3,0,100.0,2,10.0,1,2,Low Priority
+Software Developer,Object-Oriented Design,Design Patterns,1,3,2,18.6,3,10.0,1,3,Medium Priority
+Software Developer,Object-Oriented Design,Design Patterns,1,3,2,25.9,3,10.0,1,3,Medium Priority
+Software Developer,Object-Oriented Design,Design Patterns,1,3,2,34.2,3,10.0,1,3,Medium Priority
+Software Developer,Object-Oriented Design,Design Patterns,1,3,2,38.8,3,10.0,1,3,Medium Priority
+Software Developer,Object-Oriented Design,Design Patterns,1,3,2,42.9,3,10.0,1,3,Medium Priority
+Software Developer,Object-Oriented Design,Design Patterns,2,3,1,54.3,3,10.0,1,3,Medium Priority
+Software Developer,Object-Oriented Design,Design Patterns,2,3,1,58.3,3,10.0,1,3,Medium Priority
+Software Developer,Object-Oriented Design,Design Patterns,2,3,1,66.4,3,10.0,1,3,Medium Priority
+Software Developer,Object-Oriented Design,Design Patterns,2,3,1,74.2,3,10.0,1,3,Medium Priority
+Software Developer,Object-Oriented Design,Design Patterns,2,3,1,77.6,3,10.0,1,3,Medium Priority
+Software Developer,Object-Oriented Design,Design Patterns,3,3,0,82.7,3,10.0,1,3,Low Priority
+Software Developer,Object-Oriented Design,Design Patterns,3,3,0,87.5,3,10.0,1,3,Low Priority
+Software Developer,Object-Oriented Design,Design Patterns,3,3,0,92.2,3,10.0,1,3,Low Priority
+Software Developer,Object-Oriented Design,Design Patterns,3,3,0,100.0,3,10.0,1,3,Low Priority
+Software Developer,Object-Oriented Design,Design Patterns,3,3,0,99.5,3,10.0,1,3,Low Priority
+Software Developer,Software Engineering Practices,Git Version Control,1,3,2,22.0,1,6.0,0,1,High Priority
+Software Developer,Software Engineering Practices,Git Version Control,1,3,2,26.6,1,6.0,0,1,High Priority
+Software Developer,Software Engineering Practices,Git Version Control,1,3,2,31.9,1,6.0,0,1,High Priority
+Software Developer,Software Engineering Practices,Git Version Control,1,3,2,35.7,1,6.0,0,1,High Priority
+Software Developer,Software Engineering Practices,Git Version Control,1,3,2,44.8,1,6.0,0,1,High Priority
+Software Developer,Software Engineering Practices,Git Version Control,2,3,1,51.3,1,6.0,0,1,Low Priority
+Software Developer,Software Engineering Practices,Git Version Control,2,3,1,61.8,1,6.0,0,1,Low Priority
+Software Developer,Software Engineering Practices,Git Version Control,2,3,1,66.6,1,6.0,0,1,Low Priority
+Software Developer,Software Engineering Practices,Git Version Control,2,3,1,74.3,1,6.0,0,1,Low Priority
+Software Developer,Software Engineering Practices,Git Version Control,2,3,1,76.4,1,6.0,0,1,Low Priority
+Software Developer,Software Engineering Practices,Git Version Control,3,3,0,83.8,1,6.0,0,1,Low Priority
+Software Developer,Software Engineering Practices,Git Version Control,3,3,0,89.4,1,6.0,0,1,Low Priority
+Software Developer,Software Engineering Practices,Git Version Control,3,3,0,94.7,1,6.0,0,1,Low Priority
+Software Developer,Software Engineering Practices,Git Version Control,3,3,0,99.7,1,6.0,0,1,Low Priority
+Software Developer,Software Engineering Practices,Git Version Control,3,3,0,100.0,1,6.0,0,1,Low Priority
+Software Developer,Software Engineering Practices,Unit Testing & TDD,1,3,2,20.6,2,8.0,1,2,High Priority
+Software Developer,Software Engineering Practices,Unit Testing & TDD,1,3,2,26.2,2,8.0,1,2,High Priority
+Software Developer,Software Engineering Practices,Unit Testing & TDD,1,3,2,31.0,2,8.0,1,2,High Priority
+Software Developer,Software Engineering Practices,Unit Testing & TDD,1,3,2,40.1,2,8.0,1,2,High Priority
+Software Developer,Software Engineering Practices,Unit Testing & TDD,1,3,2,44.6,2,8.0,1,2,High Priority
+Software Developer,Software Engineering Practices,Unit Testing & TDD,2,3,1,53.5,2,8.0,1,2,High Priority
+Software Developer,Software Engineering Practices,Unit Testing & TDD,2,3,1,59.9,2,8.0,1,2,High Priority
+Software Developer,Software Engineering Practices,Unit Testing & TDD,2,3,1,64.8,2,8.0,1,2,High Priority
+Software Developer,Software Engineering Practices,Unit Testing & TDD,2,3,1,70.1,2,8.0,1,2,High Priority
+Software Developer,Software Engineering Practices,Unit Testing & TDD,2,3,1,78.9,2,8.0,1,2,High Priority
+Software Developer,Software Engineering Practices,Unit Testing & TDD,3,3,0,81.7,2,8.0,1,2,Low Priority
+Software Developer,Software Engineering Practices,Unit Testing & TDD,3,3,0,86.5,2,8.0,1,2,Low Priority
+Software Developer,Software Engineering Practices,Unit Testing & TDD,3,3,0,93.3,2,8.0,1,2,Low Priority
+Software Developer,Software Engineering Practices,Unit Testing & TDD,3,3,0,95.8,2,8.0,1,2,Low Priority
+Software Developer,Software Engineering Practices,Unit Testing & TDD,3,3,0,100.0,2,8.0,1,2,Low Priority
+Software Developer,Software Engineering Practices,Code Review & Collaboration,1,3,2,18.8,3,6.0,1,2,Medium Priority
+Software Developer,Software Engineering Practices,Code Review & Collaboration,1,3,2,29.5,3,6.0,1,2,Medium Priority
+Software Developer,Software Engineering Practices,Code Review & Collaboration,1,3,2,32.4,3,6.0,1,2,Medium Priority
+Software Developer,Software Engineering Practices,Code Review & Collaboration,1,3,2,37.8,3,6.0,1,2,Medium Priority
+Software Developer,Software Engineering Practices,Code Review & Collaboration,1,3,2,41.6,3,6.0,1,2,Medium Priority
+Software Developer,Software Engineering Practices,Code Review & Collaboration,2,3,1,49.9,3,6.0,1,2,Medium Priority
+Software Developer,Software Engineering Practices,Code Review & Collaboration,2,3,1,59.5,3,6.0,1,2,Medium Priority
+Software Developer,Software Engineering Practices,Code Review & Collaboration,2,3,1,66.6,3,6.0,1,2,Medium Priority
+Software Developer,Software Engineering Practices,Code Review & Collaboration,2,3,1,72.5,3,6.0,1,2,Medium Priority
+Software Developer,Software Engineering Practices,Code Review & Collaboration,2,3,1,77.0,3,6.0,1,2,Medium Priority
+Software Developer,Software Engineering Practices,Code Review & Collaboration,3,3,0,83.0,3,6.0,1,2,Low Priority
+Software Developer,Software Engineering Practices,Code Review & Collaboration,3,3,0,89.8,3,6.0,1,2,Low Priority
+Software Developer,Software Engineering Practices,Code Review & Collaboration,3,3,0,94.7,3,6.0,1,2,Low Priority
+Software Developer,Software Engineering Practices,Code Review & Collaboration,3,3,0,95.7,3,6.0,1,2,Low Priority
+Software Developer,Software Engineering Practices,Code Review & Collaboration,3,3,0,99.9,3,6.0,1,2,Low Priority
+Software Developer,Software Engineering Practices,Continuous Integration Basics,1,3,2,18.0,4,8.0,1,3,Medium Priority
+Software Developer,Software Engineering Practices,Continuous Integration Basics,1,3,2,26.7,4,8.0,1,3,Medium Priority
+Software Developer,Software Engineering Practices,Continuous Integration Basics,1,3,2,35.7,4,8.0,1,3,Medium Priority
+Software Developer,Software Engineering Practices,Continuous Integration Basics,1,3,2,36.2,4,8.0,1,3,Medium Priority
+Software Developer,Software Engineering Practices,Continuous Integration Basics,1,3,2,44.0,4,8.0,1,3,Medium Priority
+Software Developer,Software Engineering Practices,Continuous Integration Basics,2,3,1,52.6,4,8.0,1,3,Low Priority
+Software Developer,Software Engineering Practices,Continuous Integration Basics,2,3,1,61.0,4,8.0,1,3,Low Priority
+Software Developer,Software Engineering Practices,Continuous Integration Basics,2,3,1,67.0,4,8.0,1,3,Low Priority
+Software Developer,Software Engineering Practices,Continuous Integration Basics,2,3,1,69.5,4,8.0,1,3,Low Priority
+Software Developer,Software Engineering Practices,Continuous Integration Basics,2,3,1,77.1,4,8.0,1,3,Low Priority
+Software Developer,Software Engineering Practices,Continuous Integration Basics,3,3,0,82.1,4,8.0,1,3,Medium Priority
+Software Developer,Software Engineering Practices,Continuous Integration Basics,3,3,0,85.9,4,8.0,1,3,Medium Priority
+Software Developer,Software Engineering Practices,Continuous Integration Basics,3,3,0,92.6,4,8.0,1,3,Medium Priority
+Software Developer,Software Engineering Practices,Continuous Integration Basics,3,3,0,95.7,4,8.0,1,3,Medium Priority
+Software Developer,Software Engineering Practices,Continuous Integration Basics,3,3,0,97.9,4,8.0,1,3,Medium Priority
+Software Developer,System Design Fundamentals,Client-Server Architecture,1,3,2,19.5,1,8.0,0,1,High Priority
+Software Developer,System Design Fundamentals,Client-Server Architecture,1,3,2,26.2,1,8.0,0,1,High Priority
+Software Developer,System Design Fundamentals,Client-Server Architecture,1,3,2,33.6,1,8.0,0,1,High Priority
+Software Developer,System Design Fundamentals,Client-Server Architecture,1,3,2,38.9,1,8.0,0,1,High Priority
+Software Developer,System Design Fundamentals,Client-Server Architecture,1,3,2,45.5,1,8.0,0,1,High Priority
+Software Developer,System Design Fundamentals,Client-Server Architecture,2,3,1,50.5,1,8.0,0,1,Low Priority
+Software Developer,System Design Fundamentals,Client-Server Architecture,2,3,1,58.3,1,8.0,0,1,Low Priority
+Software Developer,System Design Fundamentals,Client-Server Architecture,2,3,1,64.7,1,8.0,0,1,Low Priority
+Software Developer,System Design Fundamentals,Client-Server Architecture,2,3,1,72.7,1,8.0,0,1,Low Priority
+Software Developer,System Design Fundamentals,Client-Server Architecture,2,3,1,79.0,1,8.0,0,1,Low Priority
+Software Developer,System Design Fundamentals,Client-Server Architecture,3,3,0,79.7,1,8.0,0,1,Low Priority
+Software Developer,System Design Fundamentals,Client-Server Architecture,3,3,0,90.2,1,8.0,0,1,Low Priority
+Software Developer,System Design Fundamentals,Client-Server Architecture,3,3,0,91.1,1,8.0,0,1,Low Priority
+Software Developer,System Design Fundamentals,Client-Server Architecture,3,3,0,98.2,1,8.0,0,1,Low Priority
+Software Developer,System Design Fundamentals,Client-Server Architecture,3,3,0,100.0,1,8.0,0,1,Low Priority
+Software Developer,System Design Fundamentals,Database Design & Normalization,1,3,2,21.9,2,10.0,1,2,High Priority
+Software Developer,System Design Fundamentals,Database Design & Normalization,1,3,2,29.1,2,10.0,1,2,High Priority
+Software Developer,System Design Fundamentals,Database Design & Normalization,1,3,2,34.8,2,10.0,1,2,High Priority
+Software Developer,System Design Fundamentals,Database Design & Normalization,1,3,2,37.2,2,10.0,1,2,High Priority
+Software Developer,System Design Fundamentals,Database Design & Normalization,1,3,2,45.6,2,10.0,1,2,High Priority
+Software Developer,System Design Fundamentals,Database Design & Normalization,2,3,1,49.9,2,10.0,1,2,High Priority
+Software Developer,System Design Fundamentals,Database Design & Normalization,2,3,1,62.0,2,10.0,1,2,High Priority
+Software Developer,System Design Fundamentals,Database Design & Normalization,2,3,1,66.9,2,10.0,1,2,High Priority
+Software Developer,System Design Fundamentals,Database Design & Normalization,2,3,1,73.6,2,10.0,1,2,High Priority
+Software Developer,System Design Fundamentals,Database Design & Normalization,2,3,1,77.8,2,10.0,1,2,High Priority
+Software Developer,System Design Fundamentals,Database Design & Normalization,3,3,0,82.7,2,10.0,1,2,Low Priority
+Software Developer,System Design Fundamentals,Database Design & Normalization,3,3,0,88.1,2,10.0,1,2,Low Priority
+Software Developer,System Design Fundamentals,Database Design & Normalization,3,3,0,94.5,2,10.0,1,2,Low Priority
+Software Developer,System Design Fundamentals,Database Design & Normalization,3,3,0,95.9,2,10.0,1,2,Low Priority
+Software Developer,System Design Fundamentals,Database Design & Normalization,3,3,0,97.8,2,10.0,1,2,Low Priority
+Software Developer,System Design Fundamentals,Scalability & High Availability,1,3,2,18.7,3,10.0,1,3,Medium Priority
+Software Developer,System Design Fundamentals,Scalability & High Availability,1,3,2,26.3,3,10.0,1,3,Medium Priority
+Software Developer,System Design Fundamentals,Scalability & High Availability,1,3,2,35.2,3,10.0,1,3,Medium Priority
+Software Developer,System Design Fundamentals,Scalability & High Availability,1,3,2,36.6,3,10.0,1,3,Medium Priority
+Software Developer,System Design Fundamentals,Scalability & High Availability,1,3,2,46.4,3,10.0,1,3,Medium Priority
+Software Developer,System Design Fundamentals,Scalability & High Availability,2,3,1,51.2,3,10.0,1,3,Medium Priority
+Software Developer,System Design Fundamentals,Scalability & High Availability,2,3,1,58.4,3,10.0,1,3,Medium Priority
+Software Developer,System Design Fundamentals,Scalability & High Availability,2,3,1,68.1,3,10.0,1,3,Medium Priority
+Software Developer,System Design Fundamentals,Scalability & High Availability,2,3,1,72.8,3,10.0,1,3,Medium Priority
+Software Developer,System Design Fundamentals,Scalability & High Availability,2,3,1,78.0,3,10.0,1,3,Medium Priority
+Software Developer,System Design Fundamentals,Scalability & High Availability,3,3,0,82.3,3,10.0,1,3,Low Priority
+Software Developer,System Design Fundamentals,Scalability & High Availability,3,3,0,89.1,3,10.0,1,3,Low Priority
+Software Developer,System Design Fundamentals,Scalability & High Availability,3,3,0,91.9,3,10.0,1,3,Low Priority
+Software Developer,System Design Fundamentals,Scalability & High Availability,3,3,0,100.0,3,10.0,1,3,Low Priority
+Software Developer,System Design Fundamentals,Scalability & High Availability,3,3,0,100.0,3,10.0,1,3,Low Priority
+Software Developer,Python or Java Proficiency,Core Language Fundamentals,1,3,2,20.8,1,10.0,0,1,High Priority
+Software Developer,Python or Java Proficiency,Core Language Fundamentals,1,3,2,26.5,1,10.0,0,1,High Priority
+Software Developer,Python or Java Proficiency,Core Language Fundamentals,1,3,2,34.2,1,10.0,0,1,High Priority
+Software Developer,Python or Java Proficiency,Core Language Fundamentals,1,3,2,35.9,1,10.0,0,1,High Priority
+Software Developer,Python or Java Proficiency,Core Language Fundamentals,1,3,2,41.7,1,10.0,0,1,High Priority
+Software Developer,Python or Java Proficiency,Core Language Fundamentals,2,3,1,50.8,1,10.0,0,1,Low Priority
+Software Developer,Python or Java Proficiency,Core Language Fundamentals,2,3,1,59.8,1,10.0,0,1,Low Priority
+Software Developer,Python or Java Proficiency,Core Language Fundamentals,2,3,1,68.5,1,10.0,0,1,Low Priority
+Software Developer,Python or Java Proficiency,Core Language Fundamentals,2,3,1,73.1,1,10.0,0,1,Low Priority
+Software Developer,Python or Java Proficiency,Core Language Fundamentals,2,3,1,79.2,1,10.0,0,1,Low Priority
+Software Developer,Python or Java Proficiency,Core Language Fundamentals,3,3,0,81.6,1,10.0,0,1,Low Priority
+Software Developer,Python or Java Proficiency,Core Language Fundamentals,3,3,0,87.2,1,10.0,0,1,Low Priority
+Software Developer,Python or Java Proficiency,Core Language Fundamentals,3,3,0,92.7,1,10.0,0,1,Low Priority
+Software Developer,Python or Java Proficiency,Core Language Fundamentals,3,3,0,100.0,1,10.0,0,1,Low Priority
+Software Developer,Python or Java Proficiency,Core Language Fundamentals,3,3,0,97.7,1,10.0,0,1,Low Priority
+Software Developer,Python or Java Proficiency,Concurrency & Multithreading,1,3,2,21.8,2,10.0,1,2,High Priority
+Software Developer,Python or Java Proficiency,Concurrency & Multithreading,1,3,2,28.4,2,10.0,1,2,High Priority
+Software Developer,Python or Java Proficiency,Concurrency & Multithreading,1,3,2,33.0,2,10.0,1,2,High Priority
+Software Developer,Python or Java Proficiency,Concurrency & Multithreading,1,3,2,39.1,2,10.0,1,2,High Priority
+Software Developer,Python or Java Proficiency,Concurrency & Multithreading,1,3,2,43.9,2,10.0,1,2,High Priority
+Software Developer,Python or Java Proficiency,Concurrency & Multithreading,2,3,1,53.9,2,10.0,1,2,High Priority
+Software Developer,Python or Java Proficiency,Concurrency & Multithreading,2,3,1,62.0,2,10.0,1,2,High Priority
+Software Developer,Python or Java Proficiency,Concurrency & Multithreading,2,3,1,66.3,2,10.0,1,2,High Priority
+Software Developer,Python or Java Proficiency,Concurrency & Multithreading,2,3,1,70.9,2,10.0,1,2,High Priority
+Software Developer,Python or Java Proficiency,Concurrency & Multithreading,2,3,1,78.5,2,10.0,1,2,High Priority
+Software Developer,Python or Java Proficiency,Concurrency & Multithreading,3,3,0,84.1,2,10.0,1,2,Low Priority
+Software Developer,Python or Java Proficiency,Concurrency & Multithreading,3,3,0,86.6,2,10.0,1,2,Low Priority
+Software Developer,Python or Java Proficiency,Concurrency & Multithreading,3,3,0,93.9,2,10.0,1,2,Low Priority
+Software Developer,Python or Java Proficiency,Concurrency & Multithreading,3,3,0,98.7,2,10.0,1,2,Low Priority
+Software Developer,Python or Java Proficiency,Concurrency & Multithreading,3,3,0,100.0,2,10.0,1,2,Low Priority

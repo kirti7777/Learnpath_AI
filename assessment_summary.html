@@ -1,0 +1,148 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Assessment Results – LearnPath AI{% endblock %}
+
+{% block content %}
+<div class="container-fluid px-0">
+  <div class="row g-0">
+
+    {% set active_page = 'assessment' %}
+    {% include 'components/sidebar.html' %}
+
+    <div class="col-lg-9 col-xl-10 p-3 p-md-4 p-xl-5" style="background-color: var(--lp-bg-cream);">
+
+      <!-- Header -->
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4 pb-3 border-bottom">
+        <div>
+          <h2 class="fw-bold mb-1" style="color: var(--lp-sage-darker);">Assessment Results</h2>
+          <p class="text-muted small mb-0">
+            Career Goal: <strong>{{ career.title }}</strong>
+          </p>
+          <p class="text-muted small mb-0">
+            Completed on: {{ assessment.completed_at }}
+          </p>
+        </div>
+
+        <div class="d-flex flex-wrap gap-2 mt-3 mt-md-0">
+          <a href="{{ url_for('skill_assessment', career=career.title) }}" class="btn btn-sage-outline btn-sm">
+            <i class="bi bi-pencil-square me-1"></i> Update Assessment
+          </a>
+          <a href="{{ url_for('roadmap') }}" class="btn btn-sage-primary btn-sm">
+            <i class="bi bi-signpost-split me-1"></i> View Roadmap
+          </a>
+        </div>
+      </div>
+
+      <!-- Summary Cards -->
+      <div class="row g-3 mb-4">
+        <div class="col-sm-6">
+          <div class="lp-card p-4 h-100">
+            <span class="small text-muted">Overall Assessment Score</span>
+            <h2 class="fw-bold text-success mt-2 mb-1">{{ assessment.score }}%</h2>
+            <span class="small text-muted">{{ career.title }}</span>
+          </div>
+        </div>
+
+        <div class="col-sm-6">
+          <div class="lp-card p-4 h-100">
+            <span class="small text-muted">Skills Evaluated</span>
+            <h2 class="fw-bold mt-2 mb-1">{{ assessment.total_questions }}</h2>
+            <span class="small text-muted">Assessment Questions</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Assessment Summary -->
+      <div class="lp-card p-4 mb-4">
+        <h5 class="fw-bold mb-2">
+          <i class="bi bi-lightbulb text-success me-2"></i>
+          Assessment Summary
+        </h5>
+        <p class="text-muted small mb-0">{{ assessment.summary }}</p>
+      </div>
+
+      <!-- Skill Breakdown -->
+      <div class="lp-card p-4 mb-4">
+        <h5 class="fw-bold mb-1">Skill-wise Results</h5>
+        <p class="small text-muted mb-4">
+          Your proficiency level in each assessed skill.
+        </p>
+
+        <div class="d-flex flex-column gap-4">
+
+          {% for skill_name, data in assessment.domain_scores.items() %}
+
+          {% set level = data.level if data is mapping else (3 if data >= 80 else (2 if data >= 50 else 1)) %}
+          {% set level_label = data.level_label if data is mapping else ('Advanced' if data >= 80 else ('Intermediate' if data >= 50 else 'Beginner')) %}
+          {% set pct = data.percentage if data is mapping else data %}
+
+          <div class="p-3 rounded-3 bg-white border">
+
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+              <div>
+                <strong>{{ skill_name }}</strong>
+
+                <span class="badge ms-2
+                  {% if level == 3 %}bg-success-subtle text-success
+                  {% elif level == 2 %}bg-primary-subtle text-primary
+                  {% else %}bg-warning-subtle text-dark{% endif %}">
+                  {{ level_label }}
+                </span>
+
+                {% if ml_skills %}
+                  {% for s in ml_skills %}
+                    {% if s.skill_name == skill_name or s.normalized_name == skill_name %}
+                      <span class="{{ s.badge_class }}" style="font-size: 0.72rem;">
+                        {{ s.predicted_priority }}
+                      </span>
+                    {% endif %}
+                  {% endfor %}
+                {% endif %}
+              </div>
+
+              <strong>{{ pct }}%</strong>
+            </div>
+
+            <div class="lp-progress mb-2">
+              <div class="lp-progress-bar-sage"
+                   style="--progress-width: {{ pct|int }}%; width: var(--progress-width);">
+              </div>
+            </div>
+
+            <div class="small text-muted">
+              {% if level == 3 %}
+                <i class="bi bi-check-circle text-success me-1"></i>
+                Advanced level
+              {% elif level == 2 %}
+                <i class="bi bi-arrow-repeat text-primary me-1"></i>
+                Intermediate level
+              {% else %}
+                <i class="bi bi-book text-warning me-1"></i>
+                Beginner level – needs more practice
+              {% endif %}
+            </div>
+
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="lp-card p-4 d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3">
+        <div>
+          <h6 class="fw-bold mb-1">Your learning roadmap is ready!</h6>
+          <p class="small text-muted mb-0">
+            Follow your personalized topics to improve your skills.
+          </p>
+        </div>
+
+        <a href="{{ url_for('roadmap') }}" class="btn btn-sage-primary btn-sm">
+          <i class="bi bi-signpost-split me-1"></i> Start Learning
+        </a>
+      </div>
+
+    </div>
+  </div>
+</div>
+{% endblock %}

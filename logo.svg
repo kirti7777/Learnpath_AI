@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="sageGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5B8067" />
+      <stop offset="100%" stop-color="#334B3B" />
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EAF1EC" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+  </defs>
+  <!-- Background Rounded Shield -->
+  <rect x="15" y="15" width="170" height="170" rx="42" fill="url(#sageGrad)" />
+  
+  <!-- Subtle Pathway Nodes -->
+  <circle cx="65" cy="135" r="8" fill="#A4C2AD" opacity="0.8" />
+  <circle cx="100" cy="100" r="10" fill="#EAF1EC" />
+  <circle cx="135" cy="65" r="9" fill="#A4C2AD" opacity="0.8" />
+  
+  <!-- Connecting Pathway Lines -->
+  <path d="M65 135 L100 100 L135 65" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" opacity="0.9" />
+  
+  <!-- AI / Branching Node Accents -->
+  <path d="M100 100 L135 125" stroke="#A4C2AD" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="3,3" />
+  <circle cx="135" cy="125" r="6" fill="#FFFFFF" />
+  
+  <!-- Academic Graduation Cap / Compass Peak Icon Outline -->
+  <path d="M100 50 L140 70 L100 90 L60 70 Z" fill="none" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round" />
+  <path d="M80 81 V105 Q100 118 120 105 V81" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,97 @@
+<!-- LearnPath AI Reusable Student Portal Sidebar -->
+<div class="col-lg-3 col-xl-2 lp-sidebar">
+  <!-- Student Summary Quick Card -->
+  <div class="lp-sidebar-student-card">
+    <div class="d-flex align-items-center gap-2 mb-2">
+      <div class="lp-icon-circle-sm" style="background-color: var(--lp-sage-primary); color: #ffffff;">
+        <i class="bi bi-person-fill"></i>
+      </div>
+      <div class="overflow-hidden">
+        <h6 class="mb-0 text-truncate font-weight-bold" style="font-size: 0.9rem;">
+          {{ overview.user.full_name if overview and overview.user else (current_user_name or 'Student Researcher') }}
+        </h6>
+        <div class="small text-muted text-truncate" style="font-size: 0.75rem;">
+          {{ overview.user.major if overview and overview.user and overview.user.major else 'Computer Science' }}
+        </div>
+      </div>
+    </div>
+    
+    <div class="pt-2 border-top border-light-subtle">
+      <div class="d-flex justify-content-between align-items-center small mb-1">
+        <span class="text-muted" style="font-size: 0.75rem;">Target Role</span>
+        <span class="badge bg-white text-dark border text-truncate" style="font-size: 0.7rem; max-width: 110px;">
+          {{ overview.career.title if overview and overview.career else 'AI & ML Eng.' }}
+        </span>
+      </div>
+      <div class="d-flex justify-content-between align-items-center small">
+        <span class="text-muted" style="font-size: 0.75rem;">Path Readiness</span>
+        <span class="fw-bold text-success" style="font-size: 0.75rem;">
+          {{ overview.roadmap.overall_progress if overview and overview.roadmap else 68 }}%
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sidebar Navigation Menu -->
+  <div class="mb-3">
+    <div class="small text-uppercase text-muted fw-bold px-3 mb-2" style="font-size: 0.7rem; letter-spacing: 0.05em;">Portal Workspace</div>
+    <ul class="lp-sidebar-nav">
+      <li>
+        <a href="{{ url_for('dashboard') }}" class="lp-sidebar-link {% if active_page == 'dashboard' %}active{% endif %}">
+          <i class="bi bi-speedometer2"></i>
+          <span>Dashboard</span>
+        </a>
+      </li>
+      <li>
+        <a href="{{ url_for('career_selection') }}" class="lp-sidebar-link {% if active_page == 'career_selection' %}active{% endif %}">
+          <i class="bi bi-briefcase"></i>
+          <span>Career Goals</span>
+        </a>
+      </li>
+      <li>
+        <a href="{{ url_for('skill_assessment') }}" class="lp-sidebar-link {% if active_page == 'assessment' %}active{% endif %}">
+          <i class="bi bi-clipboard2-check"></i>
+          <span>Skill Assessment</span>
+        </a>
+      </li>
+      <li>
+        <a href="{{ url_for('roadmap') }}" class="lp-sidebar-link {% if active_page == 'roadmap' %}active{% endif %}">
+          <i class="bi bi-signpost-split"></i>
+          <span>AI Roadmap</span>
+        </a>
+      </li>
+      <li>
+        <a href="{{ url_for('progress') }}" class="lp-sidebar-link {% if active_page == 'progress' %}active{% endif %}">
+          <i class="bi bi-graph-up-arrow"></i>
+          <span>Progress & Analytics</span>
+        </a>
+      </li>
+      <li>
+        <a href="{{ url_for('profile') }}" class="lp-sidebar-link {% if active_page == 'profile' %}active{% endif %}">
+          <i class="bi bi-person-gear"></i>
+          <span>Student Profile</span>
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- System Status & Session Controls -->
+  <div class="pt-3 border-top border-light-subtle d-none d-lg-block">
+    <div class="small text-uppercase text-muted fw-bold px-3 mb-2" style="font-size: 0.7rem; letter-spacing: 0.05em;">Database & Session</div>
+    <div class="px-3 small text-muted mb-3">
+      <div class="d-flex align-items-center gap-2 mb-1">
+        <span class="badge rounded-circle p-1" style="background-color: var(--lp-sage-primary); width: 8px; height: 8px;"></span>
+        <span style="font-size: 0.8rem;">SQLite Connected</span>
+      </div>
+      <div class="d-flex align-items-center gap-2">
+        <span class="badge rounded-circle p-1 bg-success" style="width: 8px; height: 8px;"></span>
+        <span style="font-size: 0.8rem;">Session Protected</span>
+      </div>
+    </div>
+    <div class="px-3">
+      <a href="{{ url_for('logout') }}" class="btn btn-outline-danger btn-sm w-100 py-1" style="font-size: 0.78rem;">
+        <i class="bi bi-box-arrow-right me-1"></i> Sign Out
+      </a>
+    </div>
+  </div>
+</div>

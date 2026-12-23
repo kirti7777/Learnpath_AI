@@ -1,0 +1,121 @@
+
+<!-- LearnPath AI Footer -->
+<footer class="lp-footer">
+  <div class="container">
+
+    <div class="row g-4 mb-4">
+
+      <!-- Brand -->
+      <div class="col-lg-5 col-md-6">
+
+        <a class="lp-brand-logo mb-3 d-inline-flex"
+           href="{{ url_for('home') }}">
+
+          <div class="lp-brand-icon">
+            <i class="bi bi-compass"></i>
+          </div>
+
+          <span>
+            LearnPath
+            <span style="color: var(--lp-sage-primary);">AI</span>
+          </span>
+
+        </a>
+
+        <p class="text-muted pe-lg-5">
+          Discover your strengths, improve your skills, and follow a personalized learning path towards your dream career.
+        </p>
+
+      </div>
+
+      <!-- Explore -->
+      <div class="col-lg-3 col-md-6 col-6">
+
+        <h6 class="lp-footer-title">Explore</h6>
+
+        <ul class="list-unstyled">
+          <li>
+            <a href="{{ url_for('home') }}" class="lp-footer-link">
+              Home
+            </a>
+          </li>
+
+          <li>
+            <a href="{{ url_for('career_selection') }}" class="lp-footer-link">
+              Career Paths
+            </a>
+          </li>
+
+          <li>
+            <a href="{{ url_for('register') }}" class="lp-footer-link">
+              Get Started
+            </a>
+          </li>
+
+          <li>
+            <a href="{{ url_for('login') }}" class="lp-footer-link">
+              Student Login
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+      <!-- Student Features -->
+      <div class="col-lg-4 col-md-6 col-6">
+
+        <h6 class="lp-footer-title">Your Learning</h6>
+
+        <ul class="list-unstyled">
+          <li>
+            <a href="{{ url_for('skill_assessment') }}" class="lp-footer-link">
+              Skill Assessment
+            </a>
+          </li>
+
+          <li>
+            <a href="{{ url_for('roadmap') }}" class="lp-footer-link">
+              Learning Roadmap
+            </a>
+          </li>
+
+          <li>
+            <a href="{{ url_for('dashboard') }}" class="lp-footer-link">
+              Dashboard
+            </a>
+          </li>
+
+          <li>
+            <a href="{{ url_for('progress') }}" class="lp-footer-link">
+              Track Progress
+            </a>
+          </li>
+
+          <li>
+            <a href="{{ url_for('profile') }}" class="lp-footer-link">
+              My Profile
+            </a>
+          </li>
+        </ul>
+
+      </div>
+
+    </div>
+
+    <!-- Bottom Footer -->
+    <div class="pt-3 border-top border-light-subtle
+                d-flex flex-column flex-sm-row
+                justify-content-between align-items-center gap-2">
+
+      <div class="small text-muted">
+        &copy; 2026 LearnPath AI. All rights reserved.
+      </div>
+
+      <div class="small text-muted">
+        Learn at your pace. Grow towards your goals.
+      </div>
+
+    </div>
+
+  </div>
+</footer>

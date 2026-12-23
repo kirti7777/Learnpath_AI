@@ -1,0 +1,44 @@
+{
+  "test_accuracy": 1.0,
+  "macro_precision": 1.0,
+  "weighted_precision": 1.0,
+  "macro_recall": 1.0,
+  "weighted_recall": 1.0,
+  "macro_f1": 1.0,
+  "weighted_f1": 1.0,
+  "cv_accuracy_mean": 1.0,
+  "cv_accuracy_std": 0.0,
+  "cv_f1_macro_mean": 1.0,
+  "cv_f1_macro_std": 0.0,
+  "train_samples": 1092,
+  "test_samples": 273,
+  "feature_importances": {
+    "phase": 0.435761093856398,
+    "current_proficiency": 0.13101103440787762,
+    "skill_gap": 0.11735686687184418,
+    "skill_importance": 0.11394307615068416,
+    "assessment_score": 0.1113142483562464,
+    "has_prerequisite": 0.044213971093408744,
+    "skill_encoded": 0.024992650388148973,
+    "estimated_hours": 0.0120656395729592,
+    "career_encoded": 0.009341419302432817,
+    "required_proficiency": 0.0
+  },
+  "confusion_matrix": [
+    [
+      92,
+      0,
+      0
+    ],
+    [
+      0,
+      64,
+      0
+    ],
+    [
+      0,
+      0,
+      117
+    ]
+  ]
+}

@@ -1,0 +1,131 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Choose Your Career – LearnPath AI{% endblock %}
+
+{% block content %}
+<div class="container-fluid px-0">
+  <div class="row g-0">
+
+    {% set active_page = 'career_selection' %}
+    {% include 'components/sidebar.html' %}
+
+    <div class="col-lg-9 col-xl-10 p-3 p-md-4 p-xl-5"
+         style="background-color: var(--lp-bg-cream);">
+
+      <!-- Page Header -->
+      <div class="mb-4 pb-3 border-bottom">
+        <h2 class="fw-bold mb-1" style="color: var(--lp-sage-darker);">
+          Choose Your Career
+        </h2>
+        <p class="text-muted small mb-0">
+          Select a career path to get a skill assessment and personalized learning roadmap.
+        </p>
+      </div>
+
+      <!-- Active Career -->
+      <div class="lp-card p-3 mb-4">
+        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-3">
+
+          <div>
+            <span class="small text-muted">Your Current Career Goal</span>
+            <h5 class="fw-bold mb-0 mt-1">{{ overview.career.title }}</h5>
+          </div>
+
+          <a href="{{ url_for('skill_assessment', career=overview.career.title) }}"
+             class="btn btn-sage-primary btn-sm">
+            <i class="bi bi-clipboard-check me-1"></i>
+            Take Assessment
+          </a>
+
+        </div>
+      </div>
+
+      <!-- Career Cards -->
+      <div class="row g-4">
+
+        {% for c in careers %}
+        {% set is_active = (overview.career.title == c.title) %}
+
+        <div class="col-md-6 col-xl-4">
+
+          <div class="lp-card h-100 p-4 d-flex flex-column
+                      {% if is_active %}border-success shadow-sm{% endif %}">
+
+            <div class="d-flex justify-content-between align-items-center mb-3">
+
+              <div class="lp-icon-circle-lg">
+                <i class="bi {{ c.icon }}"></i>
+              </div>
+
+              {% if is_active %}
+              <span class="badge bg-success">
+                <i class="bi bi-check-circle me-1"></i> Selected
+              </span>
+              {% endif %}
+
+            </div>
+
+            <h5 class="fw-bold mb-2">{{ c.title }}</h5>
+
+            <p class="text-muted small mb-3">
+              {{ c.short_description }}
+            </p>
+
+            <!-- Skills -->
+            <div class="mb-4">
+              <span class="small fw-semibold text-muted d-block mb-2">
+                Skills You Will Learn
+              </span>
+
+              <div class="d-flex flex-wrap gap-2">
+                {% for skill in c.skills %}
+                <span class="lp-badge-outline">
+                  {{ skill.name }}
+                </span>
+                {% endfor %}
+              </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="mt-auto pt-3 border-top">
+
+              {% if is_active %}
+
+              <a href="{{ url_for('skill_assessment', career=c.title) }}"
+                 class="btn btn-sage-primary btn-sm w-100">
+                <i class="bi bi-clipboard-check me-1"></i>
+                View Assessment
+              </a>
+
+              {% else %}
+
+              <form action="{{ url_for('career_selection') }}" method="POST">
+                <input type="hidden" name="career_title" value="{{ c.title }}">
+
+                <button type="submit" class="btn btn-sage-outline btn-sm w-100">
+                  <i class="bi bi-bullseye me-1"></i>
+                  Select This Career
+                </button>
+              </form>
+
+              <a href="{{ url_for('skill_assessment', career=c.title) }}"
+                 class="small text-muted text-decoration-none d-block text-center mt-2">
+                Preview Assessment
+              </a>
+
+              {% endif %}
+
+            </div>
+
+          </div>
+        </div>
+
+        {% endfor %}
+
+      </div>
+
+    </div>
+  </div>
+</div>
+{% endblock %}

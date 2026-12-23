@@ -1,0 +1,320 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Skill Assessment – {{ career.title }} – LearnPath AI{% endblock %}
+
+{% block content %}
+<div class="container-fluid px-0">
+  <div class="row g-0">
+
+    {% set active_page = 'assessment' %}
+    {% include 'components/sidebar.html' %}
+
+    <div class="col-lg-9 col-xl-10 p-3 p-md-4 p-xl-5" style="background-color: var(--lp-bg-cream);">
+
+      <!-- Header -->
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-4 pb-3 border-bottom">
+        <div>
+          <h2 class="fw-bold mb-1" style="color: var(--lp-sage-darker);">
+            Skill Assessment
+          </h2>
+          <p class="text-muted small mb-0">
+            Evaluate your skills for <strong>{{ career.title }}</strong>.
+          </p>
+        </div>
+
+        <div class="dropdown mt-3 mt-md-0">
+          <button class="btn btn-sage-outline btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown">
+            <i class="bi {{ career.icon }} me-1"></i> {{ career.title }}
+          </button>
+
+          <ul class="dropdown-menu dropdown-menu-end shadow-sm">
+            {% for c in all_careers_list %}
+            <li>
+              <a class="dropdown-item {% if c.title == career.title %}active{% endif %}"
+                 href="{{ url_for('skill_assessment', career=c.title) }}">
+                <i class="bi {{ c.icon }} me-1"></i> {{ c.title }}
+              </a>
+            </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </div>
+
+      <!-- Previous Assessment -->
+      {% if saved_assessment %}
+      <div class="lp-card p-3 mb-4">
+        <div class="d-flex flex-column flex-sm-row justify-content-between align-items-sm-center gap-2">
+          <div>
+            <strong class="small">Previous assessment found</strong>
+            <p class="small text-muted mb-0">
+              Last completed: {{ saved_assessment.completed_at }}
+              | Score: {{ saved_assessment.score }}%
+            </p>
+            <p class="small text-muted mb-0">
+              Your previous answers are selected. You can change them and submit again.
+            </p>
+          </div>
+
+          <a href="{{ url_for('assessment_summary', career=career.title) }}"
+             class="btn btn-sage-outline btn-sm">
+            View Results
+          </a>
+        </div>
+      </div>
+      {% endif %}
+
+      <!-- Progress -->
+      <div class="lp-card p-3 mb-4">
+        <div class="d-flex justify-content-between small mb-2">
+          <strong id="assessment-step-counter">
+            Skill 1 of {{ career.questions|length }}: {{ career.questions[0].skill }}
+          </strong>
+          <strong class="text-success" id="assessment-progress-val">20%</strong>
+        </div>
+
+        <div class="lp-progress">
+          <div id="assessment-progress-bar"
+               class="lp-progress-bar-sage"
+               style="width: 20%; transition: width 0.3s ease;">
+          </div>
+        </div>
+      </div>
+
+      <!-- Assessment Form -->
+      <form id="assessmentForm"
+            action="{{ url_for('skill_assessment', career=career.title) }}"
+            method="POST">
+
+        <div class="row g-4" id="lp-assessment-flow">
+
+          <!-- Questions -->
+          <div class="col-lg-8">
+            <div class="lp-card p-4 p-md-5">
+
+              {% for q in career.questions %}
+              {% set step_num = loop.index %}
+              {% set saved_val = saved_answers.get(q.id, '1')|string %}
+
+              <div class="assessment-step {% if not loop.first %}d-none{% endif %}"
+                   data-step="{{ step_num }}"
+                   data-total-steps="{{ career.questions|length }}"
+                   data-skill-name="{{ q.skill }}">
+
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge bg-light text-dark border">
+                    Skill {{ step_num }} of {{ career.questions|length }}
+                  </span>
+                  <span class="small fw-semibold text-success">{{ q.skill }}</span>
+                </div>
+
+                <h5 class="fw-bold mb-3">
+                  {{ q.question_text }}
+                </h5>
+
+                <p class="small text-muted mb-4">
+                  Choose the option that best describes your current knowledge.
+                </p>
+
+                {% for opt in q.options %}
+                {% set is_selected = (saved_val == opt.level|string) or (not saved_assessment and opt.level == 1) %}
+
+                <div class="lp-quiz-option {% if is_selected %}selected{% endif %}"
+                     data-question="{{ q.id }}"
+                     data-value="{{ opt.level }}">
+
+                  <input type="radio"
+                         name="{{ q.id }}"
+                         value="{{ opt.level }}"
+                         class="form-check-input me-3"
+                         {% if is_selected %}checked{% endif %}>
+
+                  <div class="flex-grow-1">
+                    <span class="badge mb-1
+                      {% if opt.level == 1 %}bg-warning-subtle text-dark
+                      {% elif opt.level == 2 %}bg-primary-subtle text-primary
+                      {% else %}bg-success-subtle text-success{% endif %}">
+                      {{ opt.label }}
+                    </span>
+
+                    <div class="small text-muted">{{ opt.text }}</div>
+                  </div>
+                </div>
+                {% endfor %}
+
+              </div>
+              {% endfor %}
+
+              <!-- Navigation -->
+              <div class="d-flex justify-content-between align-items-center mt-4 pt-3 border-top">
+
+                <button type="button"
+                        class="btn btn-sage-outline btn-sm px-3"
+                        id="btn-assessment-prev"
+                        disabled>
+                  <i class="bi bi-arrow-left me-1"></i> Previous
+                </button>
+
+                <button type="button"
+                        class="btn btn-sage-primary btn-sm px-4"
+                        id="btn-assessment-next">
+                  Next <i class="bi bi-arrow-right ms-1"></i>
+                </button>
+
+                <button type="submit"
+                        class="btn btn-success btn-sm px-3 d-none"
+                        id="btn-assessment-submit">
+                  <i class="bi bi-check2-circle me-1"></i>
+                  {% if saved_assessment %}Update Assessment{% else %}Submit Assessment{% endif %}
+                </button>
+
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Right Side Information -->
+          <div class="col-lg-4">
+
+            <div class="lp-card p-4 mb-4">
+              <h6 class="fw-bold mb-3">Proficiency Levels</h6>
+
+              <div class="mb-3">
+                <span class="badge bg-warning-subtle text-dark">Beginner – Level 1</span>
+                <p class="small text-muted mt-2 mb-0">
+                  Basic knowledge and understanding.
+                </p>
+              </div>
+
+              <div class="mb-3">
+                <span class="badge bg-primary-subtle text-primary">Intermediate – Level 2</span>
+                <p class="small text-muted mt-2 mb-0">
+                  Good understanding and practical experience.
+                </p>
+              </div>
+
+              <div>
+                <span class="badge bg-success-subtle text-success">Advanced – Level 3</span>
+                <p class="small text-muted mt-2 mb-0">
+                  Strong knowledge and independent practical skills.
+                </p>
+              </div>
+            </div>
+
+            <div class="lp-card p-4">
+              <h6 class="fw-bold mb-3">Skills for {{ career.title }}</h6>
+
+              <div class="d-flex flex-column gap-3">
+                {% for s in career.skills %}
+                <div>
+                  <div class="fw-semibold small">{{ s.name }}</div>
+                  <p class="small text-muted mb-0">{{ s.desc }}</p>
+                </div>
+                {% endfor %}
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </form>
+
+    </div>
+  </div>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+
+  const assessmentContainer = document.getElementById('lp-assessment-flow');
+  if (!assessmentContainer) return;
+
+  const stepElements = document.querySelectorAll('.assessment-step');
+  const totalSteps = stepElements.length;
+  let currentStep = 1;
+
+  const progressPercentEl = document.getElementById('assessment-progress-val');
+  const progressBarEl = document.getElementById('assessment-progress-bar');
+  const prevBtn = document.getElementById('btn-assessment-prev');
+  const nextBtn = document.getElementById('btn-assessment-next');
+  const submitBtn = document.getElementById('btn-assessment-submit');
+  const stepCounterEl = document.getElementById('assessment-step-counter');
+
+  // Select an answer
+  document.querySelectorAll('.lp-quiz-option').forEach(option => {
+    option.addEventListener('click', function () {
+
+      const parentStep = this.closest('.assessment-step');
+      const questionId = this.dataset.question;
+
+      parentStep.querySelectorAll(
+        `.lp-quiz-option[data-question="${questionId}"]`
+      ).forEach(opt => {
+        opt.classList.remove('selected');
+        const radio = opt.querySelector('input[type="radio"]');
+        if (radio) radio.checked = false;
+      });
+
+      this.classList.add('selected');
+
+      const radio = this.querySelector('input[type="radio"]');
+      if (radio) radio.checked = true;
+    });
+  });
+
+  // Next button
+  nextBtn.addEventListener('click', function () {
+    if (currentStep < totalSteps) {
+      currentStep++;
+      renderStep(currentStep);
+    }
+  });
+
+  // Previous button
+  prevBtn.addEventListener('click', function () {
+    if (currentStep > 1) {
+      currentStep--;
+      renderStep(currentStep);
+    }
+  });
+
+  // Display current question
+  function renderStep(step) {
+
+    stepElements.forEach(el => {
+      el.classList.add('d-none');
+
+      if (parseInt(el.dataset.step) === step) {
+        el.classList.remove('d-none');
+
+        stepCounterEl.textContent =
+          `Skill ${step} of ${totalSteps}: ${el.dataset.skillName}`;
+      }
+    });
+
+    const progress = Math.round((step / totalSteps) * 100);
+
+    progressPercentEl.textContent = `${progress}%`;
+    progressBarEl.style.width = `${progress}%`;
+
+    prevBtn.disabled = (step === 1);
+
+    if (step === totalSteps) {
+      nextBtn.classList.add('d-none');
+      submitBtn.classList.remove('d-none');
+    } else {
+      nextBtn.classList.remove('d-none');
+      submitBtn.classList.add('d-none');
+    }
+
+    assessmentContainer.scrollIntoView({
+      behavior: 'smooth',
+      block: 'start'
+    });
+  }
+
+});
+</script>
+{% endblock %}

@@ -1,0 +1,50 @@
+======================================================================
+LearnPath AI - Random Forest Recommendation Engine Evaluation Report
+======================================================================
+Generated At          : 2026-11-14 10:56:14
+Model Architecture    : RandomForestClassifier(n_estimators=100, max_depth=10)
+Target Classes        : High Priority, Medium Priority, Low Priority
+Training Samples      : 1092
+Test Samples          : 273
+
+--- OVERALL PERFORMANCE METRICS ---
+Test Accuracy         : 100.00%
+Macro Precision       : 100.00%
+Weighted Precision    : 100.00%
+Macro Recall          : 100.00%
+Weighted Recall       : 100.00%
+Macro F1-Score        : 100.00%
+Weighted F1-Score     : 100.00%
+5-Fold CV Accuracy    : 100.00% (+/- 0.00%)
+5-Fold CV F1-Macro    : 100.00% (+/- 0.00%)
+
+--- CLASSIFICATION REPORT ---
+                 precision    recall  f1-score   support
+
+  High Priority       1.00      1.00      1.00        92
+Medium Priority       1.00      1.00      1.00        64
+   Low Priority       1.00      1.00      1.00       117
+
+       accuracy                           1.00       273
+      macro avg       1.00      1.00      1.00       273
+   weighted avg       1.00      1.00      1.00       273
+
+
+--- CONFUSION MATRIX ---
+Rows/Cols Order       : ['High Priority', 'Medium Priority', 'Low Priority']
+[[ 92   0   0]
+ [  0  64   0]
+ [  0   0 117]]
+
+--- FEATURE IMPORTANCES ---
+  phase                   : 43.58%
+  current_proficiency     : 13.10%
+  skill_gap               : 11.74%
+  skill_importance        : 11.39%
+  assessment_score        : 11.13%
+  has_prerequisite        : 4.42%
+  skill_encoded           : 2.50%
+  estimated_hours         : 1.21%
+  career_encoded          : 0.93%
+  required_proficiency    : 0.00%
+======================================================================
